@@ -475,3 +475,6 @@ textarea {
 .why { font-size: 14.5px; line-height: 1.85; }
 .quote { font-size: 17px; }
 .poem { font-size: 18px; }
+
+/* page ranges: one LTR block inside RTL text */
+.pgr{display:inline-block;direction:ltr;unicode-bidi:isolate;white-space:nowrap}
