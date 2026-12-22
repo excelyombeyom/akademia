@@ -446,7 +446,7 @@ async function viewCurriculum() {
       <div class="pct">${ar(doneRead)}/${ar(ls.length)}</div></div>
     <div class="muted small" style="margin-top:8px">${ar(doneRead)} درس خلصتيه من ${ar(ls.length)} — كل درس فيه صفحته في الكتاب الرسمي.</div>
   </div>
-  ${cur.meta?.note ? `<div class="banner"><div class="grow">${esc(cur.meta.note)}</div></div>` : ''}
+  ${cur.meta?.note ? `<div class="banner"><div class="grow">${iso(cur.meta.note)}</div></div>` : ''}
   <div class="section-head"><div class="eyebrow">عالم من المعرفة</div><h2>كل المواد</h2>
     <div class="hint">اختاري مادة وابدئي من أول درس.</div></div>
   ${cards || '<div class="empty"><div class="big">▤</div>مفيش مواد لسه</div>'}
@@ -481,7 +481,7 @@ async function viewSubject(params) {
     }).join('');
     return `<div class="card">
       <h2>${esc(u.name)}</h2>
-      ${u.intro ? `<div class="muted small" style="margin-bottom:6px">${esc(u.intro)}</div>` : ''}
+      ${u.intro ? `<div class="muted small" style="margin-bottom:6px">${iso(u.intro)}</div>` : ''}
       ${rows}
     </div>`;
   }).join('');
@@ -525,7 +525,7 @@ async function viewLesson(params) {
       <span class="chip" data-score-chip>${sc.best ? `نتيجة المحاولة ${ar(sc.last)}٪ · أفضل ${ar(sc.best)}٪` : 'لسه مفيش نتيجة'}</span>
     </div>
     ${(lesson.objectives || []).length ? `<div class="small muted" style="margin-bottom:6px">في نهاية الدرس تقدر:</div>
-      <ul class="small" style="margin:0 0 4px;padding-inline-start:18px">${lesson.objectives.map((o) => `<li${dirAttr(o)}>${esc(o)}</li>`).join('')}</ul>` : ''}
+      <ul class="small" style="margin:0 0 4px;padding-inline-start:18px">${lesson.objectives.map((o) => `<li${dirAttr(o)}>${iso(o)}</li>`).join('')}</ul>` : ''}
   </div>
 
   <div class="card lesson-body">
@@ -558,32 +558,51 @@ function isLatin(s) {
 function dirAttr(s) { return isLatin(s) ? ' dir="ltr" class="ltr"' : ''; }
 function dirOnly(s) { return isLatin(s) ? ' dir="ltr"' : ''; }
 
+/* Wrap every Latin run (with its trailing punctuation) in a Unicode LTR isolate,
+   so an English sentence inside Arabic prose keeps ". ! ?" at its own right end. */
+const LTR_RUN_RE = /[A-Za-z][A-Za-z0-9 .,!?'\u2019"\/&%\-\u2013\u2014]*/g;
+function iso(s) {
+  const t = String(s == null ? '' : s);
+  if (!/[A-Za-z]/.test(t) || !/[\u0600-\u06FF]/.test(t)) return esc(t);
+  let out = '', last = 0, m;
+  LTR_RUN_RE.lastIndex = 0;
+  while ((m = LTR_RUN_RE.exec(t))) {
+    const run = m[0].replace(/[ ]+$/, '');
+    if (!run) continue;
+    out += esc(t.slice(last, m.index));
+    out += '\u2066' + esc(run) + '\u2069';
+    last = m.index + run.length;
+  }
+  out += esc(t.slice(last));
+  return out;
+}
+
 
 const GLOSS_RE = /([A-Za-z][A-Za-z0-9 .'’\/&\-]{0,28}?)\s*=\s*([^\u00b7=<>\n]*[\u0600-\u06FF][^\u00b7=<>]*)/g;
 function glossy(s) {
   let t = String(s == null ? '' : s);
   t = t.replace(/(^|[\u00b7\n]\s*)(\d{1,2})\)/g, (m, pre, n) => pre + '\u2066' + n + ')\u2069');
-  if (t.indexOf('=') < 0 || !/[\u0600-\u06FF]/.test(t)) return esc(t);
+  if (t.indexOf('=') < 0 || !/[\u0600-\u06FF]/.test(t)) return iso(t);
   let out = '', last = 0, m;
   GLOSS_RE.lastIndex = 0;
   while ((m = GLOSS_RE.exec(t))) {
-    out += esc(t.slice(last, m.index));
-    const pair = esc(m[1].trim()) + ' = ' + esc(m[2].trim());
+    out += iso(t.slice(last, m.index));
+    const pair = iso(m[1].trim()) + ' = ' + iso(m[2].trim());
     out += m[0].length <= 36 ? '<span class="gloss">' + pair + '</span>' : pair;
     last = m.index + m[0].length;
   }
-  out += esc(t.slice(last));
+  out += iso(t.slice(last));
   return out;
 }
 
 function renderBlock(b) {
   if (typeof b === 'string') return `<p>${glossy(b)}</p>`;
   const t = b.t || 'p';
-  if (t === 'h') return `<h3>${esc(b.x)}</h3>`;
+  if (t === 'h') return `<h3>${iso(b.x)}</h3>`;
   if (t === 'list') return `<ul>${(b.items || []).map((i) => `<li${dirAttr(i)}>${glossy(i)}</li>`).join('')}</ul>`;
-  if (t === 'tip') return `<div class="block-tip"><div class="block-head">فكرة تساعدك</div><div${dirAttr(b.x)}>${esc(b.x)}</div></div>`;
-  if (t === 'book') return `<div class="block-book"><div class="block-head">من الكتاب${b.page ? ' · ' + esc(b.page) : ''}</div><div class="quote"${dirAttr(b.x)}>${esc(b.x)}</div></div>`;
-  if (t === 'poem') return `<div class="block-book"><div class="block-head">من الكتاب${b.page ? ' · ' + esc(b.page) : ''}</div><div class="poem">${(b.lines || []).map((l) => esc(l)).join('<br>')}</div></div>`;
+  if (t === 'tip') return `<div class="block-tip"><div class="block-head">فكرة تساعدك</div><div${dirAttr(b.x)}>${iso(b.x)}</div></div>`;
+  if (t === 'book') return `<div class="block-book"><div class="block-head">من الكتاب${b.page ? ' · ' + esc(b.page) : ''}</div><div class="quote"${dirAttr(b.x)}>${iso(b.x)}</div></div>`;
+  if (t === 'poem') return `<div class="block-book"><div class="block-head">من الكتاب${b.page ? ' · ' + esc(b.page) : ''}</div><div class="poem">${(b.lines || []).map((l) => iso(l)).join('<br>')}</div></div>`;
   return `<p>${glossy(b.x || '')}</p>`;
 }
 
@@ -625,7 +644,7 @@ function qLine(q, i) {
   const s = splitQ(q.q);
   const latin = isLatin(s.main);
   const body = latin ? '<span dir="ltr" class="ltr">' + glossy(s.main) + '</span>' : glossy(s.main);
-  const hint = s.ar ? '<div class="qar" dir="rtl">' + esc(s.ar) + '</div>' : '';
+  const hint = s.ar ? '<div class="qar" dir="rtl">' + iso(s.ar) + '</div>' : '';
   return '<div class="q"' + (latin ? ' dir="ltr" style="text-align:left"' : '') +
     '><span class="qn">' + ar(i + 1) + '.</span> ' + body + hint + '</div>';
 }
@@ -634,7 +653,7 @@ function renderExercise(q, lid, group, i) {
   const id = `${lid}-${group}-${i}`;
   if (q.t === 'mcq') {
     const opts = (q.options || []).map((o, oi) =>
-      `<button class="opt" data-act="opt" data-id="${id}" data-i="${oi}" data-ans="${q.answer}" data-why="${esc(q.why || '')}"${dirOnly(o)}>${esc(o)}</button>`).join('');
+      `<button class="opt" data-act="opt" data-id="${id}" data-i="${oi}" data-ans="${q.answer}" data-why="${esc(q.why || '')}"${dirOnly(o)}>${iso(o)}</button>`).join('');
     return `<div class="ex" data-ex="${id}">
       ${qLine(q, i)}
       <div class="opts">${opts}</div>
