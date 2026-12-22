@@ -973,7 +973,8 @@ async function viewBook(params) {
   `;
 }
 
-async function initViewer(bookId) {
+async function initViewer(bookId, attempt) {
+  attempt = attempt || 1;
   const books = await getData('books');
   const b = books.find((x) => x.id === bookId);
   if (!b) return;
@@ -985,7 +986,8 @@ async function initViewer(bookId) {
     const doc = await window.pdfjsLib.getDocument({
       url: b.local,
       disableFontFace: true,
-      useSystemFonts: false
+      useSystemFonts: false,
+      isEvalSupported: false
     }).promise;
     pdfState.doc = doc;
     pdfState.pages = doc.numPages;
@@ -994,6 +996,13 @@ async function initViewer(bookId) {
     await renderPdfPage(1);
     setTimeout(() => cacheBookForOffline(b.local), 3000);
   } catch (e) {
+    window.__pdfErr = String((e && e.message) || e);
+    if (pdfState.id !== bookId) return;
+    if (attempt < 3) {
+      if (status) status.textContent = 'بنفتح الكتاب…';
+      setTimeout(() => { if (pdfState.id === bookId && !pdfState.doc) initViewer(bookId, attempt + 1); }, 1200);
+      return;
+    }
     if (status) status.innerHTML = 'الملف مش متاح على السيرفر دلوقتي.<br><span class="small">جرّبي زر «الأصل الرسمي».</span>';
   }
 }
