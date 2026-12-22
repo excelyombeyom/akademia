@@ -561,7 +561,8 @@ function dirOnly(s) { return isLatin(s) ? ' dir="ltr"' : ''; }
 
 const GLOSS_RE = /([A-Za-z][A-Za-z0-9 .'’\/&\-]{0,28}?)\s*=\s*([^\u00b7=<>\n]*[\u0600-\u06FF][^\u00b7=<>]*)/g;
 function glossy(s) {
-  const t = String(s == null ? '' : s);
+  let t = String(s == null ? '' : s);
+  t = t.replace(/(^|[\u00b7\n]\s*)(\d{1,2})\)/g, (m, pre, n) => pre + '\u2066' + n + ')\u2069');
   if (t.indexOf('=') < 0 || !/[\u0600-\u06FF]/.test(t)) return esc(t);
   let out = '', last = 0, m;
   GLOSS_RE.lastIndex = 0;
@@ -617,7 +618,7 @@ function renderExercise(q, lid, group, i) {
     return `<div class="ex" data-ex="${id}">
       <div class="q"${isLatin(q.q) ? ' dir="ltr" style="text-align:left"' : ''}><span class="qn">${ar(i + 1)}.</span> <span${dirAttr(q.q)}>${esc(q.q)}</span></div>
       <div class="opts">${opts}</div>
-      <div class="why" data-why-for="${id}">${esc(q.why || '')}</div>
+      <div class="why" data-why-for="${id}">${glossy(q.why || '')}</div>
     </div>`;
   }
   if (q.t === 'tf') {
@@ -627,13 +628,13 @@ function renderExercise(q, lid, group, i) {
         <button class="opt" data-act="opt" data-id="${id}" data-i="1" data-ans="${q.answer ? 1 : 0}" data-why="${esc(q.why || '')}">صح</button>
         <button class="opt" data-act="opt" data-id="${id}" data-i="0" data-ans="${q.answer ? 1 : 0}" data-why="${esc(q.why || '')}">غلط</button>
       </div>
-      <div class="why" data-why-for="${id}">${esc(q.why || '')}</div>
+      <div class="why" data-why-for="${id}">${glossy(q.why || '')}</div>
     </div>`;
   }
   return `<div class="ex" data-ex="${id}">
     <div class="q"><span class="qn">${ar(i + 1)}.</span> ${esc(q.q)}</div>
     <button class="btn ghost sm reveal-btn" data-act="reveal" data-id="${id}">شوفي الإجابة</button>
-    <div class="answer" data-ans-for="${id}">${esc(q.answer || '')}</div>
+    <div class="answer" data-ans-for="${id}">${glossy(q.answer || '')}</div>
   </div>`;
 }
 
