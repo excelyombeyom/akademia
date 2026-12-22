@@ -568,7 +568,8 @@ function glossy(s) {
   GLOSS_RE.lastIndex = 0;
   while ((m = GLOSS_RE.exec(t))) {
     out += esc(t.slice(last, m.index));
-    out += '<span class="gloss">' + esc(m[1].trim()) + ' = ' + esc(m[2].trim()) + '</span>';
+    const pair = esc(m[1].trim()) + ' = ' + esc(m[2].trim());
+    out += m[0].length <= 36 ? '<span class="gloss">' + pair + '</span>' : pair;
     last = m.index + m[0].length;
   }
   out += esc(t.slice(last));
