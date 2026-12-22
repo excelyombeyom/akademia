@@ -561,7 +561,7 @@ function dirOnly(s) { return isLatin(s) ? ' dir="ltr"' : ''; }
 /* Wrap every Latin run (with its trailing punctuation) in a Unicode LTR isolate,
    so an English sentence inside Arabic prose keeps ". ! ?" at its own right end. */
 const LTR_RUN_RE = /[A-Za-z][A-Za-z0-9 .,!?'\u2019"\/&%\-\u2013\u2014]*/g;
-function iso(s) {
+function iso(s, plain) {
   const t = String(s == null ? '' : s);
   if (!/[A-Za-z]/.test(t) || !/[\u0600-\u06FF]/.test(t)) return esc(t);
   let out = '', last = 0, m;
@@ -570,7 +570,8 @@ function iso(s) {
     const run = m[0].replace(/[ ]+$/, '');
     if (!run) continue;
     out += esc(t.slice(last, m.index));
-    if (run.length >= 40 && / /.test(run)) {
+    const spaces = (run.match(/ /g) || []).length;
+    if (!plain && run.length >= 26 && spaces >= 2) {
       out += '<span class="ltrb" dir="ltr">' + esc(run) + '</span>';
     } else {
       out += '\u2066' + esc(run) + '\u2069';
@@ -591,7 +592,7 @@ function glossy(s) {
   GLOSS_RE.lastIndex = 0;
   while ((m = GLOSS_RE.exec(t))) {
     out += iso(t.slice(last, m.index));
-    const pair = iso(m[1].trim()) + ' = ' + iso(m[2].trim());
+    const pair = iso(m[1].trim(), true) + ' = ' + iso(m[2].trim(), true);
     out += m[0].length <= 36 ? '<span class="gloss">' + pair + '</span>' : pair;
     last = m.index + m[0].length;
   }
