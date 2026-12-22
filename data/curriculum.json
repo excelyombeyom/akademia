@@ -13376,6 +13376,793 @@
        ]
       }
      ]
+    },
+    {
+     "id": "u2",
+     "name": "Unit 2: My Community",
+     "intro": "في الوحدة دي نتعلم إزاي نساعد مجتمعنا، ونقرأ عن مشاكل وحلول، ونعرف الدلتا والصعيد وعادتهم، ونكتب مذكرة يومية، ونصمم بوستر. وكمان النفي والسؤال في المضارع البسيط والسوابق.",
+     "lessons": [
+      {
+       "id": "e6",
+       "title": "Helping the Community",
+       "type": "Lesson 1 — مساعدة المجتمع",
+       "pages": "ص 24 و25 و26",
+       "minutes": 18,
+       "objectives": [
+        "أعرف أفعال مساعدة المجتمع بالإنجليزي.",
+        "أقرأ محادثة «Helping Hands» وأجاوب عليها.",
+        "أحكي إزاي أساعد الناس حواليا."
+       ],
+       "content": [
+        {
+         "t": "h",
+         "x": "أفعال الدرس — Vocabulary"
+        },
+        {
+         "t": "book",
+         "page": "ص 24",
+         "x": "collect · plant · clean · help · feed · volunteer"
+        },
+        {
+         "t": "list",
+         "items": [
+          "collect = يجمع · plant = يزرع · clean = ينضّف · help = يساعد · feed = يطعّم / يأكل · volunteer = يتطوّع",
+          "community = المجتمع · neighbors = الجيران · park = حديقة عامة · trash = زبالة"
+         ]
+        },
+        {
+         "t": "h",
+         "x": "المحادثة — Helping Hands"
+        },
+        {
+         "t": "book",
+         "page": "ص 25",
+         "x": "Amira and Adam are talking about how they help their community."
+        },
+        {
+         "t": "list",
+         "items": [
+          "Adam: I clean trash from the streets with my friends every Saturday.",
+          "Adam: I plant trees in the park, and sometimes I feed the dogs and cats.",
+          "Adam: My sister helps our neighbors, and she volunteers at the community park.",
+          "Amira: I collect clothes and give them to people who need them.",
+          "Adam: When we all help, we make our community great."
+         ]
+        },
+        {
+         "t": "h",
+         "x": "أكمل — Read and complete"
+        },
+        {
+         "t": "book",
+         "page": "ص 24",
+         "x": "plant – feed – collect – help – clean – volunteer"
+        },
+        {
+         "t": "list",
+         "items": [
+          "1) We volunteer to help in the park.",
+          "2) We clean the streets and collect bottles.",
+          "3) We plant flowers and trees.",
+          "4) We feed the ducks.",
+          "5) It is fun to help and make the park nice for everyone."
+         ]
+        },
+        {
+         "t": "h",
+         "x": "أكمل الجمل — Read and complete"
+        },
+        {
+         "t": "book",
+         "page": "ص 26",
+         "x": "1) They ______ the park on Fridays. 2) She ______ at the community garden."
+        },
+        {
+         "t": "list",
+         "items": [
+          "1) They clean the park on Fridays.",
+          "2) She volunteers at the community garden.",
+          "3) They plant flowers and trees in the park.",
+          "4) We help our neighbors.",
+          "5) He feeds the dogs in his street.",
+          "6) Hana and Youssef collect clothes from people."
+         ]
+        }
+       ],
+       "extra": [
+        "سؤال التفكير (ص 26): إيه اللي هيحصل لو مفيش حد ساعد؟ — المجتمع هيبقى وسخ والحدايق هتبور ومحدش هيساعد كبار السن.",
+        "الفرق بين help و volunteer: help أي مساعدة، volunteer معناها تدي وقتك من غير مقابل."
+       ],
+       "exercises": [
+        {
+         "t": "mcq",
+         "q": "We ______ flowers and trees in the park.",
+         "options": [
+          "feed",
+          "plant",
+          "collect",
+          "clean"
+         ],
+         "answer": 1,
+         "why": "بنزرع الورد والشجر — plant (الكتاب ص 24)."
+        },
+        {
+         "t": "mcq",
+         "q": "She ______ at the community park.",
+         "options": [
+          "volunteers",
+          "volunteer",
+          "volunteering",
+          "is volunteer"
+         ],
+         "answer": 0,
+         "why": "she → نضيف s: volunteers (الكتاب ص 25)."
+        },
+        {
+         "t": "mcq",
+         "q": "Amira collects ______ and gives them to people who need them.",
+         "options": [
+          "bottles",
+          "clothes",
+          "coins",
+          "books"
+         ],
+         "answer": 1,
+         "why": "أميرة بتجمع هدوم — clothes (الكتاب ص 25)."
+        },
+        {
+         "t": "mcq",
+         "q": "What does Adam do every Saturday?",
+         "options": [
+          "He cleans trash from the streets.",
+          "He goes to the market.",
+          "He plants trees at school.",
+          "He feeds the ducks."
+         ],
+         "answer": 0,
+         "why": "آدم بينضف الزبالة من الشوارع كل سبت (الكتاب ص 25)."
+        },
+        {
+         "t": "tf",
+         "q": "Adam feeds the dogs and cats.",
+         "answer": true,
+         "why": "آدم بيطعمي الكلاب والقطط (الكتاب ص 25)."
+        }
+       ],
+       "review": [
+        {
+         "t": "mcq",
+         "q": "Which word means to give your time to help without money?",
+         "options": [
+          "feed",
+          "volunteer",
+          "collect",
+          "plant"
+         ],
+         "answer": 1,
+         "why": "volunteer = يتطوّع (الكتاب ص 24)."
+        },
+        {
+         "t": "tf",
+         "q": "When we all help, we make our community great.",
+         "answer": true,
+         "why": "لما كلنا نساعد، المجتمع يبقى أحسن (الكتاب ص 25)."
+        }
+       ]
+      },
+      {
+       "id": "e7",
+       "title": "Community Problems and Solutions",
+       "type": "Lesson 2 — مشاكل وحلول",
+       "pages": "ص 27 و28 و29",
+       "minutes": 20,
+       "objectives": [
+        "أقرأ نص «Ali and Mona Make a Difference».",
+        "أستخدم النفي والسؤال في المضارع البسيط (don't / doesn't / do / does).",
+        "أقترح حلول لمشاكل في المجتمع."
+       ],
+       "content": [
+        {
+         "t": "h",
+         "x": "كلمات الدرس — Vocabulary"
+        },
+        {
+         "t": "book",
+         "page": "ص 27",
+         "x": "problems · solutions · traffic · trash · bins · dirty · fewer"
+        },
+        {
+         "t": "list",
+         "items": [
+          "problem = مشكلة · solution = حل · traffic = زحمة مرور · trash = زبالة · bin = سلة زبالة",
+          "dirty = وسخ · solve = يحل · instead = بدل من · fewer = أقل"
+         ]
+        },
+        {
+         "t": "h",
+         "x": "النص — Ali and Mona Make a Difference"
+        },
+        {
+         "t": "book",
+         "page": "ص 27",
+         "x": "Our community has many problems, so let's talk about them. / Let's also discuss solutions to fix them."
+        },
+        {
+         "t": "list",
+         "items": [
+          "المشكلة الأولى: زحمة المرور (traffic) الصبح، خاصة قرب المدارس",
+          "الحل: نستخدم أتوبيس المدرسة بدل العربية، فيبقى فيه عربيات أقل (fewer cars) على الطريق",
+          "المشكلة التانية: الزبالة (trash) على الأرض بتخلي الشوارع وسخة (dirty)",
+          "الحل: سلات زبالة (bins) في كل مكان والناس ترمي فيها، فالشارع بقى نضيف"
+         ]
+        },
+        {
+         "t": "h",
+         "x": "قاعدة الدرس — Present Simple: النفي والسؤال"
+        },
+        {
+         "t": "book",
+         "page": "ص 29",
+         "x": "Use the present simple for daily habits and routines."
+        },
+        {
+         "t": "list",
+         "items": [
+          "النفي مع I / you / we / they: don't + الفعل → Cars don't move quickly in the morning.",
+          "النفي مع he / she / it: doesn't + الفعل → She doesn't need to use cars every day.",
+          "السؤال مع I / you / we / they: Do + الفاعل + الفعل → Do you know how to solve this problem?",
+          "السؤال مع he / she / it: Does + الفاعل + الفعل → Does your street have this problem?",
+          "مهم: بعد doesn't و does الفعل بيرجع لأصله من غير s"
+         ]
+        },
+        {
+         "t": "h",
+         "x": "صحّح الخطأ — Read and correct the mistake"
+        },
+        {
+         "t": "book",
+         "page": "ص 29",
+         "x": "1) She don't like pollution. 2) They doesn't use trash bins. 3) Do he take the bus to school? 4) Does cars move quickly in the morning?"
+        },
+        {
+         "t": "list",
+         "items": [
+          "1) She doesn't like pollution.",
+          "2) They don't use trash bins.",
+          "3) Does he take the bus to school?",
+          "4) Do cars move quickly in the morning?"
+         ]
+        },
+        {
+         "t": "h",
+         "x": "حلّل النص — Read and match"
+        },
+        {
+         "t": "book",
+         "page": "ص 28",
+         "x": "Problems: 1) Traffic is bad near schools. 2) Trash is thrown on the ground."
+        },
+        {
+         "t": "list",
+         "items": [
+          "1) → b) Use the school bus instead of cars.",
+          "2) → a) Put bins everywhere."
+         ]
+        }
+       ],
+       "extra": [
+        "سؤال ص 28: فكّري في مشكلة تانية في مجتمعك واقترحي حل ليها، زي ضوضاء أو مياه مهدورة.",
+        "قاعدة سريعة: he / she / it بتاخد does و doesn't، والباقي do و don't."
+       ],
+       "exercises": [
+        {
+         "t": "mcq",
+         "q": "She ______ like pollution.",
+         "options": [
+          "don't",
+          "doesn't",
+          "isn't",
+          "not"
+         ],
+         "answer": 1,
+         "why": "she → doesn't (الكتاب ص 29)."
+        },
+        {
+         "t": "mcq",
+         "q": "______ they collect plastic bottles from the street?",
+         "options": [
+          "Does",
+          "Do",
+          "Is",
+          "Are"
+         ],
+         "answer": 1,
+         "why": "they → Do (الكتاب ص 37)."
+        },
+        {
+         "t": "mcq",
+         "q": "Cars ______ move quickly in the morning.",
+         "options": [
+          "doesn't",
+          "don't",
+          "isn't",
+          "aren't"
+         ],
+         "answer": 1,
+         "why": "Cars جمع → don't (الكتاب ص 29)."
+        },
+        {
+         "t": "mcq",
+         "q": "What is the solution for traffic near schools?",
+         "options": [
+          "Buy more cars.",
+          "Use the school bus instead of cars.",
+          "Leave car engines running.",
+          "Walk on the road."
+         ],
+         "answer": 1,
+         "why": "الحل: أتوبيس المدرسة بدل العربيات (الكتاب ص 27)."
+        },
+        {
+         "t": "tf",
+         "q": "Throwing trash on the ground makes the streets clean.",
+         "answer": false,
+         "why": "الزبالة على الأرض بتخلي الشارع وسخ dirty (الكتاب ص 27 و28)."
+        }
+       ],
+       "review": [
+        {
+         "t": "mcq",
+         "q": "Correct the sentence: They doesn't use trash bins.",
+         "options": [
+          "They don't use trash bins.",
+          "They doesn't uses trash bins.",
+          "They not use trash bins.",
+          "They isn't use trash bins."
+         ],
+         "answer": 0,
+         "why": "they → don't (الكتاب ص 29)."
+        },
+        {
+         "t": "tf",
+         "q": "After doesn't, the verb goes back to its base form.",
+         "answer": true,
+         "why": "بعد doesn't الفعل بيرجع لأصله من غير s (الكتاب ص 29)."
+        }
+       ]
+      },
+      {
+       "id": "e8",
+       "title": "Egypt, My Culture",
+       "type": "Lesson 3 — ثقافتنا المصرية",
+       "pages": "ص 30 و31 و32 و33",
+       "minutes": 20,
+       "objectives": [
+        "أقرأ عن الدلتا والصعيد وعاداتهم.",
+        "أفرّق بين صوتي /f/ و /v/.",
+        "أستخدم السوابق (prefixes) لعمل عكس الكلمة."
+       ],
+       "content": [
+        {
+         "t": "h",
+         "x": "النص — Egypt: My Culture"
+        },
+        {
+         "t": "book",
+         "page": "ص 30",
+         "x": "Egypt has two special regions: the Delta in the north and Upper Egypt in the south. Each region has its traditions and culture."
+        },
+        {
+         "t": "list",
+         "items": [
+          "الدلتا (the Delta) في الشمال: بيحتفلوا بمهرجان الربيع (Spring Festival) بالزينة والأكل، والفلاحين بيزرعوا الأرز والقطن",
+          "الصعيد (Upper Egypt) في الجنوب: بيحتفلوا بحصاد القصب (sugar cane harvest)، بيعملوا فخار (pottery) وسجاد ملوّن بإيديهم",
+          "في النوبة (Nubia) البيوت مرسومة بألوان زاهية وتصميمات خاصة",
+          "اللبس: في الدلتا جلابية أو هدوم حديثة، وفي الصعيد جلابية وعمّة (turban) وسيدات بلبس ملوّن",
+          "رغم الاختلاف، المصريين فخورين بثقافتهم (proud of their culture) وبيحبوا يحتفلوا مع بعض"
+         ]
+        },
+        {
+         "t": "h",
+         "x": "الأصوات — Pronunciation: /f/ and /v/"
+        },
+        {
+         "t": "book",
+         "page": "ص 32",
+         "x": "The /f/ sound is voiceless — your throat doesn't vibrate, like in \"fish\". The /v/ sound is voiced — your throat vibrates, like in \"van\"."
+        },
+        {
+         "t": "list",
+         "items": [
+          "صوت /f/: forest, flag, factory, frog",
+          "صوت /v/: van, view, violin, vest"
+         ]
+        },
+        {
+         "t": "h",
+         "x": "السوابق — Prefixes"
+        },
+        {
+         "t": "book",
+         "page": "ص 33",
+         "x": "A prefix is a small group of letters added to the beginning of a word to change its meaning. dis = not or opposite, il = not, ir = not"
+        },
+        {
+         "t": "list",
+         "items": [
+          "like → dislike · legal → illegal · regular → irregular",
+          "appear → disappear · logical → illogical · responsible → irresponsible · honest → dishonest · relevant → irrelevant"
+         ]
+        },
+        {
+         "t": "h",
+         "x": "صح أم خطأ — Read and write T or F"
+        },
+        {
+         "t": "book",
+         "page": "ص 31",
+         "x": "1) Upper Egypt is in the south. 2) People grow sugar cane in the Delta. 3) Houses are painted in bright colors in Nubia. 4) Nobody makes crafts in the Delta region."
+        },
+        {
+         "t": "list",
+         "items": [
+          "1) True  2) False — القصب في الصعيد مش الدلتا  3) True  4) False — في الدلتا بيصنعوا حرف (crafts)"
+         ]
+        }
+       ],
+       "extra": [
+        "سؤال ص 31 للمناقشة: إيه المهرجانات اللي بتحتفلي بيها؟ وإزاي بتحتفلي مع عيلتك؟",
+        "السوابق بتغيّر المعنى من غير ما تغيّر الكلمة نفسها: honest → dishonest."
+       ],
+       "exercises": [
+        {
+         "t": "mcq",
+         "q": "Upper Egypt is in the ______ of Egypt.",
+         "options": [
+          "north",
+          "south",
+          "east",
+          "west"
+         ],
+         "answer": 1,
+         "why": "الصعيد في الجنوب (الكتاب ص 30)."
+        },
+        {
+         "t": "mcq",
+         "q": "People in Upper Egypt celebrate the ______ harvest.",
+         "options": [
+          "rice",
+          "cotton",
+          "sugar cane",
+          "wheat"
+         ],
+         "answer": 2,
+         "why": "بيحتفلوا بحصاد القصب (الكتاب ص 30)."
+        },
+        {
+         "t": "mcq",
+         "q": "Which word has the /v/ sound?",
+         "options": [
+          "forest",
+          "flag",
+          "violin",
+          "factory"
+         ],
+         "answer": 2,
+         "why": "violin فيها صوت /v/ (الكتاب ص 32)."
+        },
+        {
+         "t": "mcq",
+         "q": "The opposite of \"legal\" is ______.",
+         "options": [
+          "illegal",
+          "dislegal",
+          "unlegal",
+          "inlegal"
+         ],
+         "answer": 0,
+         "why": "legal → illegal (الكتاب ص 33)."
+        },
+        {
+         "t": "tf",
+         "q": "Houses in Nubia are painted in bright colors.",
+         "answer": true,
+         "why": "بيوت النوبة مرسومة بألوان زاهية (الكتاب ص 30 و31)."
+        }
+       ],
+       "review": [
+        {
+         "t": "mcq",
+         "q": "The opposite of \"honest\" is ______.",
+         "options": [
+          "unhonest",
+          "dishonest",
+          "inhonest",
+          "ilhonest"
+         ],
+         "answer": 1,
+         "why": "honest → dishonest (الكتاب ص 33)."
+        },
+        {
+         "t": "tf",
+         "q": "Egyptians are proud of their culture.",
+         "answer": true,
+         "why": "المصريين فخورين بثقافتهم (الكتاب ص 30)."
+        }
+       ]
+      },
+      {
+       "id": "e9",
+       "title": "Writing: A Diary Entry",
+       "type": "Lesson 4 — كتابة مذكرات",
+       "pages": "ص 34 و35",
+       "minutes": 15,
+       "objectives": [
+        "أقرأ نموذج مذكرة يومية عن تاريخ المجتمع.",
+        "أعرف خطوات كتابة مذكرة يومية.",
+        "أكتب مذكرة عن تاريخ مجتمعي."
+       ],
+       "content": [
+        {
+         "t": "h",
+         "x": "نموذج المذكرة — Hana's Diary"
+        },
+        {
+         "t": "book",
+         "page": "ص 34",
+         "x": "March 15, 2025 — Dear diary, Today, Grandpa told me amazing stories about our community's history."
+        },
+        {
+         "t": "list",
+         "items": [
+          "من خمسين سنة (fifty years ago) كان فيه سوق قديم بخشب، والناس بتبيع فاكهة وخضار كل صباح",
+          "المباني العالية مكانتش موجودة (weren't here then)، وكان فيه بيوت صغيرة بحدايق جميلة",
+          "كان فيه محطة قطر صغيرة (train station) مكان السوق دلوقتي",
+          "الجد ورّاها صور قديمة (old photos) وشافت المدرسة القديمة اللي لسه واقفة",
+          "ختمت: Yours truly, Hana"
+         ]
+        },
+        {
+         "t": "h",
+         "x": "خطوات الكتابة — How to Write a Diary Entry"
+        },
+        {
+         "t": "book",
+         "page": "ص 35",
+         "x": "1. Start with the date. 2. Write a greeting. 3. Add details. 4. End with a closing."
+        },
+        {
+         "t": "list",
+         "items": [
+          "التاريخ في أول الصفحة",
+          "التحية: Dear diary, أو Hello diary,",
+          "التفاصيل: اتكلمتي مع مين، سمعتي إيه، وحسيتي بإيه",
+          "الخاتمة: Yours truly, وبعدها اسمك"
+         ]
+        }
+       ],
+       "extra": [
+        "المذكرة بتتكتب بضمير المتكلم (I) وبزمن الماضي عن اللي حصل.",
+        "جرّبي تكتبي أربع فقرات زي الكتاب: اللي عرفتيه، إيه اللي اتغير، إيه اللي بيخليك فخورة، وإيه اللي عايزة تعرفيه."
+       ],
+       "exercises": [
+        {
+         "t": "mcq",
+         "q": "A diary entry starts with ______.",
+         "options": [
+          "the closing",
+          "the date",
+          "a question",
+          "a title"
+         ],
+         "answer": 1,
+         "why": "بنبدأ بالتاريخ (الكتاب ص 35)."
+        },
+        {
+         "t": "mcq",
+         "q": "What did the neighborhood look like 50 years ago?",
+         "options": [
+          "Tall buildings and busy streets.",
+          "Small houses with beautiful gardens.",
+          "Big shopping malls and lots of cars.",
+          "Quiet farms and lots of animals."
+         ],
+         "answer": 1,
+         "why": "بيوت صغيرة بحدايق جميلة (الكتاب ص 34)."
+        },
+        {
+         "t": "mcq",
+         "q": "What did the community build together many years ago?",
+         "options": [
+          "the supermarket",
+          "the school",
+          "the park",
+          "the library"
+         ],
+         "answer": 1,
+         "why": "الناس ساعدوا يبنوا المدرسة مع بعض (الكتاب ص 34)."
+        },
+        {
+         "t": "mcq",
+         "q": "How does a diary entry end?",
+         "options": [
+          "With a question",
+          "With the date",
+          "With Yours truly and your name",
+          "With a picture"
+         ],
+         "answer": 2,
+         "why": "بتنتهي بـ Yours truly والاسم (الكتاب ص 35)."
+        },
+        {
+         "t": "tf",
+         "q": "A diary greeting can be \"Dear diary,\".",
+         "answer": true,
+         "why": "التحية ممكن تكون Dear diary (الكتاب ص 35)."
+        }
+       ],
+       "review": [
+        {
+         "t": "mcq",
+         "q": "Which detail belongs in a diary entry?",
+         "options": [
+          "What you heard and how you felt",
+          "A shopping list",
+          "A football score",
+          "A phone number"
+         ],
+         "answer": 0,
+         "why": "التفاصيل: اللي سمعتيه وحسيتي بيه (الكتاب ص 35)."
+        },
+        {
+         "t": "tf",
+         "q": "We use the past tense to tell what happened in a diary.",
+         "answer": true,
+         "why": "بنحكي عن اللي حصل في الماضي (الكتاب ص 34)."
+        }
+       ]
+      },
+      {
+       "id": "e10",
+       "title": "Think and Create: A Poster",
+       "type": "Lesson 5 + Quick Review",
+       "pages": "ص 36 و37",
+       "minutes": 12,
+       "objectives": [
+        "أصمم بوستر عن حل مشكلة في المجتمع.",
+        "أراجع أفعال الوحدة والنفي والسؤال."
+       ],
+       "content": [
+        {
+         "t": "h",
+         "x": "البوستر — Let's Stop Air Pollution"
+        },
+        {
+         "t": "book",
+         "page": "ص 36",
+         "x": "Make a poster about ways to solve a community problem."
+        },
+        {
+         "t": "list",
+         "items": [
+          "عنوان واضح (a clear title) زي Let's Stop Air Pollution",
+          "صور أو رسومات (pictures or drawings)",
+          "حلين أو تلاتة (2-3 solutions): نمشي أو نستخدم العجلة، نزرع شجر، نقلل البلاستيك، نحافظ على نظافة المجتمع"
+         ]
+        },
+        {
+         "t": "h",
+         "x": "مراجعة سريعة — Quick Review"
+        },
+        {
+         "t": "book",
+         "page": "ص 37",
+         "x": "Read and complete with do/does or don't/doesn't."
+        },
+        {
+         "t": "list",
+         "items": [
+          "1) I don't go to school by car.",
+          "2) Do they collect plastic bottles from the street?",
+          "3) He doesn't throw trash in the bin. (في الكتاب الجملة غلط، الصح: He doesn't throw trash on the ground.)",
+          "4) Does she help her community?",
+          "5) Do you volunteer?"
+         ]
+        },
+        {
+         "t": "book",
+         "page": "ص 37",
+         "x": "Look and write: 1) feed 2) collect 3) help 4) plant 5) volunteer 6) clean"
+        },
+        {
+         "t": "list",
+         "items": [
+          "1) feed  2) collect  3) help  4) plant  5) volunteer  6) clean"
+         ]
+        }
+       ],
+       "extra": [
+        "راجعي الوحدة: أفعال المساعدة، النفي والسؤال، الدلتا والصعيد، السوابق، والمذكرة.",
+        "البوستر لازم يبقى بسيط وواضح: عنوان + صور + حلول قليلة ومفهومة."
+       ],
+       "exercises": [
+        {
+         "t": "mcq",
+         "q": "I ______ go to school by car.",
+         "options": [
+          "doesn't",
+          "don't",
+          "isn't",
+          "am not"
+         ],
+         "answer": 1,
+         "why": "I → don't (الكتاب ص 37)."
+        },
+        {
+         "t": "mcq",
+         "q": "______ she help her community?",
+         "options": [
+          "Do",
+          "Does",
+          "Is",
+          "Are"
+         ],
+         "answer": 1,
+         "why": "she → Does (الكتاب ص 37)."
+        },
+        {
+         "t": "mcq",
+         "q": "A poster should include ______.",
+         "options": [
+          "only pictures",
+          "a clear title and 2-3 solutions",
+          "a long story",
+          "a phone number"
+         ],
+         "answer": 1,
+         "why": "عنوان واضح وحلول من 2 لـ3 (الكتاب ص 36)."
+        },
+        {
+         "t": "mcq",
+         "q": "Fifty years ago, the neighborhood was ______.",
+         "options": [
+          "the same",
+          "different",
+          "empty",
+          "a factory"
+         ],
+         "answer": 1,
+         "why": "من خمسين سنة المجتمع كان مختلف (الكتاب ص 34 و37)."
+        },
+        {
+         "t": "tf",
+         "q": "You should walk or cycle to school to stop air pollution.",
+         "answer": true,
+         "why": "المشي والعجلة بيقللوا تلوث الهوا (الكتاب ص 36 و37)."
+        }
+       ],
+       "review": [
+        {
+         "t": "mcq",
+         "q": "Which one is a solution for air pollution?",
+         "options": [
+          "Plant trees in your community.",
+          "Use more cars.",
+          "Leave engines running.",
+          "Throw trash on the ground."
+         ],
+         "answer": 0,
+         "why": "زراعة الشجر حل لتلوث الهوا (الكتاب ص 36)."
+        },
+        {
+         "t": "tf",
+         "q": "The opposite of \"regular\" is \"irregular\".",
+         "answer": true,
+         "why": "regular → irregular (الكتاب ص 33)."
+        }
+       ]
+      }
+     ]
     }
    ]
   }
