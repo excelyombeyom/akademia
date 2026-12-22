@@ -982,7 +982,11 @@ async function initViewer(bookId) {
   try {
     if (!window.pdfjsLib) throw new Error('pdfjs not loaded');
     window.pdfjsLib.GlobalWorkerOptions.workerSrc = 'vendor/pdf.worker.min.js';
-    const doc = await window.pdfjsLib.getDocument({ url: b.local }).promise;
+    const doc = await window.pdfjsLib.getDocument({
+      url: b.local,
+      disableFontFace: true,
+      useSystemFonts: false
+    }).promise;
     pdfState.doc = doc;
     pdfState.pages = doc.numPages;
     if (status) status.style.display = 'none';
@@ -1009,6 +1013,16 @@ async function renderPdfPage(num) {
   pdfState.page = num;
   const info = $('#pdf-pageinfo');
   if (info) info.textContent = `صفحة ${ar(num)} من ${ar(pdfState.pages)}`;
+  preloadPage(num + 1);
+}
+
+function preloadPage(num) {
+  const doc = pdfState.doc;
+  if (!doc || num > pdfState.pages) return;
+  if (!pdfState.preloaded) pdfState.preloaded = {};
+  if (pdfState.preloaded[num]) return;
+  pdfState.preloaded[num] = true;
+  doc.getPage(num).catch(() => {});
 }
 
 /* ============ settings ============ */
