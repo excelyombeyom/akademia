@@ -401,7 +401,7 @@ async function viewHome() {
 
 function subjectCard(sub, idx) {
   const st = subjectStats(sub);
-  const count = st.total ? `${ar(st.read)} من ${ar(st.total)} درس` : '';
+  const count = st.total ? `خلصتي ${ar(st.read)} من ${ar(st.total)} درس` : '';
   const desc = sub.desc ? (count ? `${sub.desc} · ${count}` : sub.desc) : count;
   return `<a class="subject-card" href="#/subject/${sub.id}">
     <div class="ico t${idx % 6}">${subIcon(sub)}</div>
@@ -487,7 +487,7 @@ async function viewSubject(params) {
   }).join('');
 
   return `
-  ${topbar(sub.name, `${ar(st.read)} من ${ar(st.total)} درس`, true)}
+  ${topbar(sub.name, `خلصتي ${ar(st.read)} من ${ar(st.total)} درس`, true)}
   ${sub.source ? `<div class="card tight"><div class="muted small">المصدر: ${esc(sub.source)}</div></div>` : ''}
   ${units || '<div class="empty">مفيش دروس في المادة دي لسه</div>'}
   `;
