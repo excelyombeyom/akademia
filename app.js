@@ -624,9 +624,9 @@ function qLine(q, i) {
   const s = splitQ(q.q);
   const latin = isLatin(s.main);
   const body = latin ? '<span dir="ltr" class="ltr">' + glossy(s.main) + '</span>' : glossy(s.main);
-  const ar = s.ar ? '<div class="qar" dir="rtl">' + esc(s.ar) + '</div>' : '';
+  const hint = s.ar ? '<div class="qar" dir="rtl">' + esc(s.ar) + '</div>' : '';
   return '<div class="q"' + (latin ? ' dir="ltr" style="text-align:left"' : '') +
-    '><span class="qn">' + ar(i + 1) + '.</span> ' + body + ar + '</div>';
+    '><span class="qn">' + ar(i + 1) + '.</span> ' + body + hint + '</div>';
 }
 
 function renderExercise(q, lid, group, i) {
