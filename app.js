@@ -257,6 +257,7 @@ window.addEventListener('DOMContentLoaded', () => { render(); });
 function topbar(title, sub, back) {
   return `<div class="topbar ${back ? 'with-back' : ''}">
     ${back ? `<button class="back-btn" data-act="back">›</button>` : ''}
+    ${!back ? `<div class="logo">أ</div>` : ''}
     <div style="flex:1">
       <h1>${esc(title)}</h1>
       ${sub ? `<div class="sub">${esc(sub)}</div>` : ''}
@@ -271,10 +272,36 @@ function bar(pct, gold) {
 }
 
 
-const TYPE_ICON = { 'استماع': '🎧', 'قراءة': '📖', 'نحو': '✎', 'إملاء': '✍', 'شعر': '✒' };
-function typeIcon(l) { return TYPE_ICON[l.type] || '•'; }
+const TYPE_SVG = {
+  'استماع': '<path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="2.5" y="14" width="4" height="6" rx="2"/><rect x="17.5" y="14" width="4" height="6" rx="2"/>',
+  'قراءة': '<path d="M4 5.5h6a2 2 0 0 1 2 2V19a2 2 0 0 0-2-2H4z"/><path d="M20 5.5h-4a2 2 0 0 0-2 2V19a2 2 0 0 1 2-2h4z"/>',
+  'نحو': '<path d="M4 19.5h16"/><path d="M7 19.5V9"/><path d="M12 19.5V5"/><path d="M17 19.5v-7"/>',
+  'إملاء': '<path d="M4 20l4-1 10-10a2.1 2.1 0 0 0-3-3L5 16l-1 4z"/><path d="M14.5 6.5l3 3"/>',
+  'شعر': '<path d="M20 4c-6 1-11 4.5-13 9l-1.5 4.5L10 16c4.5-2 8-7 10-12z"/><path d="M6.5 17.5 4 20"/>'
+};
+function typeIcon(l) {
+  const p = TYPE_SVG[l.type] || '<circle cx="12" cy="12" r="4"/>';
+  return `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${p}</svg>`;
+}
 
 /* ============ home ============ */
+
+/* ---------- subject icons (line style) ---------- */
+const SUB_ICONS = {
+  book: '<path d="M4 5.5h6a2 2 0 0 1 2 2V19a2 2 0 0 0-2-2H4z"/><path d="M20 5.5h-4a2 2 0 0 0-2 2V19a2 2 0 0 1 2-2h4z"/>',
+  language: '<path d="M4 6h9"/><path d="M8.5 6v1.5c0 4-2 7-4.5 8.5"/><path d="M6 11c1.2 2.4 3 4 5.5 5"/><path d="M13 19l3.5-9 3.5 9"/><path d="M14.4 16h4.2"/>',
+  math: '<rect x="4" y="3.5" width="16" height="17" rx="3"/><path d="M8 8h3"/><path d="M9.5 6.5v3"/><path d="M14 8h2.5"/><path d="M8 15l2.5 2.5"/><path d="M10.5 15L8 17.5"/><path d="M14 15h2.5"/><path d="M14 17.5h2.5"/>',
+  science: '<path d="M9.5 3.5h5"/><path d="M10.5 3.5v5.2L5.8 17a2.2 2.2 0 0 0 1.9 3.4h8.6a2.2 2.2 0 0 0 1.9-3.4l-4.7-8.3V3.5"/><path d="M7.6 14.5h8.8"/>',
+  map: '<path d="M9 4.5 4 6.5v13l5-2 6 2 5-2v-13l-5 2-6-2z"/><path d="M9 4.5v13"/><path d="M15 6.5v13"/>',
+  faith: '<path d="M12 3.5c1.8 1.6 2.8 3.4 2.8 5.2 0 1.6-1 2.9-2.8 3.9-1.8-1-2.8-2.3-2.8-3.9 0-1.8 1-3.6 2.8-5.2z"/><path d="M5 20.5c0-3.3 3.1-5.5 7-5.5s7 2.2 7 5.5"/>',
+  tech: '<rect x="3" y="4.5" width="18" height="12" rx="2.5"/><path d="M8.5 20.5h7"/><path d="M12 16.5v4"/>',
+  pen: '<path d="M4 20l4-1 10-10a2.1 2.1 0 0 0-3-3L5 16l-1 4z"/><path d="M14.5 6.5l3 3"/>'
+};
+function subIcon(sub) {
+  const key = SUB_ICONS[sub.icon] ? sub.icon : 'book';
+  return `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${SUB_ICONS[key]}</svg>`;
+}
+
 async function viewHome() {
   const cur = await curriculum();
   const q = await quran();
@@ -284,60 +311,74 @@ async function viewHome() {
   const qs = quranStats(q);
   const today = dayKey();
   const todayItems = (S.log || []).filter((e) => dayKey(new Date(e.t)) === today);
-  const last = (S.log || []).slice(-1)[0];
 
-  const greet = S.name ? `أهلاً يا ${esc(S.name)}` : 'أهلاً بيكي';
-  const dateLine = `${DAYS[new Date().getDay()]} ${ar(new Date().getDate())} ${monthName(new Date().getMonth())}`;
+  const hour = new Date().getHours();
+  const greetWord = hour < 12 ? 'صباحك جميل' : (hour < 18 ? 'نهارك جميل' : 'مساؤك جميل');
+  const who = S.name ? `يا ${esc(S.name)}` : 'يا بطلة';
+
+  const subjects = (cur.subjects || []).slice(0, 4).map((sub, i) => subjectCard(sub, i)).join('');
 
   return `
   ${topbar('أكاديمية', `${cur.meta?.grade || ''} — ${cur.meta?.term || ''}`)}
   <div class="card hero">
-    <div class="greet">${greet}</div>
-    <div class="muted small">${dateLine}</div>
-    <div class="spacer"></div>
-    ${
-      last
-        ? `<div class="row-item" style="border:0;padding:0">
-             <div class="avatar gold">↺</div>
-             <div class="txt"><div class="t">كمّلي من حيث وقفتي</div><div class="s">${esc(last.l)}</div></div>
-           </div>`
-        : `<div class="muted">أول خطوة: افتحي المنهج أو المصحف وابدأي.</div>`
-    }
-    <div class="spacer"></div>
-    <div class="btn-row">
-      <button class="btn" data-act="go" data-to="#/curriculum">المنهج</button>
-      <button class="btn gold" data-act="go" data-to="#/quran">المصحف</button>
+    <div class="greet"><span class="spark">✦</span> أهلاً يا بطلة</div>
+    <h2>${greetWord} ${who}!</h2>
+    <p class="lede">مستعدة نكتشف حاجة جديدة النهاردة؟ كل محاولة منك نجاح يستاهل نجمة.</p>
+    <div class="cta-row">
+      <button class="btn" data-act="go" data-to="#/curriculum">يلا نبدأ نتعلم
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 6l-6 6 6 6"/></svg></button>
+      <span class="note"><span class="star">★</span> أنتِ قادرة</span>
     </div>
   </div>
 
-  <div class="section-title">إنجاز النهاردة</div>
+  <div class="section-head">
+    <div class="head-row">
+      <div>
+        <div class="eyebrow">عالم من المعرفة</div>
+        <h2>نبدأ بأي مادة المفضلة؟</h2>
+        <div class="hint">اختاري مادة وابدئي مغامرة تعليمية جديدة.</div>
+      </div>
+      <a class="link" href="#/curriculum">عرض كل المواد ‹</a>
+    </div>
+  </div>
+  ${subjects || '<div class="empty"><div class="big">▤</div>مفيش مواد لسه</div>'}
+
+  <div class="section-head"><div class="eyebrow">إنجاز النهاردة</div><h2>خطواتك الصغيرة</h2></div>
   <div class="stats">
-    <div class="stat"><div class="n">${ar(todayItems.filter((e) => e.k === 'lesson').length)}</div><div class="l">درس خلصتيه</div></div>
-    <div class="stat"><div class="n">${ar(todayItems.filter((e) => e.k === 'review').length)}</div><div class="l">مراجعة</div></div>
-    <div class="stat gold"><div class="n">${ar(todayItems.filter((e) => e.k === 'ayah').length)}</div><div class="l">آية حفظتيها</div></div>
-    <div class="stat"><div class="n">${ar(streak())}</div><div class="l">أيام متتالية</div></div>
+    <div class="stat t-pink"><div class="n">${ar(todayItems.filter((e) => e.k === 'lesson').length)}</div><div class="l">درس خلصتيه</div></div>
+    <div class="stat t-lav"><div class="n">${ar(todayItems.filter((e) => e.k === 'review').length)}</div><div class="l">مراجعة</div></div>
+    <div class="stat t-mint"><div class="n">${ar(todayItems.filter((e) => e.k === 'ayah').length)}</div><div class="l">آية حفظتيها</div></div>
+    <div class="stat t-gold"><div class="n">${ar(streak())}</div><div class="l">أيام متتالية</div></div>
   </div>
 
-  <div class="section-title">الجملة كلها</div>
-  <div class="card">
-    <div class="row-item" style="border:0;padding:0 0 10px">
-      <div class="avatar">▤</div>
-      <div class="txt"><div class="t">المنهج</div><div class="s">${ar(doneRead)} من ${ar(ls.length)} درس · ${ar(doneRev)} مراجعة</div></div>
-      <div class="chev">›</div>
+  <div class="section-head"><div class="eyebrow">نور قلبي</div><h2>المصحف</h2>
+    <div class="hint">${ar(qs.ayahsMem)} آية محفوظة · ${ar(qs.surahsDone)} سورة كاملة</div></div>
+  <div class="card tight">
+    <div class="bar-row">${bar(q.ayahCount ? (qs.ayahsMem / q.ayahCount) * 100 : 0, true)}
+      <div class="pct">${ar(qs.ayahsMem)}/${ar(q.ayahCount)}</div></div>
+    <div class="btn-row" style="margin-top:12px">
+      <button class="btn sm" data-act="go" data-to="#/quran">افتحي المصحف</button>
+      <button class="btn ghost sm" data-act="go" data-to="#/progress">تقدّمي</button>
     </div>
-    ${bar(ls.length ? (doneRead / ls.length) * 100 : 0)}
-    <div class="spacer"></div>
-    <div class="row-item" style="border:0;padding:10px 0 10px">
-      <div class="avatar gold">۩</div>
-      <div class="txt"><div class="t">المصحف</div><div class="s">${ar(qs.ayahsMem)} آية محفوظة · ${ar(qs.surahsDone)} سورة كاملة</div></div>
-      <div class="chev">›</div>
-    </div>
-    ${bar(q.ayahCount ? (qs.ayahsMem / q.ayahCount) * 100 : 0, true)}
   </div>
 
   ${needsBackup() ? backupBanner() : ''}
   ${installBanner()}
   `;
+}
+
+function subjectCard(sub, idx) {
+  const st = subjectStats(sub);
+  const desc = sub.desc || (st.total ? `${ar(st.read)} من ${ar(st.total)} درس` : '');
+  return `<a class="subject-card" href="#/subject/${sub.id}">
+    <div class="ico t${idx % 6}">${subIcon(sub)}</div>
+    <div class="txt">
+      <div class="t">${esc(sub.name)}</div>
+      <div class="d">${esc(desc)}</div>
+    </div>
+    <div class="n">${ar(idx + 1)}</div>
+    <div class="chev">‹</div>
+  </a>`;
 }
 
 function monthName(m) {
@@ -363,31 +404,20 @@ async function viewCurriculum() {
   const ls = allLessons(cur);
   const doneRead = ls.filter((x) => lstate(x.sub.id, x.lesson.id).read).length;
 
-  const cards = (cur.subjects || []).map((sub) => {
-    const st = subjectStats(sub);
-    const pct = st.total ? (st.read / st.total) * 100 : 0;
-    return `<a class="card" href="#/subject/${sub.id}" style="display:block;color:inherit">
-      <div class="row-item" style="border:0;padding:0 0 10px">
-        <div class="avatar ${sub.emoji ? '' : 'gold'}">${esc(sub.emoji || '▤')}</div>
-        <div class="txt">
-          <div class="t">${esc(sub.name)}</div>
-          <div class="s">${ar(st.read)} من ${ar(st.total)} درس · ${ar(st.reviewed)} مراجعة</div>
-        </div>
-        <div class="chev">›</div>
-      </div>
-      ${bar(pct)}
-    </a>`;
-  }).join('');
+  const cards = (cur.subjects || []).map((sub, i) => subjectCard(sub, i)).join('');
 
   return `
   ${topbar('المنهج', cur.meta?.grade || '')}
-  ${cur.meta?.note ? `<div class="banner"><div class="grow">${esc(cur.meta.note)}</div></div>` : ''}
   <div class="card tight">
     <div class="bar-row">${bar(ls.length ? (doneRead / ls.length) * 100 : 0)}
       <div class="pct">${ar(doneRead)}/${ar(ls.length)}</div></div>
+    <div class="muted small" style="margin-top:8px">${ar(doneRead)} درس خلصتيه من ${ar(ls.length)} — كل درس فيه صفحته في الكتاب الرسمي.</div>
   </div>
+  ${cur.meta?.note ? `<div class="banner"><div class="grow">${esc(cur.meta.note)}</div></div>` : ''}
+  <div class="section-head"><div class="eyebrow">عالم من المعرفة</div><h2>كل المواد</h2>
+    <div class="hint">اختاري مادة وابدئي من أول درس.</div></div>
   ${cards || '<div class="empty"><div class="big">▤</div>مفيش مواد لسه</div>'}
-  <div class="muted small center" style="margin-top:14px">كل درس فيه صفحته في الكتاب الرسمي، والشرح المبسط والأسئلة الإضافية متوسمة إنها من أكاديمية.</div>
+  <div class="muted small center" style="margin-top:16px">الشرح المبسط وأسئلة المراجعة الإضافية من أكاديمية، ومتوسمة في كل درس.</div>
   `;
 }
 
@@ -405,7 +435,7 @@ async function viewSubject(params) {
         s.review ? '<span class="chip ok">مراجعة ✓</span>' : '<span class="chip">مراجعة</span>'
       ].join('');
       return `<a class="row-item" href="#/lesson/${sub.id}/${l.id}" style="color:inherit">
-        <div class="avatar ${s.read ? '' : 'gold'}">${esc(typeIcon(l))}</div>
+        <div class="avatar ${s.read ? '' : 'gold'}">${typeIcon(l)}</div>
         <div class="txt">
           <div class="t">${esc(l.title)}</div>
           <div class="s">${l.pages ? 'الكتاب ' + esc(l.pages) : ''}</div>
@@ -452,8 +482,8 @@ async function viewLesson(params) {
   ${topbar(lesson.title, `${sub.name}${lesson.type ? ' · ' + lesson.type : ''}`, true)}
   <div class="card">
     <div class="chip-row" style="margin-bottom:8px">
-      ${lesson.pages ? `<span class="chip book">📖 الكتاب ${esc(lesson.pages)}</span>` : ''}
-      ${lesson.minutes ? `<span class="chip">⏱ ${ar(lesson.minutes)} دقيقة</span>` : ''}
+      ${lesson.pages ? `<span class="chip book">الكتاب ${esc(lesson.pages)}</span>` : ''}
+      ${lesson.minutes ? `<span class="chip">${ar(lesson.minutes)} دقيقة</span>` : ''}
       ${s.read ? '<span class="chip ok">شرح ✓</span>' : ''}
       ${s.review ? '<span class="chip ok">مراجعة ✓</span>' : ''}
     </div>

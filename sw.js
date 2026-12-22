@@ -1,5 +1,5 @@
 /* أكاديمية — service worker: offline first */
-const CACHE = 'academy-v1';
+const CACHE = 'academy-v2';
 const CORE = [
   './',
   'index.html',
@@ -7,6 +7,7 @@ const CORE = [
   'app.js',
   'manifest.webmanifest',
   'assets/fonts/cairo.woff2',
+  'assets/fonts/baloo.woff2',
   'assets/fonts/amiri-quran.woff2',
   'assets/icon-192.png',
   'assets/icon-512.png',
