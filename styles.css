@@ -287,16 +287,16 @@ button { font-family: inherit; }
   border: 1px solid var(--line); border-radius: 18px; padding: 13px 14px;
   margin-bottom: 10px; background: #fefcfe;
 }
-.ex .q { font-weight: 700; font-size: 14.5px; margin-bottom: 9px; color: #4c3350; }
+.ex .q { font-weight: 700; font-size: 15.5px; line-height: 1.8; margin-bottom: 9px; color: #4c3350; }
 .opts { display: grid; gap: 7px; }
 .opt {
   text-align: right; background: #fbf6fa; border: 1.5px solid #f3e9f4;
-  border-radius: 13px; padding: 10px 13px; font-size: 14px; color: var(--ink);
+  border-radius: 13px; padding: 11px 13px; font-size: 15.5px; color: var(--ink);
   font-family: inherit;
 }
 .opt.correct { background: #e8f6ee; border-color: #b6ddc7; color: #3c7358; font-weight: 700; }
 .opt.wrong { background: #fbeaee; border-color: #eec2cd; color: #9d4159; }
-.why { font-size: 13px; color: var(--muted); margin-top: 8px; display: none; }
+.why { font-size: 14px; line-height: 1.85; color: var(--muted); margin-top: 8px; display: none; }
 .why.show { display: block; }
 .reveal-btn { margin-top: 6px; }
 .answer { background: #f7f1fb; border-radius: 13px; padding: 11px 13px; margin-top: 8px; font-size: 14px; display: none; }
@@ -462,3 +462,16 @@ textarea {
 .gloss{white-space:nowrap}
 .ltrb{display:block;direction:ltr;text-align:left;margin:3px 0}
 .qar{font-size:.9em;color:#8a6f82;margin-top:6px;text-align:right;line-height:1.7}
+
+/* clearer lesson typography: Cairo keeps s/d and a/o distinct in English words */
+.lesson-body, .lesson-body p, .lesson-body li, .lesson-body ul,
+.ex .q, .opt, .opt.correct, .opt.wrong, .why, .quote, .poem,
+.block-book, .block-ours, .block-tip {
+  font-family: 'Cairo', system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+.lesson-body { font-size: 15.5px; line-height: 1.95; }
+.ex .q { font-size: 15.5px; line-height: 1.8; }
+.opt { font-size: 15.5px; }
+.why { font-size: 14px; line-height: 1.85; }
+.quote { font-size: 16px; }
+.poem { font-size: 17px; }
