@@ -1,5 +1,5 @@
 /* أكاديمية — service worker: offline first */
-const CACHE = 'academy-v40';
+const CACHE = 'academy-v41';
 const BOOKS_CACHE = 'academy-books';
 const CORE = [
   './',
