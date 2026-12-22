@@ -469,9 +469,9 @@ textarea {
 .block-book, .block-ours, .block-tip {
   font-family: 'Cairo', system-ui, -apple-system, 'Segoe UI', sans-serif;
 }
-.lesson-body { font-size: 15.5px; line-height: 1.95; }
-.ex .q { font-size: 15.5px; line-height: 1.8; }
-.opt { font-size: 15.5px; }
-.why { font-size: 14px; line-height: 1.85; }
-.quote { font-size: 16px; }
-.poem { font-size: 17px; }
+.lesson-body { font-size: 16.5px; line-height: 1.95; }
+.ex .q { font-size: 16px; line-height: 1.8; }
+.opt { font-size: 16px; }
+.why { font-size: 14.5px; line-height: 1.85; }
+.quote { font-size: 17px; }
+.poem { font-size: 18px; }
