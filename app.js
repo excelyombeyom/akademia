@@ -610,20 +610,39 @@ function recordAnswer(correct) {
 }
 
 let answers = {};
+
+function splitQ(q) {
+  const t = String(q == null ? '' : q);
+  if (!/[\u0600-\u06FF]/.test(t) || !/[A-Za-z]/.test(t)) return { main: t, ar: '' };
+  const ar = [];
+  let main = t.replace(/\(([^()]*[\u0600-\u06FF][^()]*)\)/g, (m, inner) => { ar.push(inner.trim()); return ' '; });
+  main = main.replace(/\s+/g, ' ').replace(/\s+([.?!,])/g, '$1').trim();
+  if (!/[A-Za-z]/.test(main) || /[\u0600-\u06FF]/.test(main)) return { main: t, ar: '' };
+  return { main: main, ar: ar.join(' · ') };
+}
+function qLine(q, i) {
+  const s = splitQ(q.q);
+  const latin = isLatin(s.main);
+  const body = latin ? '<span dir="ltr" class="ltr">' + glossy(s.main) + '</span>' : glossy(s.main);
+  const ar = s.ar ? '<div class="qar" dir="rtl">' + esc(s.ar) + '</div>' : '';
+  return '<div class="q"' + (latin ? ' dir="ltr" style="text-align:left"' : '') +
+    '><span class="qn">' + ar(i + 1) + '.</span> ' + body + ar + '</div>';
+}
+
 function renderExercise(q, lid, group, i) {
   const id = `${lid}-${group}-${i}`;
   if (q.t === 'mcq') {
     const opts = (q.options || []).map((o, oi) =>
       `<button class="opt" data-act="opt" data-id="${id}" data-i="${oi}" data-ans="${q.answer}" data-why="${esc(q.why || '')}"${dirOnly(o)}>${esc(o)}</button>`).join('');
     return `<div class="ex" data-ex="${id}">
-      <div class="q"${isLatin(q.q) ? ' dir="ltr" style="text-align:left"' : ''}><span class="qn">${ar(i + 1)}.</span> <span${dirAttr(q.q)}>${esc(q.q)}</span></div>
+      ${qLine(q, i)}
       <div class="opts">${opts}</div>
       <div class="why" data-why-for="${id}">${glossy(q.why || '')}</div>
     </div>`;
   }
   if (q.t === 'tf') {
     return `<div class="ex" data-ex="${id}">
-      <div class="q"${isLatin(q.q) ? ' dir="ltr" style="text-align:left"' : ''}><span class="qn">${ar(i + 1)}.</span> <span${dirAttr(q.q)}>${esc(q.q)}</span></div>
+      ${qLine(q, i)}
       <div class="opts" style="grid-template-columns:1fr 1fr">
         <button class="opt" data-act="opt" data-id="${id}" data-i="1" data-ans="${q.answer ? 1 : 0}" data-why="${esc(q.why || '')}">صح</button>
         <button class="opt" data-act="opt" data-id="${id}" data-i="0" data-ans="${q.answer ? 1 : 0}" data-why="${esc(q.why || '')}">غلط</button>
@@ -632,7 +651,7 @@ function renderExercise(q, lid, group, i) {
     </div>`;
   }
   return `<div class="ex" data-ex="${id}">
-    <div class="q"><span class="qn">${ar(i + 1)}.</span> ${esc(q.q)}</div>
+    ${qLine(q, i)}
     <button class="btn ghost sm reveal-btn" data-act="reveal" data-id="${id}">شوفي الإجابة</button>
     <div class="answer" data-ans-for="${id}">${glossy(q.answer || '')}</div>
   </div>`;

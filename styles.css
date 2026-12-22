@@ -460,3 +460,4 @@ textarea {
 
 .ltr{direction:ltr;text-align:left;unicode-bidi:isolate}
 .gloss{white-space:nowrap}
+.qar{font-size:.9em;color:#8a6f82;margin-top:6px;text-align:right;line-height:1.7}
