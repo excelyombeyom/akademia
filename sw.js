@@ -1,5 +1,6 @@
 /* أكاديمية — service worker: offline first */
-const CACHE = 'academy-v11';
+const CACHE = 'academy-v12';
+const BOOKS_CACHE = 'academy-books';
 const CORE = [
   './',
   'index.html',
@@ -57,17 +58,12 @@ self.addEventListener('fetch', (e) => {
     return;
   }
 
-  // books: cache on first open (large files, never precached)
+  // books: serve from cache when we have it; otherwise let the browser stream
+  // straight from the server (pdf.js uses HTTP range requests, which a service
+  // worker would defeat by downloading the whole file first).
   if (url.pathname.includes('/books/')) {
-    if (req.headers.get('range')) return;
     e.respondWith(
-      caches.open(CACHE).then(async (c) => {
-        const hit = await c.match(req);
-        if (hit) return hit;
-        const res = await fetch(req);
-        if (res && res.ok) c.put(req, res.clone());
-        return res;
-      })
+      caches.open(BOOKS_CACHE).then(async (c) => (await c.match(req)) || fetch(req))
     );
     return;
   }

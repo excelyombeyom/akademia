@@ -992,6 +992,7 @@ async function initViewer(bookId) {
     if (status) status.style.display = 'none';
     if (canvas) canvas.style.display = 'block';
     await renderPdfPage(1);
+    setTimeout(() => cacheBookForOffline(b.local), 3000);
   } catch (e) {
     if (status) status.innerHTML = 'الملف مش متاح على السيرفر دلوقتي.<br><span class="small">جرّبي زر «الأصل الرسمي».</span>';
   }
@@ -1014,6 +1015,17 @@ async function renderPdfPage(num) {
   const info = $('#pdf-pageinfo');
   if (info) info.textContent = `صفحة ${ar(num)} من ${ar(pdfState.pages)}`;
   preloadPage(num + 1);
+}
+
+// يحفظ نسخة من الكتاب على الجهاز بعد أول فتح عشان يشتغل أوفلاين
+async function cacheBookForOffline(url) {
+  try {
+    if (!('caches' in window)) return;
+    const c = await caches.open('academy-books');
+    if (await c.match(url)) return;
+    const res = await fetch(url);
+    if (res && res.ok) await c.put(url, res.clone());
+  } catch (e) { /* offline copy is best effort */ }
 }
 
 function preloadPage(num) {
