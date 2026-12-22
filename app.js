@@ -570,7 +570,11 @@ function iso(s) {
     const run = m[0].replace(/[ ]+$/, '');
     if (!run) continue;
     out += esc(t.slice(last, m.index));
-    out += '\u2066' + esc(run) + '\u2069';
+    if (run.length >= 40 && / /.test(run)) {
+      out += '<span class="ltrb" dir="ltr">' + esc(run) + '</span>';
+    } else {
+      out += '\u2066' + esc(run) + '\u2069';
+    }
     last = m.index + run.length;
   }
   out += esc(t.slice(last));
