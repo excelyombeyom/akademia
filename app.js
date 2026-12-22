@@ -560,7 +560,7 @@ function dirOnly(s) { return isLatin(s) ? ' dir="ltr"' : ''; }
 
 /* Wrap every Latin run (with its trailing punctuation) in a Unicode LTR isolate,
    so an English sentence inside Arabic prose keeps ". ! ?" at its own right end. */
-const LTR_RUN_RE = /[A-Za-z][A-Za-z0-9 .,!?'\u2019"\/&%\-\u2013\u2014]*/g;
+const LTR_RUN_RE = /[\u00ab\u201c"]?[A-Za-z][A-Za-z0-9 .,!?'\u2019"\u00bb\u201d\u00ab\u201c\/&%\-\u2013\u2014]*/g;
 function iso(s, plain) {
   const t = String(s == null ? '' : s);
   if (!/[A-Za-z]/.test(t) || !/[\u0600-\u06FF]/.test(t)) return esc(t);
@@ -603,7 +603,7 @@ function glossy(s) {
 function renderBlock(b) {
   if (typeof b === 'string') return `<p>${glossy(b)}</p>`;
   const t = b.t || 'p';
-  if (t === 'h') return `<h3>${iso(b.x, true)}</h3>`;
+  if (t === 'h') return `<h3>${iso(b.x)}</h3>`;
   if (t === 'list') return `<ul>${(b.items || []).map((i) => `<li${dirAttr(i)}>${glossy(i)}</li>`).join('')}</ul>`;
   if (t === 'tip') return `<div class="block-tip"><div class="block-head">فكرة تساعدك</div><div${dirAttr(b.x)}>${iso(b.x)}</div></div>`;
   if (t === 'book') return `<div class="block-book"><div class="block-head">من الكتاب${b.page ? ' · ' + esc(b.page) : ''}</div><div class="quote"${dirAttr(b.x)}>${iso(b.x)}</div></div>`;
