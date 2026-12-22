@@ -472,7 +472,7 @@ async function viewSubject(params) {
       return `<a class="row-item" href="#/lesson/${sub.id}/${l.id}" style="color:inherit">
         <div class="avatar ${s.read ? '' : 'gold'}">${typeIcon(l)}</div>
         <div class="txt">
-          <div class="t">${esc(l.title)}</div>
+          <div class="t">${ltrTitle(l.title)}</div>
           <div class="s">${l.pages ? 'الكتاب ' + esc(l.pages) : ''}${sc.best ? ' · نتيجة ' + ar(sc.best) + '٪' : ''}</div>
           <div class="chip-row" style="margin-top:5px">${chips}</div>
         </div>
@@ -561,6 +561,13 @@ function dirOnly(s) { return isLatin(s) ? ' dir="ltr"' : ''; }
 /* Wrap every Latin run (with its trailing punctuation) in a Unicode LTR isolate,
    so an English sentence inside Arabic prose keeps ". ! ?" at its own right end. */
 const LTR_RUN_RE = /[\u00ab\u201c"]?[A-Za-z][A-Za-z0-9 .,!?'\u2019"\u00bb\u201d\u00ab\u201c\/&%\-\u2013\u2014]*/g;
+// a title that is pure English gets an explicit LTR box so trailing ? or . stay put
+function ltrTitle(s) {
+  const t = String(s == null ? '' : s);
+  if (/[A-Za-z]/.test(t) && !/[\u0600-\u06FF]/.test(t)) return '<span dir="ltr" style="display:inline-block">' + esc(t) + '</span>';
+  return esc(t);
+}
+
 function iso(s, plain, forceBlock) {
   const t = String(s == null ? '' : s);
   if (!/[A-Za-z]/.test(t) || !/[\u0600-\u06FF]/.test(t)) return esc(t);
