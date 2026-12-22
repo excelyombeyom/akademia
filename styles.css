@@ -451,3 +451,6 @@ textarea {
 .note-title { font-weight: 700; color: #5d3a56; margin-bottom: 4px; }
 .note-body { font-size: 14px; line-height: 1.75; color: var(--ink); }
 .icon-btn.del { background: #fdeef3; color: #b3618f; font-size: 13px; }
+
+/* space so the fixed action bar never covers the end of the lesson */
+.sticky-spacer { height: 104px; }

@@ -536,6 +536,8 @@ async function viewLesson(params) {
   ${ex ? `<div class="card"><h2>تمرين</h2><div class="muted small" style="margin-bottom:10px">أسئلة من تدريبات الكتاب.</div>${ex}</div>` : ''}
   ${rev ? `<div class="card"><h2>مراجعة</h2><div class="muted small" style="margin-bottom:10px"><span class="chip ours">إضافة من أكاديمية</span> أسئلة مراجعة على نفس الدرس.</div>${rev}</div>` : ''}
 
+  <div class="sticky-spacer" aria-hidden="true"></div>
+
   <div class="sticky-actions">
     <button class="btn ${s.read ? 'soft' : ''}" data-act="mark-lesson" data-sub="${sub.id}" data-les="${lesson.id}" data-kind="read">
       ${s.read ? 'خلصت الشرح ✓' : 'خلصت الشرح'}
@@ -553,8 +555,8 @@ function renderBlock(b) {
   if (t === 'h') return `<h3>${esc(b.x)}</h3>`;
   if (t === 'list') return `<ul>${(b.items || []).map((i) => `<li>${esc(i)}</li>`).join('')}</ul>`;
   if (t === 'tip') return `<div class="block-tip"><div class="block-head">فكرة تساعدك</div>${esc(b.x)}</div>`;
-  if (t === 'book') return `<div class="block-book"><div class="block-head">من الكتاب${b.page ? ' — ' + esc(b.page) : ''}</div><div class="quote">${esc(b.x)}</div></div>`;
-  if (t === 'poem') return `<div class="block-book"><div class="block-head">من الكتاب${b.page ? ' — ' + esc(b.page) : ''}</div><div class="poem">${(b.lines || []).map((l) => esc(l)).join('<br>')}</div></div>`;
+  if (t === 'book') return `<div class="block-book"><div class="block-head">من الكتاب${b.page ? ' · ' + esc(b.page) : ''}</div><div class="quote">${esc(b.x)}</div></div>`;
+  if (t === 'poem') return `<div class="block-book"><div class="block-head">من الكتاب${b.page ? ' · ' + esc(b.page) : ''}</div><div class="poem">${(b.lines || []).map((l) => esc(l)).join('<br>')}</div></div>`;
   return `<p>${esc(b.x || '')}</p>`;
 }
 
