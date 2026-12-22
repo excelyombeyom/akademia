@@ -401,7 +401,8 @@ async function viewHome() {
 
 function subjectCard(sub, idx) {
   const st = subjectStats(sub);
-  const desc = sub.desc || (st.total ? `${ar(st.read)} من ${ar(st.total)} درس` : '');
+  const count = st.total ? `${ar(st.read)} من ${ar(st.total)} درس` : '';
+  const desc = sub.desc ? (count ? `${sub.desc} · ${count}` : sub.desc) : count;
   return `<a class="subject-card" href="#/subject/${sub.id}">
     <div class="ico t${idx % 6}">${subIcon(sub)}</div>
     <div class="txt">
