@@ -1,5 +1,5 @@
 /* أكاديمية — service worker: offline first */
-const CACHE = 'academy-v10';
+const CACHE = 'academy-v11';
 const CORE = [
   './',
   'index.html',
@@ -59,6 +59,7 @@ self.addEventListener('fetch', (e) => {
 
   // books: cache on first open (large files, never precached)
   if (url.pathname.includes('/books/')) {
+    if (req.headers.get('range')) return;
     e.respondWith(
       caches.open(CACHE).then(async (c) => {
         const hit = await c.match(req);
