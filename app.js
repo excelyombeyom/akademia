@@ -20,7 +20,7 @@ const RECITERS = [
 
 /* ============ state ============ */
 function defaults() {
-  return { v: 1, name: '', lessons: {}, ayahs: {}, surahs: {}, log: [], lastBackup: null, reciter: RECITERS[0].id };
+  return { v: 1, name: '', lessons: {}, ayahs: {}, surahs: {}, scores: {}, notes: [], log: [], lastBackup: null, reciter: RECITERS[0].id };
 }
 let S = (() => {
   try {
@@ -68,6 +68,26 @@ function allLessons(cur) {
 }
 const lkey = (sid, lid) => sid + '/' + lid;
 const lstate = (sid, lid) => S.lessons[lkey(sid, lid)] || {};
+const scState = (sid, lid) => (S.scores || {})[lkey(sid, lid)] || {};
+function avgScore() {
+  const vals = Object.values(S.scores || {}).map((x) => x.best).filter((n) => typeof n === 'number');
+  if (!vals.length) return null;
+  return Math.round(vals.reduce((a, b) => a + b, 0) / vals.length);
+}
+function lastActivity() {
+  const l = (S.log || [])[S.log.length - 1];
+  return l ? l.t : null;
+}
+function agoText(iso) {
+  if (!iso) return 'لسه مفيش نشاط';
+  const mins = Math.round((Date.now() - new Date(iso).getTime()) / 60000);
+  if (mins < 1) return 'دلوقتي';
+  if (mins < 60) return `من ${ar(mins)} دقيقة`;
+  const h = Math.round(mins / 60);
+  if (h < 24) return `من ${ar(h)} ساعة`;
+  const d = Math.round(h / 24);
+  return `من ${ar(d)} يوم`;
+}
 
 function subjectStats(sub) {
   let total = 0, read = 0, reviewed = 0;
@@ -226,6 +246,8 @@ const routes = {
   progress: viewProgress,
   books: viewBooks,
   book: viewBook,
+  notes: viewNotes,
+  parent: viewParent,
   settings: viewSettings
 };
 
@@ -367,6 +389,11 @@ async function viewHome() {
     </div>
   </div>
 
+  <div class="btn-row" style="margin-top:14px">
+    <button class="btn soft sm" data-act="go" data-to="#/notes">دفتر المذكرات</button>
+    <button class="btn ghost sm" data-act="go" data-to="#/parent">لوحة ولي الأمر</button>
+  </div>
+
   ${needsBackup() ? backupBanner() : ''}
   ${installBanner()}
   `;
@@ -435,15 +462,17 @@ async function viewSubject(params) {
   const units = (sub.units || []).map((u) => {
     const rows = (u.lessons || []).map((l) => {
       const s = lstate(sub.id, l.id);
+      const sc = scState(sub.id, l.id);
       const chips = [
         s.read ? '<span class="chip ok">شرح ✓</span>' : '<span class="chip">شرح</span>',
-        s.review ? '<span class="chip ok">مراجعة ✓</span>' : '<span class="chip">مراجعة</span>'
+        s.review ? '<span class="chip ok">مراجعة ✓</span>' : '<span class="chip">مراجعة</span>',
+        sc.best ? `<span class="chip gold">أفضل ${ar(sc.best)}٪</span>` : ''
       ].join('');
       return `<a class="row-item" href="#/lesson/${sub.id}/${l.id}" style="color:inherit">
         <div class="avatar ${s.read ? '' : 'gold'}">${typeIcon(l)}</div>
         <div class="txt">
           <div class="t">${esc(l.title)}</div>
-          <div class="s">${l.pages ? 'الكتاب ' + esc(l.pages) : ''}</div>
+          <div class="s">${l.pages ? 'الكتاب ' + esc(l.pages) : ''}${sc.best ? ' · نتيجة ' + ar(sc.best) + '٪' : ''}</div>
           <div class="chip-row" style="margin-top:5px">${chips}</div>
         </div>
         <div class="chev">›</div>
@@ -475,6 +504,7 @@ async function viewLesson(params) {
   if (!lesson) return `${topbar('مش موجود', '', true)}<div class="empty">الدرس مش موجود</div>`;
 
   const s = lstate(sub.id, lesson.id);
+  const sc = scState(sub.id, lesson.id);
   const blocks = (lesson.content || []).map(renderBlock).join('');
   const extra = (lesson.extra || []).length
     ? `<div class="block-ours"><div class="block-head">شرح إضافي مبسط — من أكاديمية</div>
@@ -491,6 +521,7 @@ async function viewLesson(params) {
       ${lesson.minutes ? `<span class="chip">${ar(lesson.minutes)} دقيقة</span>` : ''}
       ${s.read ? '<span class="chip ok">شرح ✓</span>' : ''}
       ${s.review ? '<span class="chip ok">مراجعة ✓</span>' : ''}
+      <span class="chip" data-score-chip>${sc.best ? `نتيجة المحاولة ${ar(sc.last)}٪ · أفضل ${ar(sc.best)}٪` : 'لسه مفيش نتيجة'}</span>
     </div>
     ${(lesson.objectives || []).length ? `<div class="small muted" style="margin-bottom:6px">في نهاية الدرس تقدر:</div>
       <ul class="small" style="margin:0 0 4px;padding-inline-start:18px">${lesson.objectives.map((o) => `<li>${esc(o)}</li>`).join('')}</ul>` : ''}
@@ -525,6 +556,29 @@ function renderBlock(b) {
   if (t === 'book') return `<div class="block-book"><div class="block-head">من الكتاب${b.page ? ' — ' + esc(b.page) : ''}</div><div class="quote">${esc(b.x)}</div></div>`;
   if (t === 'poem') return `<div class="block-book"><div class="block-head">من الكتاب${b.page ? ' — ' + esc(b.page) : ''}</div><div class="poem">${(b.lines || []).map((l) => esc(l)).join('<br>')}</div></div>`;
   return `<p>${esc(b.x || '')}</p>`;
+}
+
+let attemptKey = null, attemptAnswered = 0, attemptCorrect = 0;
+function recordAnswer(correct) {
+  const r = currentRoute();
+  if (r.name !== 'lesson') return;
+  const key = lkey(r.params[0], r.params[1]);
+  const prev = S.scores[key] || { best: 0, attempts: 0, last: 0 };
+  if (attemptKey !== key) {
+    attemptKey = key; attemptAnswered = 0; attemptCorrect = 0;
+    prev.attempts = (prev.attempts || 0) + 1;
+  }
+  attemptAnswered++;
+  if (correct) attemptCorrect++;
+  const pct = Math.round((attemptCorrect / attemptAnswered) * 100);
+  prev.last = pct;
+  prev.best = Math.max(prev.best || 0, pct);
+  prev.updated = nowISO();
+  S.scores[key] = prev;
+  save();
+  const chip = document.querySelector('[data-score-chip]');
+  if (chip) chip.textContent = `نتيجة المحاولة ${ar(pct)}٪ · أفضل ${ar(prev.best)}٪`;
+  if (attemptAnswered > 1) log('quiz', `تمرين: ${pct}%`, key);
 }
 
 let answers = {};
@@ -731,6 +785,11 @@ async function viewProgress() {
     <div class="stat"><div class="n">${ar(qs.surahsDone)}</div><div class="l">سورة كاملة</div></div>
   </div>
 
+  <div class="btn-row" style="margin-bottom:14px">
+    <button class="btn soft sm" data-act="go" data-to="#/notes">دفتر المذكرات</button>
+    <button class="btn ghost sm" data-act="go" data-to="#/parent">لوحة ولي الأمر</button>
+  </div>
+
   <div class="card">
     <h2>تقرير الأسبوع</h2>
     <div class="chart">${chart}</div>
@@ -766,6 +825,99 @@ async function viewProgress() {
   `;
 }
 
+
+/* ============ notes journal ============ */
+async function viewNotes() {
+  const notes = (S.notes || []).slice().sort((a, b) => (a.t < b.t ? 1 : -1));
+  const items = notes.map((n) => `
+    <div class="note-item">
+      <div class="note-head">
+        <div class="note-date">${esc(new Date(n.t).toLocaleDateString('ar-EG', { day: 'numeric', month: 'long' }))}</div>
+        <button class="icon-btn del" data-act="note-del" data-id="${esc(n.id)}" aria-label="مسح">✕</button>
+      </div>
+      <div class="note-title">${esc(n.title)}</div>
+      <div class="note-body">${esc(n.text).replace(/\n/g, '<br>')}</div>
+    </div>`).join('');
+
+  return `
+  ${topbar('دفتر المذكرات', `${ar(notes.length)} مذكرة`, true)}
+  <div class="card">
+    <h2>اكتبي مذكرة جديدة</h2>
+    <label class="field"><span>عنوان</span><input type="text" id="note-title" placeholder="مثال: حاجة عجبتني في درس العلوم" maxlength="80"></label>
+    <label class="field"><span>الكلام</span><textarea id="note-text" rows="4" placeholder="اكتبي اللي في بالك…" maxlength="2000"></textarea></label>
+    <button class="btn block" data-act="note-save">احفظي المذكرة</button>
+  </div>
+  <div class="card">
+    <h2>المذكرات السابقة</h2>
+    ${items || '<div class="muted small">لسه مفيش مذكرات. أول مذكرة بتاعتك هتظهر هنا.</div>'}
+  </div>
+  `;
+}
+
+/* ============ parent dashboard ============ */
+async function viewParent() {
+  const cur = await curriculum();
+  const q = await quran();
+  const ls = allLessons(cur);
+  const read = ls.filter((x) => lstate(x.sub.id, x.lesson.id).read).length;
+  const rev = ls.filter((x) => lstate(x.sub.id, x.lesson.id).review).length;
+  const qs = quranStats(q);
+  const avg = avgScore();
+  const scored = Object.keys(S.scores || {}).length;
+  const days = last7();
+  const weekActs = days.reduce((a, d) => a + d.items.length, 0);
+
+  const perSubject = (cur.subjects || []).map((sub) => {
+    const st = subjectStats(sub);
+    const subScores = (sub.units || []).flatMap((u) => (u.lessons || []).map((l) => scState(sub.id, l.id).best)).filter((n) => typeof n === 'number');
+    const subAvg = subScores.length ? Math.round(subScores.reduce((a, b) => a + b, 0) / subScores.length) : null;
+    return `<div style="margin-bottom:14px">
+      <div class="bar-row" style="margin-bottom:5px">
+        <div class="small" style="flex:1;font-weight:600">${esc(sub.name)}</div>
+        <div class="pct">${ar(st.read)}/${ar(st.total)}${subAvg !== null ? ' · ' + ar(subAvg) + '٪' : ''}</div>
+      </div>
+      ${bar(st.total ? (st.read / st.total) * 100 : 0)}
+    </div>`;
+  }).join('');
+
+  return `
+  ${topbar('لوحة ولي الأمر', 'ملخص سريع لمستوى البطلة', true)}
+  <div class="stats">
+    <div class="stat t-pink"><div class="n">${ar(read)}</div><div class="l">درس اتشرح</div></div>
+    <div class="stat t-lav"><div class="n">${avg === null ? '—' : ar(avg) + '٪'}</div><div class="l">متوسط الدرجات</div></div>
+    <div class="stat t-mint"><div class="n">${ar(qs.ayahsMem)}</div><div class="l">آية محفوظة</div></div>
+    <div class="stat t-gold"><div class="n">${ar(streak())}</div><div class="l">أيام متتالية</div></div>
+  </div>
+
+  <div class="card">
+    <h2>آخر نشاط</h2>
+    <div class="row-item">
+      <div class="avatar">${ar(weekActs)}</div>
+      <div class="txt"><div class="t">نشاط الأسبوع</div><div class="s">${ar(weekActs)} نشاط في آخر ٧ أيام</div></div>
+    </div>
+    <div class="row-item">
+      <div class="avatar gold">⏱</div>
+      <div class="txt"><div class="t">آخر نشاط مسجل</div><div class="s">${esc(agoText(lastActivity()))}</div></div>
+    </div>
+    <div class="row-item">
+      <div class="avatar">✓</div>
+      <div class="txt"><div class="t">تمارين ومراجعات</div><div class="s">${ar(scored)} درس فيه نتيجة محفوظة · ${ar(rev)} مراجعة خلصت</div></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>المنهج بالمادة</h2>
+    ${perSubject || '<div class="muted small">مفيش مواد</div>'}
+  </div>
+
+  <div class="card">
+    <h2>المصحف</h2>
+    <div class="muted small">${ar(qs.ayahsMem)} آية محفوظة · ${ar(qs.surahsDone)} سورة كاملة · ${ar(qs.surahsReviewed)} سورة اتراجعت</div>
+    <div class="spacer"></div>
+    ${bar(q.ayahCount ? (qs.ayahsMem / q.ayahCount) * 100 : 0, true)}
+  </div>
+  `;
+}
 
 /* ============ books ============ */
 let pendingBook = null;
@@ -997,9 +1149,28 @@ document.addEventListener('click', async (e) => {
     }
     const why = box.querySelector(`[data-why-for="${id}"]`);
     if (why) { why.classList.add('show'); }
+    recordAnswer(correct);
     return;
   }
 
+  if (act === 'note-save') {
+    const t = ($('#note-title') || {}).value || '';
+    const x = ($('#note-text') || {}).value || '';
+    if (!x.trim()) { toast('اكتبي الكلام الأول'); return; }
+    S.notes = S.notes || [];
+    S.notes.push({ id: 'n' + Date.now().toString(36), t: nowISO(), title: t.trim() || 'مذكرة', text: x.trim() });
+    save();
+    log('note', 'مذكرة جديدة: ' + (t.trim() || 'مذكرة'), '');
+    toast('اتحفظت المذكرة');
+    render();
+    return;
+  }
+  if (act === 'note-del') {
+    S.notes = (S.notes || []).filter((n) => n.id !== el.dataset.id);
+    save();
+    render();
+    return;
+  }
   if (act === 'reveal') {
     const id = el.dataset.id;
     const a = document.querySelector(`[data-ans-for="${id}"]`);
