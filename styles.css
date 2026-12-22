@@ -477,4 +477,4 @@ textarea {
 .poem { font-size: 18px; }
 
 /* page ranges: one LTR block inside RTL text */
-.pgr{display:inline-block;direction:ltr;unicode-bidi:isolate;white-space:nowrap}
+.pgr{display:inline-block;direction:ltr;unicode-bidi:isolate}

@@ -481,7 +481,7 @@ async function viewSubject(params) {
     }).join('');
     return `<div class="card">
       <h2>${esc(u.name)}</h2>
-      ${u.intro ? `<div class="muted small" style="margin-bottom:6px">${iso(u.intro).replace(PGR_RE, '<span class="pgr" dir="ltr">$1\u2013$2</span>')}</div>` : ''}
+      ${u.intro ? `<div class="muted small" style="margin-bottom:6px">${iso(u.intro).replace(PGR_RE, PGR_REPL)}</div>` : ''}
       ${rows}
     </div>`;
   }).join('');
@@ -590,12 +590,15 @@ function iso(s, plain, forceBlock) {
 }
 
 
-/* page refs: keep a numeric range as one LTR block so RTL can't reverse it */
+/* page refs: keep the numbers after "ص" as ONE LTR block so RTL can't reverse their order */
 function pageRef(s) {
-  return esc(String(s == null ? '' : s)).replace(/(\d+)\s*(?:إلى|[\u2013\u2014\u2212-])\s*(\d+)/g,
-    '<span class="pgr" dir="ltr">$1\u2013$2</span>');
+  const t = String(s == null ? '' : s).trim();
+  const m = t.match(/^ص\s*(.+)$/);
+  if (!m) return esc(t);
+  return 'ص <span class="pgr" dir="ltr">' + esc(m[1]) + '</span>';
 }
-const PGR_RE = /(\d+)\s*إلى\s*(\d+)/g;
+const PGR_RE = /ص\s+(\d+(?: (?:إلى|و) \d+)*)/g;
+const PGR_REPL = 'ص <span class="pgr" dir="ltr">$1</span>';
 
 const GLOSS_RE = /([A-Za-z][A-Za-z0-9 .'’\/&\-]{0,28}?)\s*=\s*([^\u00b7=<>\n]*[\u0600-\u06FF][^\u00b7=<>]*)/g;
 function glossy(s) {
