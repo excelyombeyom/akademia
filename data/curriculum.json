@@ -15310,6 +15310,1413 @@
        ]
       }
      ]
+    },
+    {
+     "id": "r1",
+     "name": "Review 1: مراجعة الوحدات 1–3",
+     "intro": "مراجعة كبيرة على أول تلات وحدات: كلمات الحواس والمساعدة في المجتمع والحيوانات، اختيار الإجابة الصح، الحروف الناقصة، الصيغة الصح للفعل، المقارنة بـ er، تحويل الجملة لسؤال أو نفي، وقطعة قراءة عن الحيوانات، وآخر صفحة تقييم ذاتي.",
+     "lessons": [
+      {
+       "id": "r1",
+       "title": "Review 1",
+       "type": "Review 1 — مراجعة الوحدات 1 و2 و3",
+       "pages": "ص 57 و58 و59 و60",
+       "minutes": 22,
+       "objectives": [
+        "أراجع كلمات الحواس والمساعدة في المجتمع والحيوانات.",
+        "أختار الإجابة الصح في جمل ناقصة.",
+        "أكتب الصيغة الصح للفعل والمقارنة.",
+        "أحوّل الجملة لسؤال أو نفي.",
+        "أقرأ قطعة وأجاوب على أسئلتها."
+       ],
+       "content": [
+        {
+         "t": "h",
+         "x": "تجميع الكلمات — Read, sort, and write"
+        },
+        {
+         "t": "book",
+         "page": "ص 57",
+         "x": "hear - monkey - volunteer - taste - giraffe - plant"
+        },
+        {
+         "t": "list",
+         "items": [
+          "Sense Verbs (أفعال الحواس): hear · taste",
+          "Helping in the Community (مساعدة المجتمع): volunteer · plant",
+          "Animals (الحيوانات): monkey · giraffe"
+         ]
+        },
+        {
+         "t": "h",
+         "x": "اختاري الإجابة الصح — Choose the correct answer"
+        },
+        {
+         "t": "book",
+         "page": "ص 57",
+         "x": "1. I ______ trash from the garden. 2. The ______ is black and white. 3. I ______ books on the shelf. 4. I ______ animals in the zoo."
+        },
+        {
+         "t": "list",
+         "items": [
+          "1) b. collect — أجمع الزبالة من الجنينة.",
+          "2) b. zebra — الحمار الوحشي لونه أبيض وأسود.",
+          "3) a. see — أشوف الكتب على الرف.",
+          "4) d. feed — أطعم الحيوانات في حديقة الحيوان."
+         ]
+        },
+        {
+         "t": "h",
+         "x": "الحروف الناقصة — Listen, look, and write the missing letters"
+        },
+        {
+         "t": "book",
+         "page": "ص 57",
+         "x": "1. -- aw   2. - est   3. p - n   4. -- own"
+        },
+        {
+         "t": "list",
+         "items": [
+          "1) draw (رسم) — d + r + aw",
+          "2) vest (سترة نجاة) — v + est",
+          "3) pen (قلم) — p + e + n",
+          "4) frown (بتعبس) — f + r + own"
+         ]
+        },
+        {
+         "t": "h",
+         "x": "الصيغة الصح للكلمة — Read and write the correct form"
+        },
+        {
+         "t": "book",
+         "page": "ص 58",
+         "x": "1. I ______ (eats) breakfast every morning. 2. The cat is ______ (small) than the dog. 3. They ______ (not play) football after school. 4. Does he ______ (walks) to work every day? 5. She ______ (read) books in the library every day. 6. His house is ______ (big) than mine."
+        },
+        {
+         "t": "list",
+         "items": [
+          "1) eat — مع I بناخد الفعل من غير s.",
+          "2) smaller — مقارنة: small + er + than.",
+          "3) don't play — نفي في المضارع البسيط مع they.",
+          "4) walk — بعد Does الفعل بيرجع لأصله.",
+          "5) reads — مع she بنزود s.",
+          "6) bigger — big → bigger (نضاعف الحرف الأخير)."
+         ]
+        },
+        {
+         "t": "h",
+         "x": "المقارنة — Comparative form"
+        },
+        {
+         "t": "book",
+         "page": "ص 58",
+         "x": "1. The red apple is ______ (big). 2. The green shirt is ______ (clean). 3. The boy is ______ (tall)."
+        },
+        {
+         "t": "list",
+         "items": [
+          "1) bigger than the green apple.",
+          "2) cleaner than the blue jeans.",
+          "3) taller than the girl."
+         ]
+        },
+        {
+         "t": "h",
+         "x": "تحويل الجملة — Change to a question / negative"
+        },
+        {
+         "t": "book",
+         "page": "ص 58",
+         "x": "1. Yes, the sun rises in the east. (Change to a question) 2. Mazen rides his bike to school every day. (Change to a negative) 3. No, they don't watch movies on the weekends. (Change to a question)"
+        },
+        {
+         "t": "list",
+         "items": [
+          "1) Does the sun rise in the east?",
+          "2) Mazen doesn't ride his bike to school every day.",
+          "3) Do they watch movies on the weekends?"
+         ]
+        },
+        {
+         "t": "h",
+         "x": "قطعة القراءة — Animals need our help"
+        },
+        {
+         "t": "book",
+         "page": "ص 59",
+         "x": "Animals need our help to stay healthy and safe. Zoo animals, like elephants and lions, need space, food, and vet checks. Wild animals face challenges, like their homes getting smaller. They also need clean water and safe places to live in. Pets, like dogs and rabbits, need daily care, exercise, and fresh food. We can help by being kind and caring for animals."
+        },
+        {
+         "t": "list",
+         "items": [
+          "A. 1) c. healthy — الحيوانات محتاجة مساعدتنا تفضل بصحة وأمان.",
+          "A. 2) b. wild animals — كلمة They بترجع على wild animals.",
+          "B. 3) Pets need daily care, exercise, fresh food, clean cages, and vet visits.",
+          "B. 4) Animals need our help and care to stay healthy and safe."
+         ]
+        },
+        {
+         "t": "h",
+         "x": "تقييم ذاتي — Now I can"
+        },
+        {
+         "t": "book",
+         "page": "ص 60",
+         "x": "Use words about senses. Use words about helping my community. Use words about animals. Say these sounds."
+        },
+        {
+         "t": "list",
+         "items": [
+          "Short vowels: (a) /æ/ hat · (o) /ɑː/ pot · (e) /e/ pen",
+          "Long vowels: (a) /eɪ/ plate · (o) /oʊ/ home · (e) /iː/ feed",
+          "/f/ frog · forest · factory · flag — /v/ van · violin · view · vest",
+          "/fr/ frown · fruit — /dr/ drum · draw — /pl/ plane · plant"
+         ]
+        }
+       ],
+       "extra": [
+        "قاعدة سريعة: بعد does وdo الفعل بيرجع لأصله من غير s — Does he walk? · Do they play?",
+        "المقارنة: كلمة قصيرة بنزود er (small → smaller)، والكلمة اللي آخرها حرف ساكن بنضاعفه (big → bigger).",
+        "في النفي بنستخدم don't / doesn't قبل الفعل: They don't play · He doesn't walk."
+       ],
+       "exercises": [
+        {
+         "t": "mcq",
+         "q": "I ______ trash from the garden.",
+         "options": [
+          "help",
+          "collect",
+          "play",
+          "plant"
+         ],
+         "answer": 1,
+         "why": "الإجابة الصح collect (الكتاب ص 57)."
+        },
+        {
+         "t": "mcq",
+         "q": "I ______ books on the shelf.",
+         "options": [
+          "see",
+          "taste",
+          "smell",
+          "hear"
+         ],
+         "answer": 0,
+         "why": "الكتب بتتشاف — see (الكتاب ص 57)."
+        },
+        {
+         "t": "mcq",
+         "q": "His house is ______ than mine.",
+         "options": [
+          "bigger",
+          "big",
+          "biggest",
+          "more big"
+         ],
+         "answer": 0,
+         "why": "big → bigger + than (الكتاب ص 58)."
+        },
+        {
+         "t": "mcq",
+         "q": "Does he ______ to work every day?",
+         "options": [
+          "walks",
+          "walk",
+          "walking",
+          "walked"
+         ],
+         "answer": 1,
+         "why": "بعد Does الفعل بيرجع لأصله: walk (الكتاب ص 58)."
+        },
+        {
+         "t": "mcq",
+         "q": "The underlined pronoun They in the text refers to ______.",
+         "options": [
+          "zoo animals",
+          "wild animals",
+          "pets",
+          "habitats"
+         ],
+         "answer": 1,
+         "why": "الجملة اللي قبلها بتتكلم عن wild animals (الكتاب ص 59)."
+        },
+        {
+         "t": "tf",
+         "q": "Pets need daily care, exercise, and fresh food.",
+         "answer": true,
+         "why": "ده نص القطعة في ص 59."
+        },
+        {
+         "t": "tf",
+         "q": "Mazen doesn't ride his bike to school every day. This is the negative of: Mazen rides his bike to school every day.",
+         "answer": true,
+         "why": "في المضارع البسيط النفي بـ doesn't + الفعل الأصلي (ص 58)."
+        }
+       ],
+       "review": [
+        {
+         "t": "mcq",
+         "q": "The cat is ______ than the dog.",
+         "options": [
+          "smaller",
+          "small",
+          "smallest",
+          "more small"
+         ],
+         "answer": 0,
+         "why": "small → smaller (الكتاب ص 58)."
+        },
+        {
+         "t": "mcq",
+         "q": "______ the sun rise in the east?",
+         "options": [
+          "Does",
+          "Do",
+          "Is",
+          "Are"
+         ],
+         "answer": 0,
+         "why": "الفاعل the sun مفرد → Does (الكتاب ص 58)."
+        },
+        {
+         "t": "mcq",
+         "q": "Which word is a sense verb?",
+         "options": [
+          "taste",
+          "volunteer",
+          "giraffe",
+          "plant"
+         ],
+         "answer": 0,
+         "why": "taste فعل من أفعال الحواس (الكتاب ص 57)."
+        },
+        {
+         "t": "tf",
+         "q": "Zoo animals need space, food, and vet checks.",
+         "answer": true,
+         "why": "ده نص القطعة في ص 59."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "u4",
+     "name": "Unit 4: Egypt: My Homeland",
+     "intro": "الوحدة دي عن مصر: أماكنها المشهورة، وأماكن المدينة اللي بنحتاجها كل يوم، وحروف الجر بتاعة المكان، والأرقام الكبيرة لحد المليار، وبعدها بنكتب بلوج عن مكان في مصر، وآخر درس بنعمل بروشور عن واحة سيوة.",
+     "lessons": [
+      {
+       "id": "e16",
+       "title": "Places in Egypt",
+       "type": "Lesson 1 — أماكن في مصر",
+       "pages": "ص 62 و63 و64",
+       "minutes": 18,
+       "objectives": [
+        "أعرف أسماء أماكن مشهورة في مصر بالإنجليزي.",
+        "أقرأ محادثة «Exploring Egypt with Ali» وأجاوب على أسئلتها.",
+        "أستخدم I want to visit… وأسأل صاحبي عن الأماكن اللي بيحبها."
+       ],
+       "content": [
+        {
+         "t": "h",
+         "x": "أماكن في مصر — Vocabulary"
+        },
+        {
+         "t": "book",
+         "page": "ص 62",
+         "x": "Look at the picture. In which country can you find the Pyramids of Giza?"
+        },
+        {
+         "t": "list",
+         "items": [
+          "الإجابة: in Egypt — الأهرامات في مصر.",
+          "Pyramids = الأهرامات · Nile River = نهر النيل · Cairo Tower = برج القاهرة",
+          "Siwa Oasis = واحة سيوة · Egyptian Museum = المتحف المصري · Khan Al-Khalili Bazaar = خان الخليلي"
+         ]
+        },
+        {
+         "t": "h",
+         "x": "كمّلي الجمل — Read and complete"
+        },
+        {
+         "t": "book",
+         "page": "ص 62",
+         "x": "Oasis - Bazaar - Nile - Pyramids - Tower"
+        },
+        {
+         "t": "list",
+         "items": [
+          "1) The Siwa Oasis has lots of trees and water.",
+          "2) The Nile River is a very long river in Egypt.",
+          "3) The Cairo Tower is very tall. We can see Cairo from the top.",
+          "4) We went to the Khan Al-Khalili Bazaar to buy gifts.",
+          "5) People used giant stones to build the Pyramids."
+         ]
+        },
+        {
+         "t": "h",
+         "x": "المحادثة — Exploring Egypt with Ali"
+        },
+        {
+         "t": "book",
+         "page": "ص 63",
+         "x": "Ali: Hi, I'm Ali! I work as a tour guide in Egypt. Welcome to Egypt! John: Nice to meet you, Ali! This is my first time in Egypt."
+        },
+        {
+         "t": "list",
+         "items": [
+          "Ali: The Pyramids are very nice. Tourists take many pictures here.",
+          "John: Can I ride a camel, too? — Ali: Yes! Many people ride camels near the Pyramids.",
+          "Ali: Next, we can visit the Egyptian Museum. It has many treasures to see, and history too!",
+          "Ali: We can go to Khan Al-Khalili to buy some gifts."
+         ]
+        },
+        {
+         "t": "h",
+         "x": "أسئلة على المحادثة — Listen again and answer"
+        },
+        {
+         "t": "book",
+         "page": "ص 63",
+         "x": "1. Who is Ali? 2. What do tourists do at the Pyramids? 3. What will Ali and John visit after the Pyramids? 4. Where will they go to buy gifts? Why?"
+        },
+        {
+         "t": "list",
+         "items": [
+          "1) Ali is a tour guide in Egypt.",
+          "2) They take many pictures and ride camels near the Pyramids.",
+          "3) They will visit the Egyptian Museum.",
+          "4) They will go to Khan Al-Khalili to buy some gifts."
+         ]
+        },
+        {
+         "t": "h",
+         "x": "تدريبات الدرس"
+        },
+        {
+         "t": "book",
+         "page": "ص 64",
+         "x": "1. The Pyramids/Khan Al-Khalili Bazaar is a busy market. 2. We get water from the Nile River/the Egyptian Museum. 3. Look at the tall Siwa Oasis/Cairo Tower."
+        },
+        {
+         "t": "list",
+         "items": [
+          "1) Khan Al-Khalili Bazaar is a busy market.",
+          "2) We get water from the Nile River.",
+          "3) Look at the tall Cairo Tower.",
+          "Read and complete ص 64: 1) Pyramids — عند الأهرامات بيركبوا جمال. 2) Egyptian Museum — المتحف مليان تاريخ. 3) Nile River — المراكب بتبحر في النيل."
+         ]
+        },
+        {
+         "t": "h",
+         "x": "أنا عايزة أزور — I want to visit…"
+        },
+        {
+         "t": "book",
+         "page": "ص 64",
+         "x": "Choose one place and write: I want to visit… · I like to visit the Pyramids. Which places do you like to visit?"
+        },
+        {
+         "t": "list",
+         "items": [
+          "مثال: I want to visit the Egyptian Museum because I love history.",
+          "مثال: I want to visit the Nile River because I like boats."
+         ]
+        }
+       ],
+       "extra": [
+        "tour guide = مرشد سياحي، هو اللي بيشرح للسياح الأماكن.",
+        "treasures = كنوز، وgifts = هدايا. خان الخليلي مشهور بالهدايا.",
+        "oasis معناها واحة، وجمعها oases."
+       ],
+       "exercises": [
+        {
+         "t": "mcq",
+         "q": "The Siwa ______ has lots of trees and water.",
+         "options": [
+          "Oasis",
+          "Tower",
+          "Bazaar",
+          "Museum"
+         ],
+         "answer": 0,
+         "why": "Siwa Oasis (الكتاب ص 62)."
+        },
+        {
+         "t": "mcq",
+         "q": "People used giant stones to build the ______.",
+         "options": [
+          "Pyramids",
+          "Tower",
+          "Bazaar",
+          "Museum"
+         ],
+         "answer": 0,
+         "why": "الأهرامات اتبنت بحجارة ضخمة (الكتاب ص 62)."
+        },
+        {
+         "t": "mcq",
+         "q": "What does Ali do?",
+         "options": [
+          "He is a tour guide.",
+          "He is a teacher.",
+          "He is a doctor.",
+          "He is a driver."
+         ],
+         "answer": 0,
+         "why": "Ali بيقول I work as a tour guide in Egypt (الكتاب ص 63)."
+        },
+        {
+         "t": "mcq",
+         "q": "What will Ali and John visit after the Pyramids?",
+         "options": [
+          "the Egyptian Museum",
+          "the Cairo Tower",
+          "Siwa Oasis",
+          "the library"
+         ],
+         "answer": 0,
+         "why": "Ali: Next, we can visit the Egyptian Museum (الكتاب ص 63)."
+        },
+        {
+         "t": "mcq",
+         "q": "Where can they go to buy gifts?",
+         "options": [
+          "Khan Al-Khalili",
+          "the Nile River",
+          "the Pyramids",
+          "the Cairo Tower"
+         ],
+         "answer": 0,
+         "why": "Ali: We can go to Khan Al-Khalili to buy some gifts (الكتاب ص 63)."
+        },
+        {
+         "t": "tf",
+         "q": "Many people ride camels near the Pyramids.",
+         "answer": true,
+         "why": "ده كلام Ali في ص 63."
+        },
+        {
+         "t": "tf",
+         "q": "The Egyptian Museum has no history inside it.",
+         "answer": false,
+         "why": "Ali بيقول It has many treasures to see, and history too (ص 63)."
+        }
+       ],
+       "review": [
+        {
+         "t": "mcq",
+         "q": "We get water from the ______.",
+         "options": [
+          "Nile River",
+          "Egyptian Museum",
+          "Cairo Tower",
+          "Bazaar"
+         ],
+         "answer": 0,
+         "why": "المية من نهر النيل (الكتاب ص 64)."
+        },
+        {
+         "t": "mcq",
+         "q": "The ______ is a busy market.",
+         "options": [
+          "Khan Al-Khalili Bazaar",
+          "Cairo Tower",
+          "Siwa Oasis",
+          "Nile River"
+         ],
+         "answer": 0,
+         "why": "خان الخليلي سوق مزدحم (الكتاب ص 64)."
+        },
+        {
+         "t": "tf",
+         "q": "We can see Cairo from the top of the Cairo Tower.",
+         "answer": true,
+         "why": "ده نص الجملة في ص 62."
+        }
+       ]
+      },
+      {
+       "id": "e17",
+       "title": "My City",
+       "type": "Lesson 2 — مدينتي وحروف الجر",
+       "pages": "ص 65 و66 و67",
+       "minutes": 18,
+       "objectives": [
+        "أعرف أماكن المدينة: library · school · shopping mall · post office · hospital · museum.",
+        "أقرأ قطعة «The Places We Go in Our City» وأجاوب على أسئلتها.",
+        "أستخدم حروف الجر: in · on · in front of · behind · next to · between."
+       ],
+       "content": [
+        {
+         "t": "h",
+         "x": "أماكن في المدينة — Listen and write"
+        },
+        {
+         "t": "book",
+         "page": "ص 65",
+         "x": "hospital - school - library - shopping mall - museum - post office"
+        },
+        {
+         "t": "list",
+         "items": [
+          "1) library = مكتبة عامة · 2) school = مدرسة · 3) shopping mall = مول",
+          "4) post office = مكتب بريد · 5) hospital = مستشفى · 6) museum = متحف"
+         ]
+        },
+        {
+         "t": "h",
+         "x": "قطعة القراءة — The Places We Go in Our City"
+        },
+        {
+         "t": "book",
+         "page": "ص 65",
+         "x": "Our city has many important places that help people every day. One important place is the school. Students go there to learn and meet friends. Teachers help them, and the library has many books to read or borrow. Another important place is the hospital. Doctors and nurses help sick people feel better. Next to the hospital is the post office, where people send letters and packages to stay connected. The shopping mall has many stores and restaurants. Behind it is a museum with treasures that teach us about our history."
+        },
+        {
+         "t": "list",
+         "items": [
+          "borrow = يستعير · sick = مريض · packages = طرود · connected = على تواصل · treasures = كنوز",
+          "السؤال اللي في الكتاب: What can people do at the post office? — يبعتوا جوابات وطرود.",
+          "Think: What would happen if a city didn't have one of these places?"
+         ]
+        },
+        {
+         "t": "h",
+         "x": "كمّلي النص — Read and complete"
+        },
+        {
+         "t": "book",
+         "page": "ص 66",
+         "x": "Young children go to (1) ______ every morning to learn. They can (2) ______ books from the library. When people feel (3) ______, they go to the hospital. People enjoy going to the (4) ______ where many shops sell different things."
+        },
+        {
+         "t": "list",
+         "items": [
+          "1) school  2) borrow  3) sick  4) shopping mall"
+         ]
+        },
+        {
+         "t": "h",
+         "x": "أسئلة على القطعة — Read and answer"
+        },
+        {
+         "t": "book",
+         "page": "ص 66",
+         "x": "1. Why is the school important? 2. How do hospitals make people feel better? 3. Where can we go to borrow a book?"
+        },
+        {
+         "t": "list",
+         "items": [
+          "1) Because students go there to learn and meet friends, and teachers help them.",
+          "2) Doctors and nurses help sick people feel better.",
+          "3) We can go to the library."
+         ]
+        },
+        {
+         "t": "h",
+         "x": "حروف الجر — Prepositions of Place"
+        },
+        {
+         "t": "book",
+         "page": "ص 67",
+         "x": "Prepositions of place show where things are: The cat is in the box. The cat is on the box. The cat is in front of the box. The cat is behind the box. The cat is next to the box. The cat is between the boxes."
+        },
+        {
+         "t": "list",
+         "items": [
+          "in = جوه · on = فوق · in front of = قدام · behind = ورا · next to = جنب · between = بين"
+         ]
+        },
+        {
+         "t": "h",
+         "x": "تدريب حروف الجر — Read and write the correct preposition"
+        },
+        {
+         "t": "book",
+         "page": "ص 67",
+         "x": "1. The cat is ______ the box. 2. The cat is ______ the box. 3. The cat is ______ the box. 4. I couldn't see the cat because it was ______ the boxes."
+        },
+        {
+         "t": "list",
+         "items": [
+          "1) next to — القطة جنب الصندوق.",
+          "2) behind — القطة ورا الصندوق.",
+          "3) in — القطة جوه الصندوق.",
+          "4) between — القطة بين الصندوقين."
+         ]
+        },
+        {
+         "t": "h",
+         "x": "كمّلي النص — Look and complete"
+        },
+        {
+         "t": "book",
+         "page": "ص 67",
+         "x": "My family picture is ______ the wall. My cat is ______ the blue chair. My toy car is ______ the table. The lamp is ______ the TV. The table is ______ the TV. The plant is ______ a book and a notebook."
+        },
+        {
+         "t": "list",
+         "items": [
+          "on the wall · next to the blue chair · on the table · next to the TV · in front of the TV · between a book and a notebook"
+         ]
+        }
+       ],
+       "extra": [
+        "in front of معناها «قدام» (حاجة قدام حاجة)، وbefore معناها «قبل» في الوقت — خدي بالك من الفرق.",
+        "next to = جنب بالجنب · between = في النص بين حاجتين.",
+        "الحاجة اللي على السطح بنقول عليها on (on the wall · on the table)، واللي جوه بنقول in (in the box)."
+       ],
+       "exercises": [
+        {
+         "t": "mcq",
+         "q": "Students go to the ______ to learn and meet friends.",
+         "options": [
+          "school",
+          "hospital",
+          "post office",
+          "museum"
+         ],
+         "answer": 0,
+         "why": "القطعة: Students go there to learn and meet friends (الكتاب ص 65)."
+        },
+        {
+         "t": "mcq",
+         "q": "People send letters and packages from the ______.",
+         "options": [
+          "post office",
+          "library",
+          "shopping mall",
+          "school"
+         ],
+         "answer": 0,
+         "why": "post office بيتبعت منه الجوابات والطرود (الكتاب ص 65)."
+        },
+        {
+         "t": "mcq",
+         "q": "Doctors and ______ help sick people feel better.",
+         "options": [
+          "nurses",
+          "teachers",
+          "students",
+          "tourists"
+         ],
+         "answer": 0,
+         "why": "Doctors and nurses في المستشفى (الكتاب ص 65)."
+        },
+        {
+         "t": "mcq",
+         "q": "The cat is ______ the box. (الصورة: القطة جوه الصندوق)",
+         "options": [
+          "in",
+          "on",
+          "behind",
+          "next to"
+         ],
+         "answer": 0,
+         "why": "لو القطة جوه الصندوق بنقول in (الكتاب ص 67)."
+        },
+        {
+         "t": "mcq",
+         "q": "The plant is ______ a book and a notebook.",
+         "options": [
+          "between",
+          "on",
+          "in",
+          "under"
+         ],
+         "answer": 0,
+         "why": "الزرعة في النص بين الكتاب والكشكول → between (الكتاب ص 67)."
+        },
+        {
+         "t": "tf",
+         "q": "The library has many books to read or borrow.",
+         "answer": true,
+         "why": "ده نص القطعة في ص 65."
+        },
+        {
+         "t": "tf",
+         "q": "We use in for something on the wall.",
+         "answer": false,
+         "why": "اللي على الحيطة بنقول عليه on the wall (الكتاب ص 67)."
+        }
+       ],
+       "review": [
+        {
+         "t": "mcq",
+         "q": "When people feel ______, they go to the hospital.",
+         "options": [
+          "sick",
+          "happy",
+          "tall",
+          "cold"
+         ],
+         "answer": 0,
+         "why": "النص: When people feel sick, they go to the hospital (ص 66)."
+        },
+        {
+         "t": "mcq",
+         "q": "The toy car is ______ the table.",
+         "options": [
+          "on",
+          "in",
+          "between",
+          "behind"
+         ],
+         "answer": 0,
+         "why": "العربية على الترابيزة → on (الكتاب ص 67)."
+        },
+        {
+         "t": "tf",
+         "q": "A shopping mall has many stores and restaurants.",
+         "answer": true,
+         "why": "ده نص القطعة في ص 65."
+        }
+       ]
+      },
+      {
+       "id": "e18",
+       "title": "The World of Big Numbers",
+       "type": "Lesson 3 — الأرقام الكبيرة",
+       "pages": "ص 68 و69",
+       "minutes": 16,
+       "objectives": [
+        "أعرف إن المليار = ألف مليون.",
+        "أقرأ الأرقام الكبيرة بالإنجليزي.",
+        "أفرّق بين صوت /p/ و /b/ في الكلمات."
+       ],
+       "content": [
+        {
+         "t": "h",
+         "x": "المليار — A billion is a thousand million"
+        },
+        {
+         "t": "book",
+         "page": "ص 68",
+         "x": "A billion is a thousand million. In 1980, the population of China reached about 1,000,000,000, which means 1 billion people."
+        },
+        {
+         "t": "h",
+         "x": "خانات الأرقام — Place value"
+        },
+        {
+         "t": "book",
+         "page": "ص 68",
+         "x": "1,000,000,000 — thousand - hundred million - one - hundred - million"
+        },
+        {
+         "t": "list",
+         "items": [
+          "الخانات من الشمال لليمين: billions · hundred millions · ten millions · millions · hundred thousands · ten thousands · thousands · hundreds · tens · ones",
+          "الفراغات في الكتاب بالترتيب: hundred million · million · thousand · hundred · one"
+         ]
+        },
+        {
+         "t": "h",
+         "x": "نقرا الرقم — Read and complete"
+        },
+        {
+         "t": "book",
+         "page": "ص 68",
+         "x": "If we need to say the number 8,199,590,341, we say \"Eight ______, one hundred ninety-nine ______, five hundred ninety ______, three ______ and forty-one\"."
+        },
+        {
+         "t": "list",
+         "items": [
+          "Eight billion, one hundred ninety-nine million, five hundred ninety thousand, three hundred and forty-one.",
+          "الفراغات بالترتيب: billion · million · thousand · hundred"
+         ]
+        },
+        {
+         "t": "h",
+         "x": "صح ولا غلط — Read and write T or F"
+        },
+        {
+         "t": "book",
+         "page": "ص 68",
+         "x": "a. 4,000 is four thousand. b. 73,000,000 is seventy-three hundred thousand. c. 7,000,000,000 is seven hundred billion."
+        },
+        {
+         "t": "list",
+         "items": [
+          "a) T",
+          "b) F — 73,000,000 = seventy-three million.",
+          "c) F — 7,000,000,000 = seven billion."
+         ]
+        },
+        {
+         "t": "h",
+         "x": "النطق — Pronunciation /p/ و /b/"
+        },
+        {
+         "t": "book",
+         "page": "ص 69",
+         "x": "The letter \"p\" is voiceless. To say it, press your lips together and blow out air. The letter \"b\" is voiced. To say it, press your lips together and use your voice."
+        },
+        {
+         "t": "list",
+         "items": [
+          "كلمات فيها b: bear · bin · bat · beak · ban",
+          "كلمات فيها p: pear · pin · pat · peak · pan",
+          "من التدريب ص 69: الكلمات اللي فيها b هي bat وbin، واللي فيها p هي pond وpan."
+         ]
+        }
+       ],
+       "extra": [
+        "billion = 1,000,000,000 · million = 1,000,000 · thousand = 1,000.",
+        "الفاصلة في الرقم الإنجليزي بتفصل تلات خانات: 1,000,000,000.",
+        "صوت /p/ بنطلع معاه هوا من غير صوت، وصوت /b/ فيه صوت من الزور — حطّي إيدك على زورك وحاولي."
+       ],
+       "exercises": [
+        {
+         "t": "mcq",
+         "q": "A billion is a thousand ______.",
+         "options": [
+          "million",
+          "thousand",
+          "hundred",
+          "ten"
+         ],
+         "answer": 0,
+         "why": "الكتاب: A billion is a thousand million (ص 68)."
+        },
+        {
+         "t": "mcq",
+         "q": "73,000,000 is seventy-three ______.",
+         "options": [
+          "million",
+          "thousand",
+          "billion",
+          "hundred"
+         ],
+         "answer": 0,
+         "why": "73,000,000 فيها 73 مليون (الكتاب ص 68)."
+        },
+        {
+         "t": "mcq",
+         "q": "7,000,000,000 is seven ______.",
+         "options": [
+          "billion",
+          "million",
+          "thousand",
+          "hundred"
+         ],
+         "answer": 0,
+         "why": "سبعة مليار = seven billion (الكتاب ص 68)."
+        },
+        {
+         "t": "mcq",
+         "q": "4,000 is four ______.",
+         "options": [
+          "thousand",
+          "million",
+          "billion",
+          "hundred"
+         ],
+         "answer": 0,
+         "why": "4,000 = four thousand (الكتاب ص 68)."
+        },
+        {
+         "t": "mcq",
+         "q": "Which word has the /p/ sound?",
+         "options": [
+          "pond",
+          "bin",
+          "bear",
+          "bat"
+         ],
+         "answer": 0,
+         "why": "pond بتبدأ بصوت /p/ (الكتاب ص 69)."
+        },
+        {
+         "t": "tf",
+         "q": "The letter \"b\" is voiced.",
+         "answer": true,
+         "why": "الكتاب بيقول: The letter \"b\" is voiced (ص 69)."
+        },
+        {
+         "t": "tf",
+         "q": "In 1980 the population of China reached about 1 billion people.",
+         "answer": true,
+         "why": "ده نص الكتاب في ص 68."
+        }
+       ],
+       "review": [
+        {
+         "t": "mcq",
+         "q": "1,000,000,000 = ______.",
+         "options": [
+          "one billion",
+          "one million",
+          "one thousand",
+          "one hundred"
+         ],
+         "answer": 0,
+         "why": "ألف مليون = مليار (الكتاب ص 68)."
+        },
+        {
+         "t": "mcq",
+         "q": "Which word has the /b/ sound?",
+         "options": [
+          "bat",
+          "pan",
+          "pond",
+          "peak"
+         ],
+         "answer": 0,
+         "why": "bat بتبدأ بصوت /b/ (الكتاب ص 69)."
+        }
+       ]
+      },
+      {
+       "id": "e19",
+       "title": "Writing: A Blog",
+       "type": "Lesson 4 — كتابة بلوج",
+       "pages": "ص 70 و71 و72 و73",
+       "minutes": 20,
+       "objectives": [
+        "أقرأ بلوج عن جبل سانت كاترين وأجاوب على أسئلته.",
+        "أعرف مكوّنات البلوج الجيد (عنوان · اسم الكاتب · تاريخ · صور · تفاصيل · كلمات وصفية).",
+        "أكتب بلوج قصير عن مكان في مصر."
+       ],
+       "content": [
+        {
+         "t": "h",
+         "x": "بلوج تارق — A Visit to St. Catherine Mountain"
+        },
+        {
+         "t": "book",
+         "page": "ص 70",
+         "x": "By Tarek · March 15, 2024. Many tourists visit St. Catherine Mountain in South Sinai, Egypt. They wake up early to climb, and wear warm clothes because it's cold. Along the way, they see colorful rocks and small plants, and some take pictures. At the top, they visit the old monastery and learn about its history."
+        },
+        {
+         "t": "list",
+         "items": [
+          "tourists = سياح · climb = يطلعوا · colorful rocks = صخور ملوّنة",
+          "old monastery = دير قديم · history = تاريخ · nature = طبيعة · adventure = مغامرة",
+          "الفكرة: المكان مشهور للطبيعة والمغامرة والفسح مع الأهل والأصحاب."
+         ]
+        },
+        {
+         "t": "h",
+         "x": "أسئلة على البلوج — Read and circle the correct answer"
+        },
+        {
+         "t": "book",
+         "page": "ص 70",
+         "x": "1. Where is St. Catherine Mountain? 2. What do tourists do at the old monastery? 3. How is the weather in the morning?"
+        },
+        {
+         "t": "list",
+         "items": [
+          "1) b. South Sinai, Egypt",
+          "2) b. learn",
+          "3) b. Cold",
+          "Think: Why do people visit natural and historical places like St. Catherine Mountain?"
+         ]
+        },
+        {
+         "t": "h",
+         "x": "مكوّنات البلوج — A Good Blog Has"
+        },
+        {
+         "t": "book",
+         "page": "ص 71",
+         "x": "1. A clear title 2. A writer's name 3. A date 4. Pictures/Drawing 5. Interesting details 6. Descriptive words"
+        },
+        {
+         "t": "list",
+         "items": [
+          "title = عنوان واضح · writer's name = اسم الكاتب · date = التاريخ",
+          "pictures/drawing = صور أو رسمة · interesting details = تفاصيل مهمة · descriptive words = كلمات وصفية"
+         ]
+        },
+        {
+         "t": "h",
+         "x": "كمّلي — Fill in the lines using the words in the box"
+        },
+        {
+         "t": "book",
+         "page": "ص 71",
+         "x": "Descriptive words - title - date - writer's name"
+        },
+        {
+         "t": "list",
+         "items": [
+          "1) The title tells readers what the blog post is about.",
+          "2) The writer's name shows who wrote the blog post.",
+          "3) The date shows when the blog post was written.",
+          "4) Descriptive words help readers imagine and picture what you're writing about, like interesting and popular."
+         ]
+        },
+        {
+         "t": "h",
+         "x": "اكتبي بلوجك — Write your own blog post"
+        },
+        {
+         "t": "book",
+         "page": "ص 71",
+         "x": "Write your own blog post about a place in Egypt. Answer these questions to prepare your writing: Where is the place? Why is it popular? What can people see there? What do visitors wear? What do visitors like about it? What do visitors do there?"
+        },
+        {
+         "t": "list",
+         "items": [
+          "جاوبي على الأسئلة الأول في كشكول، وبعدين حوّليها لبلوج قصير.",
+          "صفحة 72 فيها ورقة البلوج: Title · Name · Date · وصف المكان · صور · Why should people visit this place?"
+         ]
+        },
+        {
+         "t": "h",
+         "x": "كلمات الحواس في الوصف — Remember…"
+        },
+        {
+         "t": "book",
+         "page": "ص 73",
+         "x": "Good descriptive writing uses sense words. If you write about how the place looks, sounds, smells, and feels like, the reader will be able to imagine it. If you talk about the beach, you can say: \"The air tastes salty.\""
+        },
+        {
+         "t": "list",
+         "items": [
+          "Check the following points: has a clear title · shows the date · gives interesting details · includes the writer's name · has pictures/drawings · has descriptive words"
+         ]
+        }
+       ],
+       "extra": [
+        "البلوج ترتيبه: عنوان → اسم الكاتب → التاريخ → الكلام → الصور.",
+        "كلمات وصفية زي: amazing · popular · colorful · old · quiet · crowded · beautiful.",
+        "لو كتبتي إحساس المكان (شكله · صوته · ريحته · إحساسه) البلوج يبقى أحلى بكتير."
+       ],
+       "exercises": [
+        {
+         "t": "mcq",
+         "q": "Where is St. Catherine Mountain?",
+         "options": [
+          "South Sinai, Egypt",
+          "North Egypt",
+          "Cairo, Egypt",
+          "Alexandria, Egypt"
+         ],
+         "answer": 0,
+         "why": "البلوج بيقول in South Sinai, Egypt (الكتاب ص 70)."
+        },
+        {
+         "t": "mcq",
+         "q": "What do tourists do at the old monastery?",
+         "options": [
+          "learn",
+          "sleep",
+          "play",
+          "swim"
+         ],
+         "answer": 0,
+         "why": "they visit the old monastery and learn about its history (ص 70)."
+        },
+        {
+         "t": "mcq",
+         "q": "How is the weather in the morning?",
+         "options": [
+          "Cold",
+          "Hot",
+          "Rainy",
+          "Warm"
+         ],
+         "answer": 0,
+         "why": "they wear warm clothes because it's cold (الكتاب ص 70)."
+        },
+        {
+         "t": "mcq",
+         "q": "The ______ tells readers what the blog post is about.",
+         "options": [
+          "title",
+          "date",
+          "writer's name",
+          "picture"
+         ],
+         "answer": 0,
+         "why": "العنوان بيقول البلوج عن إيه (الكتاب ص 71)."
+        },
+        {
+         "t": "mcq",
+         "q": "______ words help readers imagine and picture what you're writing about.",
+         "options": [
+          "Descriptive",
+          "Big",
+          "Long",
+          "New"
+         ],
+         "answer": 0,
+         "why": "الكلمات الوصفية بتخلي القارئ يتخيل (الكتاب ص 71)."
+        },
+        {
+         "t": "tf",
+         "q": "A good blog has a writer's name and a date.",
+         "answer": true,
+         "why": "من مكوّنات البلوج في ص 71."
+        },
+        {
+         "t": "tf",
+         "q": "Tourists climb St. Catherine Mountain at night to see the sunset only.",
+         "answer": false,
+         "why": "الكتاب بيقول They wake up early to climb (ص 70)."
+        }
+       ],
+       "review": [
+        {
+         "t": "mcq",
+         "q": "Which one is a descriptive word?",
+         "options": [
+          "colorful",
+          "date",
+          "title",
+          "name"
+         ],
+         "answer": 0,
+         "why": "colorful كلمة وصفية (الكتاب ص 71)."
+        },
+        {
+         "t": "tf",
+         "q": "Good descriptive writing uses sense words.",
+         "answer": true,
+         "why": "ده نص الـ Remember في ص 73."
+        },
+        {
+         "t": "tf",
+         "q": "The date shows who wrote the blog post.",
+         "answer": false,
+         "why": "التاريخ بيوضح امتى اتكتب، والاسم هو اللي بيوضح مين الكاتب (ص 71)."
+        }
+       ]
+      },
+      {
+       "id": "e20",
+       "title": "Think and Create: A Leaflet",
+       "type": "Lesson 5 — البروشور والمراجعة",
+       "pages": "ص 74 و75 و76 و77 و78",
+       "minutes": 20,
+       "objectives": [
+        "أعرف مكوّنات البروشور (leaflet).",
+        "أعمل بروشور عن مكان في مصر.",
+        "أراجع الوحدة كلها: أماكن مصر · حروف الجر · الأرقام الكبيرة · البلوج."
+       ],
+       "content": [
+        {
+         "t": "h",
+         "x": "بروشور واحة سيوة — Welcome to the Siwa Oasis!"
+        },
+        {
+         "t": "book",
+         "page": "ص 74",
+         "x": "Welcome to the Siwa Oasis! PLACES TO SEE · LOCAL FOOD · WHAT TO WEAR. Salt Lake: swim and take photos. Desert: see sunset. Sweet dates: fresh from palm trees. Good olive oil: excellent price. Daytime: summer clothes. Night time: bring a jacket. Book now: +2010XXXXXXX · siwa@trip.com"
+        },
+        {
+         "t": "list",
+         "items": [
+          "Salt Lake = بحيرة الملح · Desert = الصحراء · sweet dates = بلح حلو · olive oil = زيت زيتون",
+          "Daytime = بالنهار · Night time = بالليل · bring a jacket = خدي جاكيت معاكي"
+         ]
+        },
+        {
+         "t": "h",
+         "x": "مكوّنات البروشور — Remember…"
+        },
+        {
+         "t": "book",
+         "page": "ص 75",
+         "x": "1. A main heading is the big title at the top. 2. A sub-heading is the smaller title. 3. An image is a photo or drawing. 4. A detailed description gives reasons to visit and advice on what to expect. 5. A call to action is an invitation."
+        },
+        {
+         "t": "list",
+         "items": [
+          "main heading = العنوان الكبير · sub-heading = عنوان أصغر · image = صورة",
+          "detailed description = وصف بالتفصيل · call to action = دعوة (زي Book now)"
+         ]
+        },
+        {
+         "t": "h",
+         "x": "رقّمي مكوّنات البروشور — Read the leaflet again and number"
+        },
+        {
+         "t": "book",
+         "page": "ص 75",
+         "x": "sub-heading · detailed description · image · call to action · main heading"
+        },
+        {
+         "t": "list",
+         "items": [
+          "main heading = 1 · sub-heading = 2 · image = 3 · detailed description = 4 · call to action = 5",
+          "Make a leaflet about another place in Egypt: What is this place? What can you see in this place? What should you wear in this place? How can people go to this place?"
+         ]
+        },
+        {
+         "t": "h",
+         "x": "مراجعة سريعة — Quick Review"
+        },
+        {
+         "t": "book",
+         "page": "ص 77",
+         "x": "Read and match: 1 Nile · 2 Egyptian · 3 Khan Al-Khalili · 4 Cairo · 5 Siwa — a. Oasis · b. River · c. Tower · d. Museum · e. Bazaar"
+        },
+        {
+         "t": "list",
+         "items": [
+          "1) Nile → b. River · 2) Egyptian → d. Museum · 3) Khan Al-Khalili → e. Bazaar",
+          "4) Cairo → c. Tower · 5) Siwa → a. Oasis"
+         ]
+        },
+        {
+         "t": "book",
+         "page": "ص 77",
+         "x": "Look at the pictures and correct the wrong prepositions of place. 1. The house is behind the tree and the school. 2. The dog is standing under the door."
+        },
+        {
+         "t": "list",
+         "items": [
+          "1) The house is between the tree and the school.",
+          "2) The dog is standing in front of the door."
+         ]
+        },
+        {
+         "t": "book",
+         "page": "ص 77",
+         "x": "Read and answer: Where is St. Catherine Mountain located? What do tourists wear when they climb the mountain? Why do people visit St. Catherine Mountain?"
+        },
+        {
+         "t": "list",
+         "items": [
+          "1) It is located in South Sinai, Egypt.",
+          "2) They wear warm clothes because it's cold.",
+          "3) Because it is popular for nature, adventure, and fun with friends and family — and people learn about history and enjoy the natural world."
+         ]
+        },
+        {
+         "t": "h",
+         "x": "تقييم ذاتي — Now I can"
+        },
+        {
+         "t": "book",
+         "page": "ص 78",
+         "x": "Identify places in Egypt. Say these sounds: /p/ peak - pan - pond · /b/ bear - bin - bat. Use the prepositions of place. Read numbers up to a billion."
+        },
+        {
+         "t": "list",
+         "items": [
+          "راجعي: أماكن مصر · صوت /p/ و /b/ · حروف الجر · الأرقام لحد المليار."
+         ]
+        }
+       ],
+       "extra": [
+        "خلاصة الوحدة: أماكن مصر (أهرامات · نيل · برج القاهرة · سيوة · المتحف · خان الخليلي) وأماكن المدينة، حروف الجر، الأرقام الكبيرة، البلوج، والبروشور.",
+        "البروشور بيعرض مكان للزوار: عنوان كبير، عناوين صغيرة، صور، وصف بالتفصيل، ودعوة زي Book now.",
+        "بعد ما تخلصي البروشور: قيّمي شغلك بنفسك (main heading وsub-headings · صور وتفاصيل)."
+       ],
+       "exercises": [
+        {
+         "t": "mcq",
+         "q": "A ______ is the big title at the top of a leaflet.",
+         "options": [
+          "main heading",
+          "sub-heading",
+          "image",
+          "call to action"
+         ],
+         "answer": 0,
+         "why": "الـ main heading هو العنوان الكبير (الكتاب ص 75)."
+        },
+        {
+         "t": "mcq",
+         "q": "A ______ is an invitation, like \"Book now\".",
+         "options": [
+          "call to action",
+          "image",
+          "sub-heading",
+          "date"
+         ],
+         "answer": 0,
+         "why": "A call to action is an invitation (الكتاب ص 75)."
+        },
+        {
+         "t": "mcq",
+         "q": "1 Nile → ______",
+         "options": [
+          "b. River",
+          "a. Oasis",
+          "c. Tower",
+          "d. Museum"
+         ],
+         "answer": 0,
+         "why": "Nile River (الكتاب ص 77)."
+        },
+        {
+         "t": "mcq",
+         "q": "5 Siwa → ______",
+         "options": [
+          "a. Oasis",
+          "b. River",
+          "c. Tower",
+          "e. Bazaar"
+         ],
+         "answer": 0,
+         "why": "Siwa Oasis (الكتاب ص 77)."
+        },
+        {
+         "t": "mcq",
+         "q": "The house is ______ the tree and the school.",
+         "options": [
+          "between",
+          "behind",
+          "under",
+          "in"
+         ],
+         "answer": 0,
+         "why": "البيت في النص بين الشجرة والمدرسة → between (الكتاب ص 77)."
+        },
+        {
+         "t": "tf",
+         "q": "A detailed description gives reasons to visit and advice on what to expect.",
+         "answer": true,
+         "why": "ده تعريف الكتاب في ص 75."
+        },
+        {
+         "t": "tf",
+         "q": "In the Siwa leaflet, people should bring a jacket at night.",
+         "answer": true,
+         "why": "البروشور بيقول Night time: bring a jacket (ص 74)."
+        }
+       ],
+       "review": [
+        {
+         "t": "mcq",
+         "q": "The dog is standing ______ the door.",
+         "options": [
+          "in front of",
+          "under",
+          "in",
+          "between"
+         ],
+         "answer": 0,
+         "why": "الكلب واقف قدام الباب → in front of (الكتاب ص 77)."
+        },
+        {
+         "t": "mcq",
+         "q": "Where is St. Catherine Mountain located?",
+         "options": [
+          "South Sinai, Egypt",
+          "Cairo, Egypt",
+          "Siwa, Egypt",
+          "North Egypt"
+         ],
+         "answer": 0,
+         "why": "in South Sinai, Egypt (الكتاب ص 77)."
+        },
+        {
+         "t": "tf",
+         "q": "1,000,000,000 is one billion.",
+         "answer": true,
+         "why": "ألف مليون = مليار (الكتاب ص 68)."
+        }
+       ]
+      }
+     ]
     }
    ]
   }
