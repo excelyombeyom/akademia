@@ -1,82 +1,102 @@
 [
-  {
-    "id": "arabic",
-    "title": "اللغة العربية",
-    "sub": "كتاب الطالب — الترم الأول",
-    "icon": "book",
-    "pages": 154,
-    "mb": 64,
-    "local": "books/arabic_t1.pdf",
-    "official": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary4/Term1/StudentBook/Arabic_language_prim4_t1.pdf"
-  },
-  {
-    "id": "math",
-    "title": "الرياضيات",
-    "sub": "كتاب الطالب — الترم الأول",
-    "icon": "math",
-    "pages": 136,
-    "mb": 25,
-    "local": "books/math_ar_t1.pdf",
-    "official": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary4/Term1/StudentBook/Math_Ar_prim4_t1.pdf"
-  },
-  {
-    "id": "science",
-    "title": "العلوم",
-    "sub": "كتاب الطالب — الترم الأول",
-    "icon": "science",
-    "pages": 106,
-    "mb": 35,
-    "local": "books/science_ar_t1.pdf",
-    "official": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary4/Term1/StudentBook/Science_Ar_prim4_t1.pdf"
-  },
-  {
-    "id": "social",
-    "title": "الدراسات الاجتماعية",
-    "sub": "كتاب الطالب — الترم الأول",
-    "icon": "map",
-    "pages": 114,
-    "mb": 62,
-    "local": "books/social_t1.pdf",
-    "official": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary4/Term1/StudentBook/Social_studies_prim4_t1.pdf"
-  },
-  {
-    "id": "islamic",
-    "title": "التربية الدينية الإسلامية",
-    "sub": "كتاب الطالب — الترم الأول",
-    "icon": "faith",
-    "pages": 98,
-    "mb": 34,
-    "local": "books/islamic_t1.pdf",
-    "official": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary4/Term1/StudentBook/Islamic_religion_prim4_t1.pdf"
-  },
-  {
-    "id": "english",
-    "title": "English",
-    "sub": "Student's Book — Term 1",
-    "icon": "language",
-    "pages": 121,
-    "mb": 28,
-    "local": "books/english_t1.pdf",
-    "official": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary4/Term1/StudentBook/English_language_prim4_t1.pdf"
-  },
-  {
-    "id": "ict",
-    "title": "تكنولوجيا المعلومات والاتصالات",
-    "sub": "ICT — الترم الأول",
-    "icon": "tech",
-    "pages": 55,
-    "mb": 13,
-    "local": "books/ict_t1.pdf",
-    "official": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary4/Term1/StudentBook/ICT_ARABIC_Prim4_TR1.pdf"
-  },
-  {
-    "id": "libraries",
-    "title": "المكتبات ومهارات البحث",
-    "sub": "كتاب الطالب — الترم الأول",
-    "icon": "pen",
-    "pages": 40,
-    "mb": 2,
-    "local": "books/libraries_t1.pdf",
-    "official": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary4/Term1/StudentBook/Libraries_prim4_t1.pdf"
-  }
+ {
+  "id": "arabic",
+  "title": "اللغة العربية",
+  "sub": "كتاب الطالب — الترم الأول",
+  "icon": "book",
+  "pages": 154,
+  "mb": 64,
+  "local": "books/arabic_t1.pdf",
+  "official": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary4/Term1/StudentBook/Arabic_language_prim4_t1.pdf"
+ },
+ {
+  "id": "math",
+  "title": "الرياضيات",
+  "sub": "كتاب الطالب — الترم الأول",
+  "icon": "math",
+  "pages": 136,
+  "mb": 25,
+  "local": "books/math_ar_t1.pdf",
+  "official": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary4/Term1/StudentBook/Math_Ar_prim4_t1.pdf"
+ },
+ {
+  "id": "science",
+  "title": "العلوم",
+  "sub": "كتاب الطالب — الترم الأول",
+  "icon": "science",
+  "pages": 106,
+  "mb": 35,
+  "local": "books/science_ar_t1.pdf",
+  "official": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary4/Term1/StudentBook/Science_Ar_prim4_t1.pdf"
+ },
+ {
+  "id": "social",
+  "title": "الدراسات الاجتماعية",
+  "sub": "كتاب الطالب — الترم الأول",
+  "icon": "map",
+  "pages": 114,
+  "mb": 62,
+  "local": "books/social_t1.pdf",
+  "official": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary4/Term1/StudentBook/Social_studies_prim4_t1.pdf"
+ },
+ {
+  "id": "islamic",
+  "title": "التربية الدينية الإسلامية",
+  "sub": "كتاب الطالب — الترم الأول",
+  "icon": "faith",
+  "pages": 98,
+  "mb": 34,
+  "local": "books/islamic_t1.pdf",
+  "official": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary4/Term1/StudentBook/Islamic_religion_prim4_t1.pdf"
+ },
+ {
+  "id": "english",
+  "title": "English",
+  "sub": "Student's Book — Term 1",
+  "icon": "language",
+  "pages": 121,
+  "mb": 28,
+  "local": "books/english_t1.pdf",
+  "official": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary4/Term1/StudentBook/English_language_prim4_t1.pdf"
+ },
+ {
+  "id": "ict",
+  "title": "تكنولوجيا المعلومات والاتصالات",
+  "sub": "ICT — الترم الأول",
+  "icon": "tech",
+  "pages": 55,
+  "mb": 13,
+  "local": "books/ict_t1.pdf",
+  "official": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary4/Term1/StudentBook/ICT_ARABIC_Prim4_TR1.pdf"
+ },
+ {
+  "id": "libraries",
+  "title": "المكتبات ومهارات البحث",
+  "sub": "كتاب الطالب — الترم الأول",
+  "icon": "pen",
+  "pages": 40,
+  "mb": 2,
+  "local": "books/libraries_t1.pdf",
+  "official": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary4/Term1/StudentBook/Libraries_prim4_t1.pdf"
+ },
+ {
+  "id": "family",
+  "title": "المهارات المهنية — إدارة الأسرة",
+  "sub": "كتاب الطالب — الترم الأول",
+  "icon": "bag",
+  "pages": 64,
+  "mb": 19,
+  "local": "books/family_t1.pdf",
+  "official": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary4/Term1/StudentBook/Family_management_Prim4_TR1.pdf"
+ },
+ {
+  "id": "farming",
+  "title": "المهارات المهنية — الزراعة",
+  "sub": "كتاب الطالب — الترم الأول",
+  "icon": "leaf",
+  "pages": 33,
+  "mb": 9,
+  "local": "books/farming_t1.pdf",
+  "official": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary4/Term1/StudentBook/Farming_skills_prim4_t1.pdf"
+ }
 ]

@@ -298,7 +298,9 @@ const SUB_ICONS = {
   map: '<path d="M9 4.5 4 6.5v13l5-2 6 2 5-2v-13l-5 2-6-2z"/><path d="M9 4.5v13"/><path d="M15 6.5v13"/>',
   faith: '<path d="M12 3.5c1.8 1.6 2.8 3.4 2.8 5.2 0 1.6-1 2.9-2.8 3.9-1.8-1-2.8-2.3-2.8-3.9 0-1.8 1-3.6 2.8-5.2z"/><path d="M5 20.5c0-3.3 3.1-5.5 7-5.5s7 2.2 7 5.5"/>',
   tech: '<rect x="3" y="4.5" width="18" height="12" rx="2.5"/><path d="M8.5 20.5h7"/><path d="M12 16.5v4"/>',
-  pen: '<path d="M4 20l4-1 10-10a2.1 2.1 0 0 0-3-3L5 16l-1 4z"/><path d="M14.5 6.5l3 3"/>'
+  pen: '<path d="M4 20l4-1 10-10a2.1 2.1 0 0 0-3-3L5 16l-1 4z"/><path d="M14.5 6.5l3 3"/>',
+  bag: '<rect x="3" y="7.5" width="18" height="12" rx="2.5"/><path d="M9 7.5V6a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v1.5"/><path d="M3 13h18"/>',
+  leaf: '<path d="M20 4c0 9-4.5 13-9.5 13A5.5 5.5 0 0 1 5 11.5C5 6.5 11 4 20 4z"/><path d="M4 20c1.5-4 4.5-7 8-8.5"/>'
 };
 function subIcon(sub) {
   const key = SUB_ICONS[sub.icon] ? sub.icon : 'book';
