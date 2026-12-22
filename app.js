@@ -591,14 +591,14 @@ function renderExercise(q, lid, group, i) {
     const opts = (q.options || []).map((o, oi) =>
       `<button class="opt" data-act="opt" data-id="${id}" data-i="${oi}" data-ans="${q.answer}" data-why="${esc(q.why || '')}">${esc(o)}</button>`).join('');
     return `<div class="ex" data-ex="${id}">
-      <div class="q">${ar(i + 1)}. ${esc(q.q)}</div>
+      <div class="q"><span class="qn">${ar(i + 1)}.</span> ${esc(q.q)}</div>
       <div class="opts">${opts}</div>
       <div class="why" data-why-for="${id}">${esc(q.why || '')}</div>
     </div>`;
   }
   if (q.t === 'tf') {
     return `<div class="ex" data-ex="${id}">
-      <div class="q">${ar(i + 1)}. ${esc(q.q)}</div>
+      <div class="q"><span class="qn">${ar(i + 1)}.</span> ${esc(q.q)}</div>
       <div class="opts" style="grid-template-columns:1fr 1fr">
         <button class="opt" data-act="opt" data-id="${id}" data-i="1" data-ans="${q.answer ? 1 : 0}" data-why="${esc(q.why || '')}">صح</button>
         <button class="opt" data-act="opt" data-id="${id}" data-i="0" data-ans="${q.answer ? 1 : 0}" data-why="${esc(q.why || '')}">غلط</button>
@@ -607,7 +607,7 @@ function renderExercise(q, lid, group, i) {
     </div>`;
   }
   return `<div class="ex" data-ex="${id}">
-    <div class="q">${ar(i + 1)}. ${esc(q.q)}</div>
+    <div class="q"><span class="qn">${ar(i + 1)}.</span> ${esc(q.q)}</div>
     <button class="btn ghost sm reveal-btn" data-act="reveal" data-id="${id}">شوفي الإجابة</button>
     <div class="answer" data-ans-for="${id}">${esc(q.answer || '')}</div>
   </div>`;

@@ -454,3 +454,6 @@ textarea {
 
 /* space so the fixed action bar never covers the end of the lesson */
 .sticky-spacer { height: 104px; }
+
+/* exercise number: keep it at the start of the line in RTL text */
+.qn { display: inline-block; direction: ltr; unicode-bidi: isolate; font-weight: 700; color: #a8618f; margin-inline-end: 4px; }
