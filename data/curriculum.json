@@ -12534,6 +12534,850 @@
      ]
     }
    ]
+  },
+  {
+   "id": "english",
+   "name": "English",
+   "emoji": "🔤",
+   "icon": "language",
+   "source": "كتاب اللغة الإنجليزية — الصف الرابع الابتدائي — الفصل الدراسي الأول 2026/2027 (وزارة التربية والتعليم المصرية)",
+   "bookUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary4/Term1/StudentBook/English_language_prim4_t1.pdf",
+   "desc": "The Five Senses · My Community · Animals · Egypt · Jobs · Stories",
+   "units": [
+    {
+     "id": "u1",
+     "name": "Unit 1: The Five Senses",
+     "intro": "في هذه الوحدة نتعلم الحواس الخمس بالإنجليزي، ونقرأ نص عن العادات الصحية، وقصة جحا، ونستخدم المضارع البسيط وكلمات الترتيب، ونعمل عرض قصير.",
+     "lessons": [
+      {
+       "id": "e1",
+       "title": "What are the Five Senses?",
+       "type": "Lesson 1 — الحواس الخمس",
+       "pages": "ص 8 و9 و10",
+       "minutes": 15,
+       "objectives": [
+        "أعرف أسماء الحواس الخمس بالإنجليزي وأستخدمها في جمل.",
+        "أجاوب على أسئلة عن الحواس وأقول إيه اللي بعمله بكل حاسة.",
+        "أستخدم كلمات: see, hear, smell, taste, touch."
+       ],
+       "content": [
+        {
+         "t": "h",
+         "x": "كلمات الدرس — Vocabulary"
+        },
+        {
+         "t": "list",
+         "items": [
+          "see = يشوف · hear = يسمع · smell = يشم · taste = يتذوق · touch = يلمس",
+          "senses = الحواس · sight = النظر · hearing = السمع"
+         ]
+        },
+        {
+         "t": "h",
+         "x": "اقرأ وأجب — Read and answer"
+        },
+        {
+         "t": "book",
+         "page": "ص 8",
+         "x": "How many senses do we have? Why are they important to us?"
+        },
+        {
+         "t": "list",
+         "items": [
+          "عندنا خمس حواس: sight, hearing, smell, taste, touch.",
+          "الحواس مهمة عشان تساعدنا نفهم العالم حوالينا ونفضل آمنين."
+         ]
+        },
+        {
+         "t": "h",
+         "x": "أكمل بالكلمات — Complete with the words in the box"
+        },
+        {
+         "t": "book",
+         "page": "ص 8",
+         "x": "hear – taste – see – touch – smell"
+        },
+        {
+         "t": "list",
+         "items": [
+          "I see with my eyes. (أشوف بعيني)",
+          "I hear with my ears. (أسمع بوداني)",
+          "I smell with my nose. (أشم بأنفي)",
+          "I taste with my tongue. (أتذوق بلساني)",
+          "I touch with my hands. (ألمس بإيديا)"
+         ]
+        },
+        {
+         "t": "h",
+         "x": "محادثة الدرس — \"Let's Talk About Our Senses\""
+        },
+        {
+         "t": "book",
+         "page": "ص 9",
+         "x": "Ms. Mona and the students are talking about the five senses."
+        },
+        {
+         "t": "list",
+         "items": [
+          "Ms. Mona: Senses help us understand the world around us – like sight, hearing, and smell.",
+          "Sami: I can hear birds singing!",
+          "Salma: I can smell the flowers and see the colorful butterflies!",
+          "Ms. Mona: Senses also help us stay safe. If we smell smoke, we know there's a fire."
+         ]
+        },
+        {
+         "t": "h",
+         "x": "طابق — Listen and match"
+        },
+        {
+         "t": "book",
+         "page": "ص 10",
+         "x": "I taste / touch / smell / hear / see …"
+        },
+        {
+         "t": "list",
+         "items": [
+          "I taste delicious food with my tongue.",
+          "I touch soft and hard things with my hands.",
+          "I smell flowers in the garden with my nose.",
+          "I hear music and voices with my ears.",
+          "I see colors and shapes with my eyes."
+         ]
+        }
+       ],
+       "extra": [
+        "سؤال التفكير (ص 8): How do the senses help us learn about the world? — الحواس بتنقلنا معلومات عن العالم: الشكل، الصوت، الريحة، الطعم، والملمس.",
+        "لو عايزة تعرفي أي حاسة تستخدميها في موقف، اسألي نفسك: أنا شايفة؟ سامعة؟ شامّة؟ بتذوق؟ بلمس؟"
+       ],
+       "exercises": [
+        {
+         "t": "mcq",
+         "q": "I ______ with my eyes.",
+         "options": [
+          "hear",
+          "see",
+          "smell",
+          "taste"
+         ],
+         "answer": 1,
+         "why": "بنشوف بعنينا — see with my eyes (الكتاب ص 8)."
+        },
+        {
+         "t": "mcq",
+         "q": "I ______ with my ears.",
+         "options": [
+          "see",
+          "touch",
+          "hear",
+          "smell"
+         ],
+         "answer": 2,
+         "why": "بنسمع بودانا — hear with my ears (الكتاب ص 8)."
+        },
+        {
+         "t": "mcq",
+         "q": "I smell flowers with my ______.",
+         "options": [
+          "nose",
+          "tongue",
+          "hands",
+          "ears"
+         ],
+         "answer": 0,
+         "why": "الشم بالأنف — smell with my nose (الكتاب ص 8 و10)."
+        },
+        {
+         "t": "mcq",
+         "q": "Senses help us stay ______.",
+         "options": [
+          "hungry",
+          "safe",
+          "angry",
+          "late"
+         ],
+         "answer": 1,
+         "why": "الحواس تساعدنا نفضل آمنين: if we smell smoke, we know there's a fire (الكتاب ص 9)."
+        },
+        {
+         "t": "tf",
+         "q": "We have four senses.",
+         "answer": false,
+         "why": "عندنا خمس حواس: sight, hearing, smell, taste, touch (الكتاب ص 8)."
+        }
+       ],
+       "review": [
+        {
+         "t": "mcq",
+         "q": "Which sense do you use to feel if something is soft?",
+         "options": [
+          "taste",
+          "touch",
+          "hearing",
+          "sight"
+         ],
+         "answer": 1,
+         "why": "الملمس باللمس — touch (الكتاب ص 10)."
+        },
+        {
+         "t": "tf",
+         "q": "We use our tongue to taste.",
+         "answer": true,
+         "why": "بنذوق بلساننا — taste with my tongue (الكتاب ص 8)."
+        }
+       ]
+      },
+      {
+       "id": "e2",
+       "title": "Healthy Habits",
+       "type": "Lesson 2 — عادات صحية",
+       "pages": "ص 11 و12 و13",
+       "minutes": 18,
+       "objectives": [
+        "أقرأ نص «My Healthy Day» وأفهمه.",
+        "أستخدم المضارع البسيط (Present Simple) في الجمل المثبتة.",
+        "أعرف إمتى أضيف s للفعل مع he / she / it."
+       ],
+       "content": [
+        {
+         "t": "h",
+         "x": "نص الدرس — My Healthy Day"
+        },
+        {
+         "t": "book",
+         "page": "ص 11",
+         "x": "Sarah is a healthy 10-year-old girl. She follows good habits every day to stay strong and healthy."
+        },
+        {
+         "t": "list",
+         "items": [
+          "In the morning, Sarah wakes up early at 6:00 a.m. She brushes her teeth and washes her face.",
+          "For breakfast, she drinks orange juice and eats eggs and brown bread. These foods give her energy.",
+          "In the afternoon, she does her homework first, then helps her mother in the garden.",
+          "In the evening, she takes a shower and goes to bed early at 8:30 p.m. She sleeps for 9 hours."
+         ]
+        },
+        {
+         "t": "h",
+         "x": "قاعدة الدرس — Present Simple (المضارع البسيط)"
+        },
+        {
+         "t": "book",
+         "page": "ص 13",
+         "x": "We use the present simple to talk about daily habits and routines."
+        },
+        {
+         "t": "list",
+         "items": [
+          "مع I / you / we / they أو جمع: الفعل بدون إضافات → Some children play sports after school.",
+          "مع he / she / it أو اسم مفرد: نضيف s أو es أو ies → He plays football every day. / He brushes his teeth. / She carries her backpack.",
+          "أفعال بتنتهي بـ sh, ch, ss, o → نضيف es: brushes, watches, goes.",
+          "أفعال بتنتهي بحرف ساكن + y → نحولها ies: study → studies, carry → carries."
+         ]
+        },
+        {
+         "t": "h",
+         "x": "صح أم خطأ — Read and write T or F"
+        },
+        {
+         "t": "book",
+         "page": "ص 12",
+         "x": "Sarah wakes up late every day. / She eats eggs and brown bread for breakfast."
+        },
+        {
+         "t": "list",
+         "items": [
+          "1) False — بتصحى بدري الساعة 6.",
+          "2) True — بتفطر بيض وعيش بلدي (brown bread).",
+          "3) True — بتشرب مياه كتير في المدرسة.",
+          "4) False — بتساعد مامتها في الجنينة (garden) مش المطبخ.",
+          "5) False — بتنام الساعة 8:30 مش 10:00."
+         ]
+        },
+        {
+         "t": "h",
+         "x": "أكمل بالفعل الصحيح"
+        },
+        {
+         "t": "book",
+         "page": "ص 13",
+         "x": "1) She ______ (take) vitamins every morning. 2) My brother and I ______ (watches) TV in the evening."
+        },
+        {
+         "t": "list",
+         "items": [
+          "1) She takes vitamins every morning. (she → نضيف s)",
+          "2) My brother and I watch TV in the evening. (I / we → بدون s)"
+         ]
+        }
+       ],
+       "extra": [
+        "افتكري القاعدة: he / she / it بياخد s، والباقي لأ.",
+        "في النص كلمات بتدل على الترتيب: In the morning, Next, After that, In the afternoon, In the evening."
+       ],
+       "exercises": [
+        {
+         "t": "mcq",
+         "q": "She ______ her teeth every day.",
+         "options": [
+          "brush",
+          "brushes",
+          "brushing",
+          "brushs"
+         ],
+         "answer": 1,
+         "why": "she → نضيف es بعد sh: brushes (الكتاب ص 13)."
+        },
+        {
+         "t": "mcq",
+         "q": "My brother and I ______ TV in the evening.",
+         "options": [
+          "watch",
+          "watches",
+          "watching",
+          "is watch"
+         ],
+         "answer": 0,
+         "why": "مع I / we الفعل بدون إضافة (الكتاب ص 13)."
+        },
+        {
+         "t": "mcq",
+         "q": "Sarah wakes up at ______.",
+         "options": [
+          "8:30 p.m.",
+          "6:00 a.m.",
+          "10:00 a.m.",
+          "7:00 p.m."
+         ],
+         "answer": 1,
+         "why": "بتصحى 6:00 a.m. (الكتاب ص 11)."
+        },
+        {
+         "t": "mcq",
+         "q": "What does Sarah eat for breakfast?",
+         "options": [
+          "pizza and cola",
+          "eggs and brown bread",
+          "rice and fish",
+          "only sweets"
+         ],
+         "answer": 1,
+         "why": "بتفطر بيض وعيش بلدي وعصير برتقان (الكتاب ص 11)."
+        },
+        {
+         "t": "tf",
+         "q": "We add -s to the verb with he, she and it.",
+         "answer": true,
+         "why": "مع he/she/it نضيف s أو es (الكتاب ص 13)."
+        }
+       ],
+       "review": [
+        {
+         "t": "mcq",
+         "q": "My sister ______ English every day.",
+         "options": [
+          "study",
+          "studies",
+          "studying",
+          "studys"
+         ],
+         "answer": 1,
+         "why": "ساكن + y → ies: studies (الكتاب ص 13)."
+        },
+        {
+         "t": "tf",
+         "q": "Sarah sleeps for 9 hours every night.",
+         "answer": true,
+         "why": "بتنام 9 ساعات وده بيخلي جسمها صحي وعقلها حاد (الكتاب ص 11)."
+        }
+       ]
+      },
+      {
+       "id": "e3",
+       "title": "Story Time: Goha's Great Meal",
+       "type": "Lesson 3 — قصة",
+       "pages": "ص 14 و15 و16 و17",
+       "minutes": 18,
+       "objectives": [
+        "أقرأ القصة وأفهم أحداثها.",
+        "أحدد عناصر القصة: الشخصيات والمكان والأحداث.",
+        "أعرف معاني كلمات القصة وأفرق بين الأصوات القصيرة والطويلة."
+       ],
+       "content": [
+        {
+         "t": "h",
+         "x": "القصة — Goha's Great Meal"
+        },
+        {
+         "t": "book",
+         "page": "ص 14",
+         "x": "One morning, Goha was walking through the market. He was very hungry, but didn't have enough money to buy food. Suddenly, he smelled something wonderful."
+        },
+        {
+         "t": "list",
+         "items": [
+          "الريحة الحلوة كانت جاية من شباك مطعم (restaurant). قعد برّه وقعد يشم.",
+          "صاحب المطعم (owner) كان طمّاع (greedy) وقاله: You can't smell the soup for free! You must pay for it!",
+          "جحا طلّع كام عملة من جيبه وحرّكهم في إيده فطلع صوت رنّة (jingling).",
+          "وقاله: If you want money for the smell of your soup, then you can take the sound of my coins.",
+          "صاحب المطعم ضحك على ذكاء جحا وقاله: Come inside. Let's share this soup. Good food tastes better when shared with others!"
+         ]
+        },
+        {
+         "t": "h",
+         "x": "كلمات القصة — Vocabulary"
+        },
+        {
+         "t": "book",
+         "page": "ص 15",
+         "x": "owner – jingling – share – hungry – greedy"
+        },
+        {
+         "t": "list",
+         "items": [
+          "owner = صاحب (الحاجة) · jingling = صوت رنين خفيف · share = يشارك · hungry = جعان · greedy = طمّاع",
+          "restaurant = مطعم · market = سوق · coins = عملات معدنية · smell = ريحة / يشم"
+         ]
+        },
+        {
+         "t": "h",
+         "x": "عناصر القصة — Story elements"
+        },
+        {
+         "t": "book",
+         "page": "ص 15",
+         "x": "Characters: the people and animals in a story. Setting: the time and place of a story. Plot: Beginning – Problem – Middle – Ending."
+        },
+        {
+         "t": "list",
+         "items": [
+          "Characters: Goha and the restaurant owner.",
+          "Setting: a market, outside a restaurant, one morning.",
+          "Problem: صاحب المطعم عايز فلوس مقابل الريحة.",
+          "Middle: جحا فكّر ولقى حل ذكي.",
+          "Ending: صاحب المطعم عزمه يشاركوا الشوربة."
+         ]
+        },
+        {
+         "t": "h",
+         "x": "الأصوات القصيرة والطويلة — Pronunciation"
+        },
+        {
+         "t": "book",
+         "page": "ص 17",
+         "x": "Short vowel sounds are pronounced quickly, like the \"a\" in \"hat\". Long vowel sounds are pronounced like their letter name, like the \"a\" in \"plate\"."
+        },
+        {
+         "t": "list",
+         "items": [
+          "Short: pot, cat, hot, hat, pen, rat.",
+          "Long: feed, plate, home, heat, bean."
+         ]
+        },
+        {
+         "t": "h",
+         "x": "ملخص القصة — Complete the summary"
+        },
+        {
+         "t": "book",
+         "page": "ص 16",
+         "x": "One day, Goha was hungry but didn't have enough money to buy food. He smelled delicious soup from a (1) ______ ."
+        },
+        {
+         "t": "list",
+         "items": [
+          "1) restaurant  2) smell  3) coins  4) share"
+         ]
+        }
+       ],
+       "extra": [
+        "حلّ جحا ذكي: قابل الريحة بالصوت — smell مقابل sound.",
+        "الدرس الأخلاقي: المشاركة بتخلي الأكل أحلى (Good food tastes better when shared)."
+       ],
+       "exercises": [
+        {
+         "t": "mcq",
+         "q": "Why did Goha sit outside the restaurant?",
+         "options": [
+          "He wanted to sleep.",
+          "He enjoyed the smell of the soup.",
+          "He had money to buy soup.",
+          "He worked there."
+         ],
+         "answer": 1,
+         "why": "قعد بره المطعم عشان يشم الشوربة (الكتاب ص 14)."
+        },
+        {
+         "t": "mcq",
+         "q": "The owner was ______ because he wanted money for the smell.",
+         "options": [
+          "kind",
+          "greedy",
+          "sleepy",
+          "hungry"
+         ],
+         "answer": 1,
+         "why": "صاحب المطعم كان طمّاع — greedy (الكتاب ص 14 و15)."
+        },
+        {
+         "t": "mcq",
+         "q": "What did Goha do with his coins?",
+         "options": [
+          "He gave them to the owner.",
+          "He shook them to make a jingling sound.",
+          "He threw them away.",
+          "He bought soup with them."
+         ],
+         "answer": 1,
+         "why": "حرّك العملات فطلع صوت رنين — jingling (الكتاب ص 14)."
+        },
+        {
+         "t": "mcq",
+         "q": "Which word has a long vowel sound?",
+         "options": [
+          "hat",
+          "plate",
+          "pot",
+          "rat"
+         ],
+         "answer": 1,
+         "why": "plate فيها صوت a طويل زي اسم الحرف (الكتاب ص 17)."
+        },
+        {
+         "t": "tf",
+         "q": "The owner invited Goha to share the soup at the end.",
+         "answer": true,
+         "why": "في النهاية عزمه يدخل يشاركوه الشوربة (الكتاب ص 14 و16)."
+        }
+       ],
+       "review": [
+        {
+         "t": "mcq",
+         "q": "What is the setting of the story?",
+         "options": [
+          "A school garden",
+          "A market outside a restaurant",
+          "A train station",
+          "A library"
+         ],
+         "answer": 1,
+         "why": "المكان: السوق برّه مطعم (الكتاب ص 14 و15)."
+        },
+        {
+         "t": "tf",
+         "q": "\"Share\" means to give some of what you have to others.",
+         "answer": true,
+         "why": "share = يشارك اللي عنده مع غيره (الكتاب ص 15)."
+        }
+       ]
+      },
+      {
+       "id": "e4",
+       "title": "Writing: Sequence Words",
+       "type": "Lesson 4 — كتابة",
+       "pages": "ص 18 و19",
+       "minutes": 15,
+       "objectives": [
+        "أستخدم كلمات الترتيب (sequence words) في الكتابة.",
+        "أكتب روتيني اليومي بجمل مترتبة.",
+        "أرتب أحداث نص باستخدام First, Next, Then, After that, Finally."
+       ],
+       "content": [
+        {
+         "t": "h",
+         "x": "كلمات الترتيب — Sequence words"
+        },
+        {
+         "t": "book",
+         "page": "ص 19",
+         "x": "Sequence words help us show the order of actions or events. They are: First, ... Next, ... Then, ... After that, ... Finally, ..."
+        },
+        {
+         "t": "list",
+         "items": [
+          "First = الأول · Next = بعد كده · Then = بعدين · After that = بعد ده · Finally = في الآخر",
+          "بنستخدمها عشان نعرف ترتيب اللي بيحصل: الأول، في النص، وفي الآخر."
+         ]
+        },
+        {
+         "t": "h",
+         "x": "نص الدرس — My Healthy Life"
+        },
+        {
+         "t": "book",
+         "page": "ص 18",
+         "x": "Having a daily routine is important. Let me tell you about my healthy habits and how they help me stay strong."
+        },
+        {
+         "t": "list",
+         "items": [
+          "First, I wake up early at 6:00 a.m. and brush my teeth.",
+          "Next, I have a healthy breakfast, including milk and fruit.",
+          "Then, I go to school, where I study and play with my friends.",
+          "After school, I have lunch with my family.",
+          "After that, I do my homework and then play sports for one hour.",
+          "Finally, I go to bed at 9:00 p.m. because sleeping early keeps me healthy."
+         ]
+        },
+        {
+         "t": "h",
+         "x": "رتب الأحداث — Read and order the events"
+        },
+        {
+         "t": "book",
+         "page": "ص 18",
+         "x": "First – Next – Then – After that – Finally – After school"
+        },
+        {
+         "t": "list",
+         "items": [
+          "1) First, I wake up early at 6:00 a.m. and brush my teeth.",
+          "2) Next, I have a healthy breakfast, including milk and fruit.",
+          "3) Then, I go to school, where I study and play with my friends.",
+          "4) After school, I have lunch with my family.",
+          "5) After that, I do my homework and then play sports for one hour.",
+          "6) Finally, I go to bed at 9:00 p.m."
+         ]
+        }
+       ],
+       "extra": [
+        "اكتبي روتينك بنفس الترتيب: First… Next… Then… After that… After school… Finally…",
+        "كل جملة تبدأ بكلمة الترتيب وبعدها فاصلة، زي: First, I wake up early."
+       ],
+       "exercises": [
+        {
+         "t": "mcq",
+         "q": "Which word comes first in a sequence?",
+         "options": [
+          "Finally",
+          "First",
+          "Then",
+          "After that"
+         ],
+         "answer": 1,
+         "why": "بنبدأ بـ First (الكتاب ص 18 و19)."
+        },
+        {
+         "t": "mcq",
+         "q": "______, I go to bed at 9:00 p.m.",
+         "options": [
+          "First",
+          "Next",
+          "Finally",
+          "After school"
+         ],
+         "answer": 2,
+         "why": "آخر خطوة في اليوم بتبدأ بـ Finally (الكتاب ص 18)."
+        },
+        {
+         "t": "mcq",
+         "q": "Which sentence is correct?",
+         "options": [
+          "First I wake up early at 6:00 a.m.",
+          "First, I wake up early at 6:00 a.m.",
+          "First, I wakes up early.",
+          "First, waking up early."
+         ],
+         "answer": 1,
+         "why": "First وبعدها فاصلة ثم جملة كاملة (الكتاب ص 18)."
+        },
+        {
+         "t": "mcq",
+         "q": "What does the writer do after school?",
+         "options": [
+          "has lunch with family",
+          "goes to bed",
+          "brushes teeth",
+          "plays football at school"
+         ],
+         "answer": 0,
+         "why": "After school, I have lunch with my family (الكتاب ص 18)."
+        },
+        {
+         "t": "tf",
+         "q": "Sequence words show the order of events.",
+         "answer": true,
+         "why": "كلمات الترتيب بتوضح ترتيب الأحداث (الكتاب ص 19)."
+        }
+       ],
+       "review": [
+        {
+         "t": "mcq",
+         "q": "______, I do my homework and then play sports.",
+         "options": [
+          "First",
+          "After that",
+          "Finally",
+          "Next morning"
+         ],
+         "answer": 1,
+         "why": "After that بتجي بعد خطوة سابقة، زي بعد المدرسة (الكتاب ص 18)."
+        },
+        {
+         "t": "tf",
+         "q": "We use \"Finally\" for the last event.",
+         "answer": true,
+         "why": "Finally معناها في الآخر (الكتاب ص 19)."
+        }
+       ]
+      },
+      {
+       "id": "e5",
+       "title": "Think and Create: A Presentation",
+       "type": "Lesson 5 + Quick Review",
+       "pages": "ص 20 و21",
+       "minutes": 12,
+       "objectives": [
+        "أجهز عرض قصير عن عادات الأكل الصحية.",
+        "أراجع كلمات الوحدة والحواس والمضارع البسيط."
+       ],
+       "content": [
+        {
+         "t": "h",
+         "x": "جهزي عرضك — Prepare a presentation"
+        },
+        {
+         "t": "book",
+         "page": "ص 20",
+         "x": "Prepare a presentation about healthy eating habits. Share your presentation with the class."
+        },
+        {
+         "t": "list",
+         "items": [
+          "اتكلمي بوضوح وببطء عشان زمايلك يفهموك.",
+          "استخدمي عناوين واضحة (clear headings) وصور.",
+          "خليكي بسيطة في الكلام، واتكلمي من 3 لـ5 دقايق."
+         ]
+        },
+        {
+         "t": "h",
+         "x": "تقييم العرض — Give your feedback"
+        },
+        {
+         "t": "book",
+         "page": "ص 20",
+         "x": "1 star = poor · 2 stars = fair · 3 stars = good · 4 stars = very good · 5 stars = excellent"
+        },
+        {
+         "t": "list",
+         "items": [
+          "من جمل التقييم: \"Good job\" · \"Excellent\" · \"Well done\" · \"Please speak louder\" · \"Work a little harder\"."
+         ]
+        },
+        {
+         "t": "h",
+         "x": "مراجعة سريعة — Quick Review"
+        },
+        {
+         "t": "book",
+         "page": "ص 21",
+         "x": "Complete the sentences: I use my eyes to ______ ."
+        },
+        {
+         "t": "list",
+         "items": [
+          "I use my eyes to see. / I use my ears to hear.",
+          "I use my nose to smell. / I use my tongue to taste. / I use my hands to touch."
+         ]
+        },
+        {
+         "t": "book",
+         "page": "ص 21",
+         "x": "Read and correct the underlined mistakes: 1) We sees with our eyes. 2) Ali eat healthy food every day."
+        },
+        {
+         "t": "list",
+         "items": [
+          "1) We see with our eyes. (we → بدون s)",
+          "2) Ali eats healthy food every day. (Ali = he → نضيف s)",
+          "3) My sister and I sleep early every night. (I / we → بدون s)",
+          "4) Layla drinks water every morning. (Layla = she → نضيف s)"
+         ]
+        }
+       ],
+       "extra": [
+        "راجعي الوحدة: الحواس الخمس + المضارع البسيط + كلمات الترتيب + كلمات القصة.",
+        "لو عايزة تتدربي على العرض، اكتبي 3 جمل بس: What I eat, When I eat, Why it is healthy."
+       ],
+       "exercises": [
+        {
+         "t": "mcq",
+         "q": "I use my nose to ______.",
+         "options": [
+          "see",
+          "smell",
+          "taste",
+          "hear"
+         ],
+         "answer": 1,
+         "why": "الأنف للشم (الكتاب ص 21)."
+        },
+        {
+         "t": "mcq",
+         "q": "Correct the sentence: We sees with our eyes.",
+         "options": [
+          "We see with our eyes.",
+          "We sees with our eyes.",
+          "We seeing with our eyes.",
+          "We is see with our eyes."
+         ],
+         "answer": 0,
+         "why": "مع we الفعل بدون s (الكتاب ص 21)."
+        },
+        {
+         "t": "mcq",
+         "q": "Correct the sentence: Ali eat healthy food every day.",
+         "options": [
+          "Ali eat healthy food.",
+          "Ali eats healthy food every day.",
+          "Ali eating healthy food.",
+          "Ali are eat healthy food."
+         ],
+         "answer": 1,
+         "why": "Ali = he → eats (الكتاب ص 21)."
+        },
+        {
+         "t": "mcq",
+         "q": "A 5-star rating in the presentation means ______.",
+         "options": [
+          "poor",
+          "fair",
+          "good",
+          "excellent"
+         ],
+         "answer": 3,
+         "why": "5 نجوم = excellent (الكتاب ص 20)."
+        },
+        {
+         "t": "tf",
+         "q": "In a presentation, you should speak clearly and slowly.",
+         "answer": true,
+         "why": "اتكلمي بوضوح وببطء (الكتاب ص 20)."
+        }
+       ],
+       "review": [
+        {
+         "t": "mcq",
+         "q": "Layla ______ water every morning.",
+         "options": [
+          "drink",
+          "drinks",
+          "drinking",
+          "drinkes"
+         ],
+         "answer": 1,
+         "why": "Layla = she → drinks (الكتاب ص 21)."
+        },
+        {
+         "t": "tf",
+         "q": "A presentation should be 3 to 5 minutes long.",
+         "answer": true,
+         "why": "من 3 لـ5 دقايق (الكتاب ص 20)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }
