@@ -12542,7 +12542,7 @@
    "icon": "language",
    "source": "كتاب اللغة الإنجليزية — الصف الرابع الابتدائي — الفصل الدراسي الأول 2026/2027 (وزارة التربية والتعليم المصرية)",
    "bookUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary4/Term1/StudentBook/English_language_prim4_t1.pdf",
-   "desc": "The Five Senses · My Community · Animals · Egypt · Jobs · Stories",
+   "desc": "The Five Senses · My Community · Animals in Our World · Egypt · Jobs · Stories",
    "units": [
     {
      "id": "u1",
@@ -14159,6 +14159,1153 @@
          "q": "The opposite of \"regular\" is \"irregular\".",
          "answer": true,
          "why": "regular → irregular (الكتاب ص 33)."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "u3",
+     "name": "Unit 3: Animals in Our World",
+     "intro": "في الوحدة دي نتعلم أسماء الحيوانات وإزاي نوصفها، وإزاي نهتم بيها، ونقرأ قصة الأسد العجوز والثعلب ونطلع منها Moral، ونتعلم المقارنة بـ er + than، وأصوات fr و dr و pl، ونكتب تقرير عن حيوان مهدد بالانقراض.",
+     "lessons": [
+      {
+       "id": "e11",
+       "title": "Let's Meet the Animals!",
+       "type": "Lesson 1 — تعرّفي على الحيوانات",
+       "pages": "ص 40 و41 و42",
+       "minutes": 18,
+       "objectives": [
+        "أعرف أسماء الحيوانات بالإنجليزي.",
+        "أوصف الحيوان بجملة قصيرة (long neck · striped coat · thick fur).",
+        "أقرأ محادثة «A Day at the Forest Park» وأجاوب على أسئلتها."
+       ],
+       "content": [
+        {
+         "t": "h",
+         "x": "أسماء الحيوانات — Vocabulary"
+        },
+        {
+         "t": "book",
+         "page": "ص 40",
+         "x": "lion · monkey · elephant · giraffe · zebra · bear"
+        },
+        {
+         "t": "list",
+         "items": [
+          "lion = أسد · monkey = قرد · elephant = فيل · giraffe = زرافة · zebra = حمار وحشي · bear = دب"
+         ]
+        },
+        {
+         "t": "h",
+         "x": "أوصاف الحيوانات — Read and match"
+        },
+        {
+         "t": "book",
+         "page": "ص 40",
+         "x": "Read and match the animals to their description."
+        },
+        {
+         "t": "list",
+         "items": [
+          "1) The giraffe → d. It has a spotted coat. It eats leaves from tall trees.",
+          "2) The bear → f. It has thick fur and sharp claws. It catches fish.",
+          "3) The monkey → b. It is small and has a long tail. It climbs trees.",
+          "4) The zebra → c. It has a striped coat. It runs in groups.",
+          "5) The lion → e. It has yellow fur. It hunts animals at night.",
+          "6) The elephant → a. It is big and gray. It uses its trunk to spray water on its body."
+         ]
+        },
+        {
+         "t": "h",
+         "x": "المحادثة — A Day at the Forest Park"
+        },
+        {
+         "t": "book",
+         "page": "ص 41",
+         "x": "Omar and Nadia are talking about animals at the forest park."
+        },
+        {
+         "t": "list",
+         "items": [
+          "Omar: What does your dad do at the forest park?",
+          "Nadia: He works as a forest guide. He shows visitors the animals.",
+          "Nadia: They see elephants drinking water and monkeys climbing trees.",
+          "Omar: Lions often hunt at night and sleep during the day. Giraffes eat leaves from tall trees.",
+          "Omar: I watch a TV program about animals.",
+          "Nadia: Would you like to visit the forest park?"
+         ]
+        },
+        {
+         "t": "h",
+         "x": "أسئلة على المحادثة — Listen again and answer"
+        },
+        {
+         "t": "book",
+         "page": "ص 41",
+         "x": "1. What does Nadia's dad do at the forest park?"
+        },
+        {
+         "t": "list",
+         "items": [
+          "1) He works as a forest guide.",
+          "2) No, only sometimes.",
+          "3) Lions often hunt at night.",
+          "4) Giraffes eat leaves from tall trees."
+         ]
+        },
+        {
+         "t": "h",
+         "x": "تدريبات الدرس"
+        },
+        {
+         "t": "book",
+         "page": "ص 42",
+         "x": "The elephant drinks / runs lots of water."
+        },
+        {
+         "t": "list",
+         "items": [
+          "1) The elephant drinks lots of water.",
+          "2) The monkey climbs trees.",
+          "3) The zebra runs in groups.",
+          "4) The bear catches fish.",
+          "ألغاز ص 42: 1) giraffe  2) lion",
+          "صفات ص 42: 1) long trunk  2) long tail  3) thick fur  4) striped coat"
+         ]
+        }
+       ],
+       "extra": [
+        "forest guide معناها مرشد في محمية أو حديقة غابة، وبيورّي الزوار الحيوانات.",
+        "الصفة في الإنجليزي بتيجي قبل الاسم: a long neck · thick fur · a striped coat.",
+        "خدي بالك: zebra بتتكتب بحرف z، وجمعها zebras."
+       ],
+       "exercises": [
+        {
+         "t": "mcq",
+         "q": "The ______ has a long neck and eats leaves from tall trees.",
+         "options": [
+          "giraffe",
+          "zebra",
+          "bear",
+          "lion"
+         ],
+         "answer": 0,
+         "why": "الزرافة رقبتها طويلة وبتاكل ورق الشجر العالي (الكتاب ص 40)."
+        },
+        {
+         "t": "mcq",
+         "q": "Which animal uses its trunk to spray water on its body?",
+         "options": [
+          "elephant",
+          "monkey",
+          "bear",
+          "zebra"
+         ],
+         "answer": 0,
+         "why": "الفيل بيستخدم خرطومه (trunk) في رش المية على جسمه (الكتاب ص 40)."
+        },
+        {
+         "t": "mcq",
+         "q": "The zebra has a ______ coat.",
+         "options": [
+          "striped",
+          "spotted",
+          "thick",
+          "yellow"
+         ],
+         "answer": 0,
+         "why": "الحمار الوحشي وشه مخطط — striped coat (الكتاب ص 40)."
+        },
+        {
+         "t": "mcq",
+         "q": "Nadia's dad works as a ______ at the forest park.",
+         "options": [
+          "forest guide",
+          "teacher",
+          "vet",
+          "farmer"
+         ],
+         "answer": 0,
+         "why": "بابا نادية شغال forest guide — مرشد بيورّي الزوار الحيوانات (الكتاب ص 41)."
+        },
+        {
+         "t": "mcq",
+         "q": "What do monkeys do at the forest park?",
+         "options": [
+          "They climb trees.",
+          "They hunt at night.",
+          "They catch fish.",
+          "They spray water."
+         ],
+         "answer": 0,
+         "why": "القرود بتطلع الشجر — monkeys climbing trees (الكتاب ص 41)."
+        },
+        {
+         "t": "tf",
+         "q": "Lions hunt during the day and sleep at night.",
+         "answer": false,
+         "why": "العكس: الأسود بتصطاد بالليل وبتنام بالنهار (الكتاب ص 41)."
+        },
+        {
+         "t": "tf",
+         "q": "Giraffes eat leaves from tall trees.",
+         "answer": true,
+         "why": "الزراف بتاكل ورق الشجر العالي (الكتاب ص 41)."
+        },
+        {
+         "t": "tf",
+         "q": "The bear has thick fur and sharp claws.",
+         "answer": true,
+         "why": "الدب عنده فرو تخين ومخالب حادة (الكتاب ص 40)."
+        }
+       ],
+       "review": [
+        {
+         "t": "mcq",
+         "q": "Which animal has a striped coat?",
+         "options": [
+          "zebra",
+          "bear",
+          "elephant",
+          "monkey"
+         ],
+         "answer": 0,
+         "why": "الحمار الوحشي هو اللي وشه مخطط (الكتاب ص 40)."
+        },
+        {
+         "t": "tf",
+         "q": "The elephant is small and has a short tail only.",
+         "answer": false,
+         "why": "الفيل كبير ورمادي وبيستخدم خرطومه في رش المية (الكتاب ص 40)."
+        },
+        {
+         "t": "mcq",
+         "q": "Where does Nadia's dad work?",
+         "options": [
+          "at the forest park",
+          "at a school",
+          "at a hospital",
+          "at a zoo shop"
+         ],
+         "answer": 0,
+         "why": "هو شغال في الـ forest park (الكتاب ص 41)."
+        },
+        {
+         "t": "tf",
+         "q": "Omar watches a TV program about animals.",
+         "answer": true,
+         "why": "عمر قال إنه بيتفرج على برنامج تليفزيوني عن الحيوانات (الكتاب ص 41)."
+        }
+       ]
+      },
+      {
+       "id": "e12",
+       "title": "Taking Care of Animals",
+       "type": "Lesson 2 — العناية بالحيوانات + المقارنة",
+       "pages": "ص 43 و44 و45",
+       "minutes": 20,
+       "objectives": [
+        "أقرأ نص «Helping Animals» وأفهمه.",
+        "أعرف مين بيساعد الحيوانات: vets · owners · forest officers.",
+        "أستخدم صيغة المقارنة (comparative adjectives) صح."
+       ],
+       "content": [
+        {
+         "t": "h",
+         "x": "النص — Helping Animals"
+        },
+        {
+         "t": "book",
+         "page": "ص 43",
+         "x": "Animals need our help to stay healthy and safe."
+        },
+        {
+         "t": "list",
+         "items": [
+          "Some animals live in the wild, while others live in zoos or homes.",
+          "Elephants need bigger spaces than monkeys to move around.",
+          "Lions eat a lot of food to stay stronger than other animals.",
+          "Giraffes need taller trees to reach their food. Vets often check their health.",
+          "Wild animals' homes are getting smaller because of new cities.",
+          "They need clean water and safe places to live.",
+          "Forest officers now work harder than before to protect these animals and their homes.",
+          "Dogs need exercise. Rabbits eat fresh vegetables, and they are healthier than other animals.",
+          "Birds need cleaner cages than other animals."
+         ]
+        },
+        {
+         "t": "h",
+         "x": "كلمات مهمة"
+        },
+        {
+         "t": "book",
+         "page": "ص 43",
+         "x": "vets · owners · forest officers · challenges"
+        },
+        {
+         "t": "list",
+         "items": [
+          "vets = أطباء بيطريين · owners = أصحاب الحيوانات · forest officers = مسؤولو/حراس الغابات",
+          "challenges = تحديات · cages = أقفاص · wild = بري · safe places = أماكن آمنة"
+         ]
+        },
+        {
+         "t": "h",
+         "x": "طابقي — Read the text again and match"
+        },
+        {
+         "t": "book",
+         "page": "ص 44",
+         "x": "1. They have pets or animals at home."
+        },
+        {
+         "t": "list",
+         "items": [
+          "1) They have pets or animals at home → b. owners",
+          "2) They often check animals' health → c. vets",
+          "3) They work hard to protect animals and their homes → a. forest officers"
+         ]
+        },
+        {
+         "t": "h",
+         "x": "اختاري الإجابة — Choose the correct answer"
+        },
+        {
+         "t": "book",
+         "page": "ص 44",
+         "x": "1. Elephants need ______ than monkeys."
+        },
+        {
+         "t": "list",
+         "items": [
+          "1) b. bigger spaces",
+          "2) c. clean water",
+          "3) b. daily",
+          "4) b. showing kindness and caring for them"
+         ]
+        },
+        {
+         "t": "h",
+         "x": "القاعدة — Comparative Adjectives"
+        },
+        {
+         "t": "book",
+         "page": "ص 45",
+         "x": "We use comparative adjectives to compare two people, things, animals, etc."
+        },
+        {
+         "t": "list",
+         "items": [
+          "1) الصفة القصيرة: نضيف er → short = shorter · clean = cleaner",
+          "2) حرف متحرك + ساكن في الآخر: نضاعف الساكن → big = bigger",
+          "3) بتنتهي بـ e: نضيف r بس → safe = safer",
+          "4) ساكن + y: نقلب الـ y لـ i ونضيف er → healthy = healthier",
+          "بعد المقارنة بنستخدم than: A zebra is shorter than a giraffe. · Bears are bigger than dogs."
+         ]
+        },
+        {
+         "t": "h",
+         "x": "تدريب القاعدة"
+        },
+        {
+         "t": "book",
+         "page": "ص 45",
+         "x": "1. Elephants are ______ (big) than monkeys."
+        },
+        {
+         "t": "list",
+         "items": [
+          "1) bigger  2) colder  3) taller  4) lazier",
+          "جمل من الصور ص 45 بـ big / tall / strong: The camel is taller than the dog. The lion is stronger than the dog."
+         ]
+        }
+       ],
+       "extra": [
+        "خدي بالك: safer بتتكتب بحرف r واحد زيادة بس لأن الكلمة أصلها safe.",
+        "lazy = كسول، ومقارنتها lazier (y بقت i).",
+        "سبب إن بيوت الحيوانات البرية بتصغر: المدن الجديدة بتتبني مكانها (new cities)."
+       ],
+       "exercises": [
+        {
+         "t": "mcq",
+         "q": "Elephants need ______ spaces than monkeys.",
+         "options": [
+          "bigger",
+          "big",
+          "biggest",
+          "more big"
+         ],
+         "answer": 0,
+         "why": "big → bigger لأن الحرف اللي قبل الآخر متحرك والآخر ساكن (الكتاب ص 43 و45)."
+        },
+        {
+         "t": "mcq",
+         "q": "Rabbits are ______ than other animals.",
+         "options": [
+          "healthier",
+          "healthy",
+          "healthyer",
+          "more healthy"
+         ],
+         "answer": 0,
+         "why": "healthy بتنتهي بساكن + y، فنقلب y لـ i ونضيف er → healthier (الكتاب ص 45)."
+        },
+        {
+         "t": "mcq",
+         "q": "Cats are ______ than lions.",
+         "options": [
+          "safer",
+          "safeer",
+          "safe",
+          "safest"
+         ],
+         "answer": 0,
+         "why": "safe بتنتهي بـ e فنضيف r بس → safer (الكتاب ص 45)."
+        },
+        {
+         "t": "mcq",
+         "q": "______ check animals' health.",
+         "options": [
+          "Vets",
+          "Owners",
+          "Forest officers",
+          "Visitors"
+         ],
+         "answer": 0,
+         "why": "الأطباء البيطريين هما اللي بيكشفوا على صحة الحيوانات (الكتاب ص 43)."
+        },
+        {
+         "t": "mcq",
+         "q": "Bears are ______ than dogs.",
+         "options": [
+          "bigger",
+          "biger",
+          "big",
+          "biggest"
+         ],
+         "answer": 0,
+         "why": "big → bigger بمضاعفة الحرف الساكن (الكتاب ص 45)."
+        },
+        {
+         "t": "mcq",
+         "q": "The weather today is ______ than yesterday.",
+         "options": [
+          "colder",
+          "cold",
+          "coldest",
+          "more cold"
+         ],
+         "answer": 0,
+         "why": "cold → colder (الكتاب ص 45)."
+        },
+        {
+         "t": "tf",
+         "q": "Wild animals need clean water and safe places to live.",
+         "answer": true,
+         "why": "ده نص الكتاب بالحرف في ص 43."
+        },
+        {
+         "t": "tf",
+         "q": "Pets need care only once a week.",
+         "answer": false,
+         "why": "الكتاب بيقول Pets need daily care — عناية كل يوم (الكتاب ص 43)."
+        }
+       ],
+       "review": [
+        {
+         "t": "mcq",
+         "q": "Giraffes need ______ trees than other animals.",
+         "options": [
+          "taller",
+          "tall",
+          "tallest",
+          "more tall"
+         ],
+         "answer": 0,
+         "why": "tall → taller (الكتاب ص 43)."
+        },
+        {
+         "t": "tf",
+         "q": "Birds need cleaner cages than other animals.",
+         "answer": true,
+         "why": "جملة من النص (الكتاب ص 43)."
+        },
+        {
+         "t": "mcq",
+         "q": "Who protects animals and their homes in the forest?",
+         "options": [
+          "forest officers",
+          "owners",
+          "visitors",
+          "teachers"
+         ],
+         "answer": 0,
+         "why": "forest officers هم اللي بيحموا الحيوانات وبيوتها (الكتاب ص 43 و44)."
+        },
+        {
+         "t": "tf",
+         "q": "To compare two things we add er to the adjective.",
+         "answer": true,
+         "why": "صيغة المقارنة بين اتنين بنضيف er (الكتاب ص 45)."
+        }
+       ]
+      },
+      {
+       "id": "e13",
+       "title": "Story Time: The Old Lion and The Fox",
+       "type": "Lesson 3 — قصة + النطق",
+       "pages": "ص 46 و47 و48 و49",
+       "minutes": 20,
+       "objectives": [
+        "أقرأ قصة «The Old Lion and The Fox» وأفهم أحداثها.",
+        "أعرف معنى moral وإيه الدرس اللي القصة بتعلمه.",
+        "أنطق أصوات fr · dr · pl صح."
+       ],
+       "content": [
+        {
+         "t": "h",
+         "x": "القصة — The Old Lion and The Fox"
+        },
+        {
+         "t": "book",
+         "page": "ص 46",
+         "x": "Once there was an old lion who couldn't hunt anymore."
+        },
+        {
+         "t": "list",
+         "items": [
+          "He was too weak to catch animals for food, so he thought of a clever trick.",
+          "The lion went into his cave and pretended to be very sick.",
+          "He lay down and called out: \"Oh! I am so sick! Please, come visit me before I die!\"",
+          "Many animals went into his cave to visit him, but none of them came out.",
+          "A wise fox saw many footprints going in, but none coming out.",
+          "The fox: \"I can see that many animals went into your cave, but none came out. I learn from the mistakes of others!\"",
+          "And with that, the wise fox ran away safely, laughing at the lion's trick."
+         ]
+        },
+        {
+         "t": "h",
+         "x": "كلمات القصة"
+        },
+        {
+         "t": "book",
+         "page": "ص 47",
+         "x": "1 hunt  2 pretended  3 lay down"
+        },
+        {
+         "t": "list",
+         "items": [
+          "hunt = يصطاد · pretended = ادّعى / تظاهر · lay down = استلقى",
+          "weak = ضعيف · trick = حيلة · cave = كهف · footprints = آثار أقدام · wise = حكيم · moral = الدرس/العبرة"
+         ]
+        },
+        {
+         "t": "h",
+         "x": "صح وغلط — Read and write T or F"
+        },
+        {
+         "t": "book",
+         "page": "ص 48",
+         "x": "1. The lion was young and strong."
+        },
+        {
+         "t": "list",
+         "items": [
+          "1) False — كان عجوز وضعيف.",
+          "2) True — تظاهر إنه عيان.",
+          "3) False — الثعلب مدخلش الكهف.",
+          "4) True — شاف آثار أقدام داخلة.",
+          "5) False — محدش خرج من الكهف."
+         ]
+        },
+        {
+         "t": "h",
+         "x": "ملخص القصة — Read and complete"
+        },
+        {
+         "t": "book",
+         "page": "ص 48",
+         "x": "pretended – cave – hunt – footprints"
+        },
+        {
+         "t": "list",
+         "items": [
+          "(1) hunt  (2) pretended  (3) footprints  (4) cave"
+         ]
+        },
+        {
+         "t": "h",
+         "x": "النطق — Consonant blends"
+        },
+        {
+         "t": "book",
+         "page": "ص 49",
+         "x": "When you blend, you join two or more sounds together to read a word, like \"drum\" and \"fruit\"."
+        },
+        {
+         "t": "list",
+         "items": [
+          "fr- : frown · fruit",
+          "dr- : drum · draw",
+          "pl- : plane · plant",
+          "تدريب ص 49: 1) frown  2) drum  3) plane  4) plant  5) draw  6) fruit"
+         ]
+        },
+        {
+         "t": "h",
+         "x": "العبرة — Moral"
+        },
+        {
+         "t": "book",
+         "page": "ص 47",
+         "x": "Many stories have a moral. The moral is the lesson a story teaches us."
+        },
+        {
+         "t": "list",
+         "items": [
+          "moral القصة: اتعلمي من أخطاء غيرك — I learn from the mistakes of others."
+         ]
+        }
+       ],
+       "extra": [
+        "الفعل hunt في الماضي hunt→hunted، لكن couldn't hunt هنا بعد couldn't فبيفضل زي ما هو.",
+        "pretended = تظاهر بحاجة مش حقيقية، وده كان trick الأسد.",
+        "أصوات fr و dr و pl بنسمعها في أول الكلمة: fruit · drum · plant."
+       ],
+       "exercises": [
+        {
+         "t": "mcq",
+         "q": "Why couldn't the lion hunt anymore?",
+         "options": [
+          "He was old and weak.",
+          "He was too small.",
+          "He was afraid of the fox.",
+          "He lived in a city."
+         ],
+         "answer": 0,
+         "why": "الأسد بقى عجوز وضعيف ومش قادر يصطاد (الكتاب ص 46)."
+        },
+        {
+         "t": "tf",
+         "q": "The lion pretended to be sick.",
+         "answer": true,
+         "why": "تظاهر إنه عيان عشان الحيوانات تيجي تزوره (الكتاب ص 46)."
+        },
+        {
+         "t": "tf",
+         "q": "The fox went into the cave.",
+         "answer": false,
+         "why": "الثعلب وقف عند باب الكهف ومش دخل (الكتاب ص 46 و48)."
+        },
+        {
+         "t": "mcq",
+         "q": "What did the fox see at the cave entrance?",
+         "options": [
+          "footprints going in but none coming out",
+          "many animals coming out",
+          "a lot of food",
+          "the lion sleeping outside"
+         ],
+         "answer": 0,
+         "why": "شاف آثار أقدام داخلة ومفيش ولا أثر خارج (الكتاب ص 46)."
+        },
+        {
+         "t": "mcq",
+         "q": "What is the moral of the story?",
+         "options": [
+          "We should learn from the mistakes of others.",
+          "We should always visit sick animals.",
+          "Foxes are stronger than lions.",
+          "We should live in caves."
+         ],
+         "answer": 0,
+         "why": "الثعلب قال: I learn from the mistakes of others (الكتاب ص 46 و47)."
+        },
+        {
+         "t": "mcq",
+         "q": "Which word has the /fr/ blend?",
+         "options": [
+          "frown",
+          "drum",
+          "plant",
+          "draw"
+         ],
+         "answer": 0,
+         "why": "frown بتبدأ بـ fr (الكتاب ص 49)."
+        },
+        {
+         "t": "mcq",
+         "q": "Which word has the /pl/ blend?",
+         "options": [
+          "plane",
+          "fruit",
+          "draw",
+          "frown"
+         ],
+         "answer": 0,
+         "why": "plane بتبدأ بـ pl (الكتاب ص 49)."
+        },
+        {
+         "t": "tf",
+         "q": "A cave is a large hole in a mountain where animals can live.",
+         "answer": true,
+         "why": "ده تعريف الكتاب لكلمة cave (الكتاب ص 47)."
+        }
+       ],
+       "review": [
+        {
+         "t": "mcq",
+         "q": "What does the word \"pretend\" mean?",
+         "options": [
+          "act like something is true when it isn't",
+          "look for food",
+          "put yourself on the ground",
+          "run away fast"
+         ],
+         "answer": 0,
+         "why": "تعريف الكتاب لكلمة pretend في ص 47."
+        },
+        {
+         "t": "tf",
+         "q": "Many animals came out of the cave after visiting the lion.",
+         "answer": false,
+         "why": "محدش خرج — none of them came out (الكتاب ص 46 و48)."
+        },
+        {
+         "t": "mcq",
+         "q": "Which word has the /dr/ blend?",
+         "options": [
+          "drum",
+          "frown",
+          "plant",
+          "fruit"
+         ],
+         "answer": 0,
+         "why": "drum بتبدأ بـ dr (الكتاب ص 49)."
+        },
+        {
+         "t": "tf",
+         "q": "A story's moral is the lesson it teaches us.",
+         "answer": true,
+         "why": "ده تعريف الـ moral في ص 47."
+        }
+       ]
+      },
+      {
+       "id": "e14",
+       "title": "Writing: A Research Report",
+       "type": "Lesson 4 — كتابة تقرير",
+       "pages": "ص 50 و51 و52 و53",
+       "minutes": 18,
+       "objectives": [
+        "أعرف معنى endangered species.",
+        "أقرأ عن حيوانين مهددين بالانقراض في مصر.",
+        "أعرف أجزاء التقرير السليم وأكتب تقرير بسيط."
+       ],
+       "content": [
+        {
+         "t": "h",
+         "x": "النص — Endangered Animals"
+        },
+        {
+         "t": "book",
+         "page": "ص 50",
+         "x": "Many animals around the world are in danger of disappearing forever."
+        },
+        {
+         "t": "list",
+         "items": [
+          "endangered species = أنواع مهددة بالانقراض",
+          "The Arabian Leopard: أقل من 200 في البرية، والخطر إن الناس بتبني بيوت في أماكن معيشتهم.",
+          "The Red Sea Dugong: بياكل عشب البحر (sea grass)، وخطر عليه التلوث (pollution) وشبكات الصيد (fishing nets).",
+          "To help these animals, we need to: protect their homes · stop pollution · create safe areas · teach people about them."
+         ]
+        },
+        {
+         "t": "h",
+         "x": "أجزاء التقرير — A Good Report Has"
+        },
+        {
+         "t": "book",
+         "page": "ص 51",
+         "x": "1. Clear Title  2. Introduction  3. Facts and Information  4. Examples  5. Solutions  6. Conclusion"
+        },
+        {
+         "t": "list",
+         "items": [
+          "title = عنوان واضح · introduction = مقدمة · facts and information = معلومات وحقائق",
+          "examples = أمثلة · solutions = حلول · conclusion = خاتمة"
+         ]
+        },
+        {
+         "t": "h",
+         "x": "طابقي — Read and match"
+        },
+        {
+         "t": "book",
+         "page": "ص 51",
+         "x": "1 Many animals are in danger of disappearing."
+        },
+        {
+         "t": "list",
+         "items": [
+          "1) Many animals are in danger of disappearing → b. introduction",
+          "2) The Red Sea Dugong is an endangered animal → c. example",
+          "3) Endangered Animals → a. title",
+          "4) To help these animals, stop pollution → d. solution"
+         ]
+        },
+        {
+         "t": "h",
+         "x": "خطوات كتابة التقرير"
+        },
+        {
+         "t": "book",
+         "page": "ص 52",
+         "x": "Title / Introduction: Write and describe the animal you chose."
+        },
+        {
+         "t": "list",
+         "items": [
+          "ص 52: Title · Introduction (وصف الحيوان اللي اخترتيه) · Paragraph 1 (ليه مهدد بالانقراض) · Paragraph 2 (إزاي نساعده)",
+          "ص 53: Conclusion — إيه اللي هيحصل لو مساعدناهوش، وبعدها Let's Draw ترسمي الحيوان."
+         ]
+        },
+        {
+         "t": "h",
+         "x": "المراجعة مع زميلتك"
+        },
+        {
+         "t": "book",
+         "page": "ص 51",
+         "x": "Check these points: 1. A clear title  2. All parts included  3. Correct facts  4. Good organization"
+        },
+        {
+         "t": "list",
+         "items": [
+          "قبل ما تسلّمي التقرير راجعي الأربع نقط: عنوان واضح · كل الأجزاء موجودة · معلومات صح · ترتيب كويس."
+         ]
+        }
+       ],
+       "extra": [
+        "Dugong = عروس البحر، وبيتعرض للتلوث وشبكات الصيد في البحر الأحمر.",
+        "Arabian Leopard = النمر العربي، ومن أقل من 200 فرد فاضلين في البرية.",
+        "التقرير مش موضوع إنشاء: لازم عنوان + مقدمة + حقائق + أمثلة + حلول + خاتمة."
+       ],
+       "exercises": [
+        {
+         "t": "mcq",
+         "q": "Animals in danger of disappearing forever are called ______.",
+         "options": [
+          "endangered species",
+          "wild animals",
+          "pets",
+          "forest officers"
+         ],
+         "answer": 0,
+         "why": "endangered species = أنواع مهددة بالانقراض (الكتاب ص 50)."
+        },
+        {
+         "t": "mcq",
+         "q": "The Arabian Leopard is in danger because ______.",
+         "options": [
+          "people build houses in their habitats",
+          "they eat too much food",
+          "they live in zoos",
+          "they cannot swim"
+         ],
+         "answer": 0,
+         "why": "الناس بتبني بيوت في أماكن معيشتهم (الكتاب ص 50)."
+        },
+        {
+         "t": "mcq",
+         "q": "The Red Sea Dugong eats ______.",
+         "options": [
+          "sea grass",
+          "fish",
+          "leaves",
+          "vegetables"
+         ],
+         "answer": 0,
+         "why": "الدوجونج بياكل عشب البحر — sea grass (الكتاب ص 50)."
+        },
+        {
+         "t": "mcq",
+         "q": "Which one is NOT a way to help endangered animals?",
+         "options": [
+          "keep them as pets",
+          "protect their homes",
+          "stop pollution",
+          "create safe areas"
+         ],
+         "answer": 0,
+         "why": "الكتاب قال protect / stop pollution / create safe areas / teach people، ومفيش حاجة اسمها نحتفظ بيهم كحيوانات أليفة (ص 50)."
+        },
+        {
+         "t": "mcq",
+         "q": "In the report, where do we write about how we can help the animal?",
+         "options": [
+          "Paragraph 2",
+          "the title",
+          "the introduction",
+          "the example"
+         ],
+         "answer": 0,
+         "why": "Paragraph 2: Write about how we can help it (الكتاب ص 52)."
+        },
+        {
+         "t": "tf",
+         "q": "A good report has a clear title, an introduction, facts, examples, solutions and a conclusion.",
+         "answer": true,
+         "why": "دي أجزاء التقرير الستة في ص 51."
+        },
+        {
+         "t": "tf",
+         "q": "There are more than 2000 Arabian Leopards in the wild.",
+         "answer": false,
+         "why": "الكتاب بيقول أقل من 200 (Less than 200) في البرية (ص 50)."
+        }
+       ],
+       "review": [
+        {
+         "t": "mcq",
+         "q": "What is the first part of a good report?",
+         "options": [
+          "a clear title",
+          "the conclusion",
+          "the solutions",
+          "the examples"
+         ],
+         "answer": 0,
+         "why": "A Good Report Has: 1. Clear Title (الكتاب ص 51)."
+        },
+        {
+         "t": "tf",
+         "q": "Pollution and fishing nets are dangers for the Red Sea Dugong.",
+         "answer": true,
+         "why": "النص بيقول إنه في خطر بسبب التلوث وشبكات الصيد (ص 50)."
+        },
+        {
+         "t": "mcq",
+         "q": "What do we write in the conclusion of the report?",
+         "options": [
+          "what will happen if we don't save the animal",
+          "the title again",
+          "our name only",
+          "a drawing only"
+         ],
+         "answer": 0,
+         "why": "Conclusion: Write about what will happen if we don't save it (الكتاب ص 53)."
+        },
+        {
+         "t": "tf",
+         "q": "Teaching people about endangered animals can help them.",
+         "answer": true,
+         "why": "من حلول الكتاب: teach people about them (ص 50)."
+        }
+       ]
+      },
+      {
+       "id": "e15",
+       "title": "Think and Create: A Collage",
+       "type": "Lesson 5 + Quick Review",
+       "pages": "ص 54 و55 و56",
+       "minutes": 14,
+       "objectives": [
+        "أعمل كولاج عن الحيوانات المهددة بالانقراض.",
+        "أراجع حيوانات الوحدة والمقارنة وأصوات fr · dr · pl."
+       ],
+       "content": [
+        {
+         "t": "h",
+         "x": "الكولاج — A Collage"
+        },
+        {
+         "t": "book",
+         "page": "ص 54",
+         "x": "A collage is an artwork made by cutting and pasting photos, paper, cloth, or drawings on a page."
+        },
+        {
+         "t": "list",
+         "items": [
+          "First: Find and cut out photos of endangered animals.",
+          "Then: Glue them together. (the pictures are allowed to overlap)",
+          "بعد ما تخلصي: ورّيها لصاحبك واسأليه \"Do you like it?\""
+         ]
+        },
+        {
+         "t": "h",
+         "x": "مراجعة سريعة — Quick Review"
+        },
+        {
+         "t": "book",
+         "page": "ص 55",
+         "x": "Look and write: 1 elephant  2 lion  3 giraffe  4 zebra  5 monkey  6 bear"
+        },
+        {
+         "t": "list",
+         "items": [
+          "1) elephant  2) lion  3) giraffe  4) zebra  5) monkey  6) bear"
+         ]
+        },
+        {
+         "t": "book",
+         "page": "ص 55",
+         "x": "Complete the sentences using the comparative form: healthy – small – loud – fast"
+        },
+        {
+         "t": "list",
+         "items": [
+          "1) A mouse is smaller than a rabbit.",
+          "2) A cheetah is faster than a turtle.",
+          "3) Eating vegetables is healthier than eating junk food.",
+          "4) The music is louder than the conversation."
+         ]
+        },
+        {
+         "t": "book",
+         "page": "ص 55",
+         "x": "Read and answer: An old lion in a forest pretends to be sick to trick animals..."
+        },
+        {
+         "t": "list",
+         "items": [
+          "1) The setting: a forest (والكهف).",
+          "2) pretend = act like something is true when it isn't.",
+          "3) الجملة اللي بتوضح الـ moral: \"I learn from the mistakes of others!\""
+         ]
+        },
+        {
+         "t": "h",
+         "x": "تقييم ذاتي — Now I can"
+        },
+        {
+         "t": "book",
+         "page": "ص 56",
+         "x": "Identify the names of animals. Say these sounds: /fr/ frown - fruit · /dr/ drum - draw · /pl/ plane - plant. Use comparative adjectives."
+        },
+        {
+         "t": "list",
+         "items": [
+          "راجعي: أسماء الحيوانات · أصوات fr و dr و pl · المقارنة بـ er + than."
+         ]
+        }
+       ],
+       "extra": [
+        "خلاصة الوحدة: أسماء الحيوانات ووصفها، العناية بالحيوانات، المقارنة، أصوات fr/dr/pl، والتقرير عن حيوان مهدد بالانقراض.",
+        "الكولاج مالوش شكل واحد صح: المهم الفكرة والتزيين والنضافة."
+       ],
+       "exercises": [
+        {
+         "t": "mcq",
+         "q": "A ______ is an artwork made by cutting and pasting photos, paper and cloth.",
+         "options": [
+          "collage",
+          "report",
+          "poster",
+          "diary"
+         ],
+         "answer": 0,
+         "why": "ده تعريف الكتاب للكولاج (ص 54)."
+        },
+        {
+         "t": "mcq",
+         "q": "A cheetah is ______ than a turtle.",
+         "options": [
+          "faster",
+          "fast",
+          "fastest",
+          "more fast"
+         ],
+         "answer": 0,
+         "why": "fast → faster (الكتاب ص 55)."
+        },
+        {
+         "t": "mcq",
+         "q": "A mouse is ______ than a rabbit.",
+         "options": [
+          "smaller",
+          "small",
+          "smallest",
+          "more small"
+         ],
+         "answer": 0,
+         "why": "small → smaller (الكتاب ص 55)."
+        },
+        {
+         "t": "mcq",
+         "q": "Eating vegetables is ______ than eating junk food.",
+         "options": [
+          "healthier",
+          "healthy",
+          "healthiest",
+          "more healthy"
+         ],
+         "answer": 0,
+         "why": "healthy → healthier (الكتاب ص 55)."
+        },
+        {
+         "t": "mcq",
+         "q": "Which word has the /dr/ blend?",
+         "options": [
+          "drum",
+          "fruit",
+          "plant",
+          "frown"
+         ],
+         "answer": 0,
+         "why": "drum فيها صوت dr (الكتاب ص 56)."
+        },
+        {
+         "t": "tf",
+         "q": "In a collage, the pictures are allowed to overlap.",
+         "answer": true,
+         "why": "الكتاب بيقول (the pictures are allowed to overlap) في ص 54."
+        },
+        {
+         "t": "tf",
+         "q": "In the story, the fox went into the cave and never came out.",
+         "answer": false,
+         "why": "الثعلب مدخلش الكهف وخرج سليم — ran away safely (ص 46)."
+        }
+       ],
+       "review": [
+        {
+         "t": "mcq",
+         "q": "The music is ______ than the conversation.",
+         "options": [
+          "louder",
+          "loud",
+          "loudest",
+          "more loud"
+         ],
+         "answer": 0,
+         "why": "loud → louder (الكتاب ص 55)."
+        },
+        {
+         "t": "tf",
+         "q": "A giraffe is taller than a zebra.",
+         "answer": true,
+         "why": "مثال الكتاب في تقييم الوحدة (ص 56)."
+        },
+        {
+         "t": "mcq",
+         "q": "Which word has the /fr/ blend?",
+         "options": [
+          "fruit",
+          "drum",
+          "plane",
+          "plant"
+         ],
+         "answer": 0,
+         "why": "fruit بتبدأ بـ fr (الكتاب ص 56)."
+        },
+        {
+         "t": "tf",
+         "q": "The moral of a story helps us understand what is right and what is wrong.",
+         "answer": true,
+         "why": "ده نص الـ Tip في ص 47."
         }
        ]
       }
