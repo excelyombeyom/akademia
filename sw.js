@@ -1,5 +1,5 @@
 /* أكاديمية — service worker: offline first */
-const CACHE = 'academy-v2';
+const CACHE = 'academy-v4';
 const CORE = [
   './',
   'index.html',
@@ -50,6 +50,20 @@ self.addEventListener('fetch', (e) => {
           return res;
         }).catch(() => null);
         return cached || network || new Response('{}', { headers: { 'Content-Type': 'application/json' } });
+      })
+    );
+    return;
+  }
+
+  // books: cache on first open (large files, never precached)
+  if (url.pathname.includes('/books/')) {
+    e.respondWith(
+      caches.open(CACHE).then(async (c) => {
+        const hit = await c.match(req);
+        if (hit) return hit;
+        const res = await fetch(req);
+        if (res && res.ok) c.put(req, res.clone());
+        return res;
       })
     );
     return;

@@ -224,6 +224,8 @@ const routes = {
   quran: viewQuran,
   surah: viewSurah,
   progress: viewProgress,
+  books: viewBooks,
+  book: viewBook,
   settings: viewSettings
 };
 
@@ -244,8 +246,9 @@ async function render() {
       <button class="btn ghost" data-act="reload">حاول تاني</button></div>`;
   }
   document.querySelectorAll('#nav a').forEach((a) => {
-    a.classList.toggle('active', a.dataset.route === name || (name === 'subject' || name === 'lesson') && a.dataset.route === 'curriculum' || (name === 'surah') && a.dataset.route === 'quran');
+    a.classList.toggle('active', a.dataset.route === name || (name === 'subject' || name === 'lesson') && a.dataset.route === 'curriculum' || (name === 'surah') && a.dataset.route === 'quran' || (name === 'book') && a.dataset.route === 'books');
   });
+  if (name === 'book' && pendingBook) initViewer(pendingBook);
   window.scrollTo(0, 0);
   markPlaying();
 }
@@ -761,7 +764,101 @@ async function viewProgress() {
   `;
 }
 
+
+/* ============ books ============ */
+let pendingBook = null;
+let pdfState = { doc: null, page: 1, pages: 0, id: null };
+
+async function viewBooks() {
+  const books = await getData('books');
+  const cards = books.map((b) => `
+    <div class="card tight" style="margin-bottom:12px">
+      <div class="row-item" style="border:0;padding:0">
+        <div class="avatar">${subIcon({ icon: b.icon })}</div>
+        <div class="txt">
+          <div class="t">${esc(b.title)}</div>
+          <div class="s">${esc(b.sub)} · ${ar(b.pages)} صفحة · ${ar(b.mb)} ميجا</div>
+        </div>
+      </div>
+      <div class="btn-row" style="margin-top:10px">
+        <button class="btn sm" data-act="go" data-to="#/book/${b.id}">افتح الكتاب</button>
+        <a class="btn ghost sm" href="${esc(b.local)}" download>نزّل PDF</a>
+      </div>
+    </div>`).join('');
+
+  return `
+  ${topbar('الكتب', 'كتب الوزارة — الترم الأول')}
+  <div class="banner"><div class="grow">الكتب دي نسخ رسمية من سيرفر وزارة التربية والتعليم. أول ما تفتحي كتاب بيتخزن على الموبايل ويشتغل بعد كده أوفلاين.</div></div>
+  ${cards || '<div class="empty"><div class="big">▤</div>مفيش كتب لسه</div>'}
+  `;
+}
+
+async function viewBook(params) {
+  const books = await getData('books');
+  const b = books.find((x) => x.id === params[0]);
+  if (!b) return `${topbar('مش موجود', '', true)}<div class="empty">الكتاب مش موجود</div>`;
+  pendingBook = b.id;
+  pdfState = { doc: null, page: 1, pages: b.pages || 0, id: b.id };
+  return `
+  ${topbar(b.title, `${ar(b.pages)} صفحة · ${ar(b.mb)} ميجا`, true)}
+  <div class="card tight" id="pdf-toolbar">
+    <div class="btn-row" style="align-items:center">
+      <button class="btn ghost sm" data-act="pdf-prev">السابق</button>
+      <span class="small" id="pdf-pageinfo" style="flex:1;text-align:center">…</span>
+      <button class="btn ghost sm" data-act="pdf-next">التالي</button>
+    </div>
+    <div class="btn-row" style="margin-top:8px">
+      <a class="btn ghost sm" href="${esc(b.local)}" download>نزّل PDF</a>
+      <a class="btn ghost sm" href="${esc(b.official)}" target="_blank" rel="noopener">الأصل الرسمي</a>
+    </div>
+  </div>
+  <div id="pdf-viewer" style="background:#fff;border-radius:20px;padding:8px;box-shadow:var(--shadow);min-height:320px">
+    <div class="empty small" id="pdf-status">بنفتح الكتاب…</div>
+    <canvas id="pdf-canvas" style="width:100%;display:none;border-radius:14px"></canvas>
+  </div>
+  `;
+}
+
+async function initViewer(bookId) {
+  const books = await getData('books');
+  const b = books.find((x) => x.id === bookId);
+  if (!b) return;
+  const status = $('#pdf-status');
+  const canvas = $('#pdf-canvas');
+  try {
+    if (!window.pdfjsLib) throw new Error('pdfjs not loaded');
+    window.pdfjsLib.GlobalWorkerOptions.workerSrc = 'vendor/pdf.worker.min.js';
+    const doc = await window.pdfjsLib.getDocument({ url: b.local }).promise;
+    pdfState.doc = doc;
+    pdfState.pages = doc.numPages;
+    if (status) status.style.display = 'none';
+    if (canvas) canvas.style.display = 'block';
+    await renderPdfPage(1);
+  } catch (e) {
+    if (status) status.innerHTML = 'الملف مش متاح على السيرفر دلوقتي.<br><span class="small">جرّبي زر «الأصل الرسمي».</span>';
+  }
+}
+
+async function renderPdfPage(num) {
+  const doc = pdfState.doc;
+  if (!doc) return;
+  const page = await doc.getPage(num);
+  const canvas = $('#pdf-canvas');
+  if (!canvas) return;
+  const wrapW = canvas.parentElement.clientWidth - 16;
+  const base = page.getViewport({ scale: 1 });
+  const scale = wrapW / base.width;
+  const viewport = page.getViewport({ scale });
+  canvas.width = Math.floor(viewport.width);
+  canvas.height = Math.floor(viewport.height);
+  await page.render({ canvasContext: canvas.getContext('2d'), viewport }).promise;
+  pdfState.page = num;
+  const info = $('#pdf-pageinfo');
+  if (info) info.textContent = `صفحة ${ar(num)} من ${ar(pdfState.pages)}`;
+}
+
 /* ============ settings ============ */
+
 async function viewSettings() {
   return `
   ${topbar('الإعدادات', '', true)}
@@ -820,6 +917,9 @@ document.addEventListener('click', async (e) => {
   if (act === 'reload') { render(); return; }
 
   if (act === 'mode') { surahMode = el.dataset.mode; render(); return; }
+
+  if (act === 'pdf-next') { if (pdfState.doc && pdfState.page < pdfState.pages) renderPdfPage(pdfState.page + 1); return; }
+  if (act === 'pdf-prev') { if (pdfState.doc && pdfState.page > 1) renderPdfPage(pdfState.page - 1); return; }
 
   if (act === 'play') {
     const s = +el.dataset.s, a = +el.dataset.a;
