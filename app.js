@@ -3,7 +3,7 @@
 /* ============ helpers ============ */
 const KEY = 'academy.v1';
 const AR_DIGITS = '٠١٢٣٤٥٦٧٨٩';
-const ar = (n) => String(n ?? '').replace(/[0-9]/g, (d) => AR_DIGITS[+d]);
+const ar = (n) => String(n ?? '');
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const $ = (sel, root = document) => root.querySelector(sel);
 const pad3 = (n) => String(n).padStart(3, '0');
