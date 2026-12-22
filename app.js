@@ -603,7 +603,14 @@ function glossy(s) {
 function renderBlock(b) {
   if (typeof b === 'string') return `<p>${glossy(b)}</p>`;
   const t = b.t || 'p';
-  if (t === 'h') return `<h3>${iso(b.x, false, true)}</h3>`;
+  if (t === 'h') {
+    const raw = String(b.x == null ? '' : b.x);
+    const parts = raw.split(/\s+[—–]\s+/);
+    if (parts.length === 2 && /[A-Za-z]/.test(parts[1]) && /[\u0600-\u06FF]/.test(parts[0])) {
+      return `<h3>${iso(parts[0])}<span class="ltrb" dir="ltr">${esc(parts[1])}</span></h3>`;
+    }
+    return `<h3>${iso(b.x, false, true)}</h3>`;
+  }
   if (t === 'list') return `<ul>${(b.items || []).map((i) => `<li${dirAttr(i)}>${glossy(i)}</li>`).join('')}</ul>`;
   if (t === 'tip') return `<div class="block-tip"><div class="block-head">فكرة تساعدك</div><div${dirAttr(b.x)}>${iso(b.x)}</div></div>`;
   if (t === 'book') return `<div class="block-book"><div class="block-head">من الكتاب${b.page ? ' · ' + esc(b.page) : ''}</div><div class="quote"${dirAttr(b.x)}>${iso(b.x)}</div></div>`;
