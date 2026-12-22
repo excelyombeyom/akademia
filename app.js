@@ -556,6 +556,7 @@ function isLatin(s) {
   return !/[\u0600-\u06FF]/.test(s);
 }
 function dirAttr(s) { return isLatin(s) ? ' dir="ltr" class="ltr"' : ''; }
+function dirOnly(s) { return isLatin(s) ? ' dir="ltr"' : ''; }
 
 function renderBlock(b) {
   if (typeof b === 'string') return `<p>${esc(b)}</p>`;
@@ -596,16 +597,16 @@ function renderExercise(q, lid, group, i) {
   const id = `${lid}-${group}-${i}`;
   if (q.t === 'mcq') {
     const opts = (q.options || []).map((o, oi) =>
-      `<button class="opt" data-act="opt" data-id="${id}" data-i="${oi}" data-ans="${q.answer}" data-why="${esc(q.why || '')}"${dirAttr(o)}>${esc(o)}</button>`).join('');
+      `<button class="opt" data-act="opt" data-id="${id}" data-i="${oi}" data-ans="${q.answer}" data-why="${esc(q.why || '')}"${dirOnly(o)}>${esc(o)}</button>`).join('');
     return `<div class="ex" data-ex="${id}">
-      <div class="q"><span class="qn">${ar(i + 1)}.</span> <span${dirAttr(q.q)}>${esc(q.q)}</span></div>
+      <div class="q"${isLatin(q.q) ? ' dir="ltr" style="text-align:left"' : ''}><span class="qn">${ar(i + 1)}.</span> <span${dirAttr(q.q)}>${esc(q.q)}</span></div>
       <div class="opts">${opts}</div>
       <div class="why" data-why-for="${id}">${esc(q.why || '')}</div>
     </div>`;
   }
   if (q.t === 'tf') {
     return `<div class="ex" data-ex="${id}">
-      <div class="q"><span class="qn">${ar(i + 1)}.</span> <span${dirAttr(q.q)}>${esc(q.q)}</span></div>
+      <div class="q"${isLatin(q.q) ? ' dir="ltr" style="text-align:left"' : ''}><span class="qn">${ar(i + 1)}.</span> <span${dirAttr(q.q)}>${esc(q.q)}</span></div>
       <div class="opts" style="grid-template-columns:1fr 1fr">
         <button class="opt" data-act="opt" data-id="${id}" data-i="1" data-ans="${q.answer ? 1 : 0}" data-why="${esc(q.why || '')}">صح</button>
         <button class="opt" data-act="opt" data-id="${id}" data-i="0" data-ans="${q.answer ? 1 : 0}" data-why="${esc(q.why || '')}">غلط</button>
