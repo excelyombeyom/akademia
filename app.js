@@ -525,7 +525,7 @@ async function viewLesson(params) {
       <span class="chip" data-score-chip>${sc.best ? `نتيجة المحاولة ${ar(sc.last)}٪ · أفضل ${ar(sc.best)}٪` : 'لسه مفيش نتيجة'}</span>
     </div>
     ${(lesson.objectives || []).length ? `<div class="small muted" style="margin-bottom:6px">في نهاية الدرس تقدر:</div>
-      <ul class="small" style="margin:0 0 4px;padding-inline-start:18px">${lesson.objectives.map((o) => `<li>${esc(o)}</li>`).join('')}</ul>` : ''}
+      <ul class="small" style="margin:0 0 4px;padding-inline-start:18px">${lesson.objectives.map((o) => `<li${dirAttr(o)}>${esc(o)}</li>`).join('')}</ul>` : ''}
   </div>
 
   <div class="card lesson-body">
@@ -550,13 +550,20 @@ async function viewLesson(params) {
   `;
 }
 
+function isLatin(s) {
+  s = String(s || '');
+  if (!/[A-Za-z]/.test(s)) return false;
+  return !/[\u0600-\u06FF]/.test(s);
+}
+function dirAttr(s) { return isLatin(s) ? ' dir="ltr" class="ltr"' : ''; }
+
 function renderBlock(b) {
   if (typeof b === 'string') return `<p>${esc(b)}</p>`;
   const t = b.t || 'p';
   if (t === 'h') return `<h3>${esc(b.x)}</h3>`;
-  if (t === 'list') return `<ul>${(b.items || []).map((i) => `<li>${esc(i)}</li>`).join('')}</ul>`;
-  if (t === 'tip') return `<div class="block-tip"><div class="block-head">فكرة تساعدك</div>${esc(b.x)}</div>`;
-  if (t === 'book') return `<div class="block-book"><div class="block-head">من الكتاب${b.page ? ' · ' + esc(b.page) : ''}</div><div class="quote">${esc(b.x)}</div></div>`;
+  if (t === 'list') return `<ul>${(b.items || []).map((i) => `<li${dirAttr(i)}>${esc(i)}</li>`).join('')}</ul>`;
+  if (t === 'tip') return `<div class="block-tip"><div class="block-head">فكرة تساعدك</div><div${dirAttr(b.x)}>${esc(b.x)}</div></div>`;
+  if (t === 'book') return `<div class="block-book"><div class="block-head">من الكتاب${b.page ? ' · ' + esc(b.page) : ''}</div><div class="quote"${dirAttr(b.x)}>${esc(b.x)}</div></div>`;
   if (t === 'poem') return `<div class="block-book"><div class="block-head">من الكتاب${b.page ? ' · ' + esc(b.page) : ''}</div><div class="poem">${(b.lines || []).map((l) => esc(l)).join('<br>')}</div></div>`;
   return `<p>${esc(b.x || '')}</p>`;
 }
@@ -589,16 +596,16 @@ function renderExercise(q, lid, group, i) {
   const id = `${lid}-${group}-${i}`;
   if (q.t === 'mcq') {
     const opts = (q.options || []).map((o, oi) =>
-      `<button class="opt" data-act="opt" data-id="${id}" data-i="${oi}" data-ans="${q.answer}" data-why="${esc(q.why || '')}">${esc(o)}</button>`).join('');
+      `<button class="opt" data-act="opt" data-id="${id}" data-i="${oi}" data-ans="${q.answer}" data-why="${esc(q.why || '')}"${dirAttr(o)}>${esc(o)}</button>`).join('');
     return `<div class="ex" data-ex="${id}">
-      <div class="q"><span class="qn">${ar(i + 1)}.</span> ${esc(q.q)}</div>
+      <div class="q"><span class="qn">${ar(i + 1)}.</span> <span${dirAttr(q.q)}>${esc(q.q)}</span></div>
       <div class="opts">${opts}</div>
       <div class="why" data-why-for="${id}">${esc(q.why || '')}</div>
     </div>`;
   }
   if (q.t === 'tf') {
     return `<div class="ex" data-ex="${id}">
-      <div class="q"><span class="qn">${ar(i + 1)}.</span> ${esc(q.q)}</div>
+      <div class="q"><span class="qn">${ar(i + 1)}.</span> <span${dirAttr(q.q)}>${esc(q.q)}</span></div>
       <div class="opts" style="grid-template-columns:1fr 1fr">
         <button class="opt" data-act="opt" data-id="${id}" data-i="1" data-ans="${q.answer ? 1 : 0}" data-why="${esc(q.why || '')}">صح</button>
         <button class="opt" data-act="opt" data-id="${id}" data-i="0" data-ans="${q.answer ? 1 : 0}" data-why="${esc(q.why || '')}">غلط</button>
