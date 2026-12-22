@@ -17729,6 +17729,1495 @@
          "why": "ده نص الكتاب في ص 84."
         }
        ]
+      },
+      {
+       "id": "e26",
+       "title": "Superlative Adjectives",
+       "type": "Lesson 2 — قواعد (Language in use)",
+       "pages": "ص 85",
+       "minutes": 16,
+       "objectives": [
+        "أعرف إزاي أعمل صيغة التفضيل (superlative) من الصفة.",
+        "أضيف -est أو -st، وأحوّل -y لـ -i قبل -est.",
+        "أختار الإجابة الصح في تمارين الكتاب."
+       ],
+       "content": [
+        {
+         "t": "h",
+         "x": "قاعدة التفضيل — Superlative adjectives"
+        },
+        {
+         "t": "book",
+         "page": "ص 85",
+         "x": "Use superlative adjectives to show the greatest degree of something. To make superlative adjectives, we usually add -est to the end: tall → the tallest"
+        },
+        {
+         "t": "book",
+         "page": "ص 85",
+         "x": "Example: This tree is the tallest tree in the park."
+        },
+        {
+         "t": "book",
+         "page": "ص 85",
+         "x": "If an adjective ends in a vowel and a consonant, double the consonant before adding -est: big → the biggest"
+        },
+        {
+         "t": "book",
+         "page": "ص 85",
+         "x": "Example: I find the biggest lions."
+        },
+        {
+         "t": "book",
+         "page": "ص 85",
+         "x": "When an adjective ends in -e, we add -st to the end: nice → the nicest"
+        },
+        {
+         "t": "book",
+         "page": "ص 85",
+         "x": "Example: Mona is the nicest friend I have."
+        },
+        {
+         "t": "book",
+         "page": "ص 85",
+         "x": "If an adjective ends in a consonant and -y, we change -y to -i and add -est to the end: happy → the happiest"
+        },
+        {
+         "t": "book",
+         "page": "ص 85",
+         "x": "Example: Nora is the happiest girl in the class."
+        },
+        {
+         "t": "h",
+         "x": "اختاري الإجابة الصح — Choose the correct answer"
+        },
+        {
+         "t": "list",
+         "items": [
+          "1) My grandpa is the ______ person I know.  a. wiser   b. wiser than   c. wisest   d. wise",
+          "2) Ahmed told us the ______ story at the party.  a. funniest   b. funny   c. funnier   d. fun",
+          "3) August is the ______ month of the year.  a. hot   b. hotter than   c. hottest   d. hotter"
+         ]
+        },
+        {
+         "t": "h",
+         "x": "اكتبي الصيغة الصح — Read and write the correct form"
+        },
+        {
+         "t": "list",
+         "items": [
+          "1) She is the ______ (kind) mentor.",
+          "2) Omar takes the ______ (great) photos.",
+          "3) My bag is the ______ (heavy) bag."
+         ]
+        },
+        {
+         "t": "h",
+         "x": "الإجابات — Answers"
+        },
+        {
+         "t": "list",
+         "items": [
+          "1) wisest — جدو هو أحكم واحد أعرفه.",
+          "2) funniest — أحمد حكّي أطرف حكاية في الحفلة.",
+          "3) hottest — أغسطس أحر شهر في السنة.",
+          "4) kindest · greatest · heaviest — بنضيف -est بعد ما نظبط آخر الصفة."
+         ]
+        }
+       ],
+       "extra": [
+        "لو الصفة آخرها e بنضيف -st بس: nice ← nicest، ولو آخرها y بعد حرف ساكن بنحوّلها i: happy ← happiest.",
+        "لو الصفة قصيرة وآخرها حرف ساكن قبله حرف متحرك بنكرر الحرف الأخير: big ← biggest، hot ← hottest.",
+        "بنحط the قبل صيغة التفضيل دايمًا: the tallest · the nicest · the heaviest.",
+        "الصفات الطويلة زي beautiful مش بنضيف لها -est، بنقول the most beautiful."
+       ],
+       "exercises": [
+        {
+         "t": "mcq",
+         "q": "tall → the ______",
+         "options": [
+          "tallest",
+          "taller",
+          "tall"
+         ],
+         "answer": 0,
+         "why": "بنضيف -est للصفة القصيرة: the tallest (الكتاب ص 85)."
+        },
+        {
+         "t": "mcq",
+         "q": "big → the ______",
+         "options": [
+          "biggest",
+          "bigest",
+          "most big"
+         ],
+         "answer": 0,
+         "why": "بنكرر الحرف الأخير قبل -est: the biggest (الكتاب ص 85)."
+        },
+        {
+         "t": "mcq",
+         "q": "nice → the ______",
+         "options": [
+          "nicest",
+          "niceest",
+          "most nice"
+         ],
+         "answer": 0,
+         "why": "الصفة اللي آخرها e بنضيف -st بس: the nicest (الكتاب ص 85)."
+        },
+        {
+         "t": "mcq",
+         "q": "happy → the ______",
+         "options": [
+          "happiest",
+          "happyest",
+          "happier"
+         ],
+         "answer": 0,
+         "why": "بنحوّل y لـ i ونضيف -est: the happiest (الكتاب ص 85)."
+        },
+        {
+         "t": "mcq",
+         "q": "My grandpa is the ______ person I know.",
+         "options": [
+          "wisest",
+          "wiser",
+          "wise"
+         ],
+         "answer": 0,
+         "why": "الإجابة wisest — تفضيل بين كل الناس اللي أعرفهم (الكتاب ص 85)."
+        },
+        {
+         "t": "mcq",
+         "q": "August is the ______ month of the year.",
+         "options": [
+          "hottest",
+          "hotter than",
+          "hot"
+         ],
+         "answer": 0,
+         "why": "الإجابة hottest — تفضل الشهور كلها (الكتاب ص 85)."
+        },
+        {
+         "t": "mcq",
+         "q": "She is the ______ (kind) mentor.",
+         "options": [
+          "kindest",
+          "kinder",
+          "kind"
+         ],
+         "answer": 0,
+         "why": "الإجابة kindest — بنضيف -est للصفة kind (الكتاب ص 85)."
+        },
+        {
+         "t": "mcq",
+         "q": "My bag is the ______ (heavy) bag.",
+         "options": [
+          "heaviest",
+          "heavier",
+          "heavy"
+         ],
+         "answer": 0,
+         "why": "الإجابة heaviest — y بقت i وبعدها -est (الكتاب ص 85)."
+        }
+       ],
+       "review": [
+        {
+         "t": "mcq",
+         "q": "أي جملة فيها تفضيل صح؟",
+         "options": [
+          "This is the biggest box in the room.",
+          "This is the bigger box in the room.",
+          "This is big box in the room."
+         ],
+         "answer": 0,
+         "why": "صيغة التفضيل: the + biggest (الكتاب ص 85)."
+        },
+        {
+         "t": "mcq",
+         "q": "Omar takes the ______ photos.",
+         "options": [
+          "greatest",
+          "greater",
+          "great"
+         ],
+         "answer": 0,
+         "why": "الإجابة greatest (الكتاب ص 85)."
+        },
+        {
+         "t": "mcq",
+         "q": "الصفة اللي بنضيف لها -st بس هي…",
+         "options": [
+          "nice",
+          "big",
+          "happy"
+         ],
+         "answer": 0,
+         "why": "nice آخرها e، فبنضيف -st: nicest (الكتاب ص 85)."
+        }
+       ]
+      },
+      {
+       "id": "e27",
+       "title": "The Last House",
+       "type": "Lesson 3 — قصة (Story Time)",
+       "pages": "ص 86",
+       "minutes": 18,
+       "objectives": [
+        "أقرأ قصة «The Last House» وأفهم أحداثها.",
+        "أعرف كلمات القصة الجديدة زي carpenter و regret.",
+        "أجاوب على سؤال Think عن القصة."
+       ],
+       "content": [
+        {
+         "t": "h",
+         "x": "قصة «The Last House» — Listen and read"
+        },
+        {
+         "t": "book",
+         "page": "ص 86",
+         "x": "Listen and read. What did the village king ask Sami to do?"
+        },
+        {
+         "t": "book",
+         "page": "ص 86",
+         "x": "Sami was a skilled carpenter who lived in a quiet village. For many years, he built strong houses and beautiful furniture. People admired his work, and some traveled from far away just to see his wooden chairs and tables."
+        },
+        {
+         "t": "book",
+         "page": "ص 86",
+         "x": "After a lifetime of hard work, Sami grew tired. He decided it was time to rest and stop building. But before he could retire, the village king came to him with a request."
+        },
+        {
+         "t": "book",
+         "page": "ص 86",
+         "x": "\"Please build one last house,\" the king said. \"It will be your final gift to the village.\""
+        },
+        {
+         "t": "book",
+         "page": "ص 86",
+         "x": "Sami agreed, but his heart was not in it. He used weak wood. He didn't check the windows or the doors. The windows didn't fit. The doors were crooked. The house looked nothing like his usual careful work."
+        },
+        {
+         "t": "book",
+         "page": "ص 86",
+         "x": "When the house was finished, Sami gave the keys to the king. The king smiled kindly and said, \"This house is for you, Sami. It's a gift for all your wonderful work over the years.\""
+        },
+        {
+         "t": "book",
+         "page": "ص 86",
+         "x": "Sami stood in shock. His own poor work was now his home. His face turned red with regret. He had built this house carelessly — and now he had to live in it."
+        },
+        {
+         "t": "book",
+         "page": "ص 86",
+         "x": "From that day on, Sami promised to always give his best, no matter how tired or busy he felt. He slowly repaired the house, board by board, and made it strong and beautiful again."
+        },
+        {
+         "t": "book",
+         "page": "ص 86",
+         "x": "And with each nail he hammered, Sami remembered who he truly was."
+        },
+        {
+         "t": "h",
+         "x": "كلمات القصة"
+        },
+        {
+         "t": "list",
+         "items": [
+          "carpenter = نجار · skilled = ماهر · furniture = أثاث",
+          "wooden = خشبي · retire = يتقاعد · gift = هدية",
+          "weak = ضعيف · crooked = مايل · keys = مفاتيح",
+          "regret = ندم · carefully = بحرص · carelessly = من غير اهتمام",
+          "repaired = صلّح · board = لوح خشب · nail = مسمار · hammered = دقّ بالمطرقة"
+         ]
+        },
+        {
+         "t": "h",
+         "x": "فكّري — Think"
+        },
+        {
+         "t": "book",
+         "page": "ص 86",
+         "x": "Why is it important to always do your best, even when no one is watching?"
+        }
+       ],
+       "extra": [
+        "القصة بتقول إن الشغل اللي بنعمله بيرجع لنا في الآخر، فمهما كان حد شايف أو مش شايف، لازم نعمله بأحسن شكل.",
+        "Sami كان بيبني أحسن من غير ما حد يراقبه، ولما قصّر في آخر بيت، هو اللي عاش فيه.",
+        "كلمة carpenter جاية من كلمة wood، والنجار بيشتغل في furniture زي chairs و tables."
+       ],
+       "exercises": [
+        {
+         "t": "mcq",
+         "q": "What was Sami's job?",
+         "options": [
+          "carpenter",
+          "teacher",
+          "doctor"
+         ],
+         "answer": 0,
+         "why": "Sami was a skilled carpenter (الكتاب ص 86)."
+        },
+        {
+         "t": "mcq",
+         "q": "What did the village king ask Sami to do?",
+         "options": [
+          "build one last house",
+          "make a chair",
+          "plant a tree"
+         ],
+         "answer": 0,
+         "why": "الملك طلب منه يبني بيت أخير هدية للقرية (الكتاب ص 86)."
+        },
+        {
+         "t": "mcq",
+         "q": "Why did Sami use weak wood?",
+         "options": [
+          "His heart was not in it.",
+          "He had no money.",
+          "The king told him to."
+         ],
+         "answer": 0,
+         "why": "Sami agreed, but his heart was not in it (الكتاب ص 86)."
+        },
+        {
+         "t": "mcq",
+         "q": "What was wrong with the house?",
+         "options": [
+          "The windows didn't fit and the doors were crooked.",
+          "It was too small.",
+          "It had no roof."
+         ],
+         "answer": 0,
+         "why": "النوافذ مش راكبة والأبواب مايلة (الكتاب ص 86)."
+        },
+        {
+         "t": "mcq",
+         "q": "Who was the house for?",
+         "options": [
+          "Sami",
+          "the king",
+          "the village children"
+         ],
+         "answer": 0,
+         "why": "الملك قال له: This house is for you, Sami (الكتاب ص 86)."
+        },
+        {
+         "t": "mcq",
+         "q": "How did Sami feel when he knew the house was his?",
+         "options": [
+          "in shock and full of regret",
+          "happy and proud",
+          "sleepy"
+         ],
+         "answer": 0,
+         "why": "Sami stood in shock. His face turned red with regret (الكتاب ص 86)."
+        },
+        {
+         "t": "tf",
+         "q": "Sami built the last house carefully.",
+         "answer": false,
+         "why": "لأ، استخدم خشب ضعيف ومكانش مهتم (الكتاب ص 86)."
+        },
+        {
+         "t": "mcq",
+         "q": "What did Sami promise at the end?",
+         "options": [
+          "to always give his best",
+          "to stop building for ever",
+          "to leave the village"
+         ],
+         "answer": 0,
+         "why": "وعد إنه دايمًا يعمل أحسن ما عنده (الكتاب ص 86)."
+        }
+       ],
+       "review": [
+        {
+         "t": "mcq",
+         "q": "مين اللي طلب البيت الأخير؟",
+         "options": [
+          "الملك",
+          "الجيران",
+          "ولاد القرية"
+         ],
+         "answer": 0,
+         "why": "the village king (الكتاب ص 86)."
+        },
+        {
+         "t": "mcq",
+         "q": "What does \"regret\" mean?",
+         "options": [
+          "ندم",
+          "فرح",
+          "خوف"
+         ],
+         "answer": 0,
+         "why": "regret يعني ندم (الكتاب ص 86)."
+        },
+        {
+         "t": "mcq",
+         "q": "إيه الدرس اللي تعلّمه Sami؟",
+         "options": [
+          "يعمل شغله بأحسن شكل دايمًا",
+          "يبطّل شغل",
+          "يبني بيوت كبيرة"
+         ],
+         "answer": 0,
+         "why": "من القصة: always give your best (الكتاب ص 86)."
+        }
+       ]
+      },
+      {
+       "id": "e28",
+       "title": "The Last House — Practice",
+       "type": "Lesson 3 — تدريبات القصة",
+       "pages": "ص 87–88",
+       "minutes": 18,
+       "objectives": [
+        "أجاوب على أسئلة القصة.",
+        "أوصل الكلمات بصورها وأكمّل الجمل بكلمات الصندوق.",
+        "أختار الكلمة الصح وأكمّل ملخص القصة."
+       ],
+       "content": [
+        {
+         "t": "h",
+         "x": "فكّري وجاوبي — Think and answer"
+        },
+        {
+         "t": "book",
+         "page": "ص 87",
+         "x": "What do you think makes someone good at their job?"
+        },
+        {
+         "t": "h",
+         "x": "وصّلي الكلمة بالصورة — Match the words to their pictures"
+        },
+        {
+         "t": "list",
+         "items": [
+          "1) carpenter",
+          "2) gift",
+          "3) furniture"
+         ]
+        },
+        {
+         "t": "h",
+         "x": "كمّلي بكلمات الصندوق — Read and complete"
+        },
+        {
+         "t": "book",
+         "page": "ص 87",
+         "x": "Wooden - promise - Skilled - Fit"
+        },
+        {
+         "t": "list",
+         "items": [
+          "1) ______ means to be the right size.",
+          "2) ______ means made of wood.",
+          "3) ______ means very good at doing something.",
+          "4) If you ______ to do something, it means that you will definitely do it."
+         ]
+        },
+        {
+         "t": "h",
+         "x": "اتكلمي مع صاحبك — Work in pairs. Ask and answer"
+        },
+        {
+         "t": "book",
+         "page": "ص 87",
+         "x": "1. Have you ever fixed something you didn't do well?   2. If yes, what was it?"
+        },
+        {
+         "t": "h",
+         "x": "اختاري الإجابة الصح — Read and circle the correct answer"
+        },
+        {
+         "t": "list",
+         "items": [
+          "1) Sami was a skilled / poor carpenter.",
+          "2) The king asked Sami to build his own house / a gift for the village.",
+          "3) Sami used strong / weak wood to build the house.",
+          "4) Sami was happy / shocked when he knew the house was for him.",
+          "5) The story teaches us to do our best / stop when tired."
+         ]
+        },
+        {
+         "t": "h",
+         "x": "كمّلي الملخص — Read and complete the summary"
+        },
+        {
+         "t": "book",
+         "page": "ص 88",
+         "x": "gift - wood - carpenter - poorly - work"
+        },
+        {
+         "t": "list",
+         "items": [
+          "Sami was a skilled (1) ______ who lived in a quiet village.",
+          "After many years of hard (2) ______, he felt tired and wanted to stop.",
+          "But the king asked him to build one last house as a (3) ______ to the village.",
+          "Sami used weak (4) ______ and didn't check the windows or the doors.",
+          "Sami was shocked. He knew he had worked (5) ______."
+         ]
+        },
+        {
+         "t": "h",
+         "x": "اقرئي وفكّري وجاوبي — Read, think, and answer"
+        },
+        {
+         "t": "list",
+         "items": [
+          "1) Why did Sami stop working?",
+          "2) What did the king want from Sami?",
+          "3) How did Sami feel when he knew the house was his?"
+         ]
+        },
+        {
+         "t": "h",
+         "x": "الإجابات — Answers"
+        },
+        {
+         "t": "list",
+         "items": [
+          "Fit — يعني يكون بالمقاس الصح.",
+          "Wooden — يعني مصنوع من الخشب.",
+          "Skilled — يعني شاطر جدًا في شغله.",
+          "promise — لو وعدت بحاجة يبقى أكيد هتعملها.",
+          "الملخص: carpenter · work · gift · wood · poorly.",
+          "Circle: 1) skilled  2) a gift for the village  3) weak  4) shocked  5) do our best."
+         ]
+        }
+       ],
+       "extra": [
+        "Fit يعني على المقاس، وبنقول عن الجزمة أو الباب إنه fits لو داخل صح.",
+        "كلمة poorly معناها بشكل وحش أو ضعيف، وهي عكس well.",
+        "promise فعل واسم: بنقول I promise to do my best يعني أوعدك أعمل أحسن ما عندي."
+       ],
+       "exercises": [
+        {
+         "t": "mcq",
+         "q": "______ means to be the right size.",
+         "options": [
+          "Fit",
+          "Wooden",
+          "Skilled"
+         ],
+         "answer": 0,
+         "why": "Fit يعني بالمقاس الصح (الكتاب ص 87)."
+        },
+        {
+         "t": "mcq",
+         "q": "______ means made of wood.",
+         "options": [
+          "Wooden",
+          "Fit",
+          "Poor"
+         ],
+         "answer": 0,
+         "why": "Wooden يعني مصنوع من الخشب (الكتاب ص 87)."
+        },
+        {
+         "t": "mcq",
+         "q": "______ means very good at doing something.",
+         "options": [
+          "Skilled",
+          "Weak",
+          "Crooked"
+         ],
+         "answer": 0,
+         "why": "Skilled يعني ماهر (الكتاب ص 87)."
+        },
+        {
+         "t": "mcq",
+         "q": "If you ______ to do something, you will definitely do it.",
+         "options": [
+          "promise",
+          "forget",
+          "stop"
+         ],
+         "answer": 0,
+         "why": "promise يعني توعد (الكتاب ص 87)."
+        },
+        {
+         "t": "mcq",
+         "q": "Sami was a ______ carpenter.",
+         "options": [
+          "skilled",
+          "poor",
+          "lazy"
+         ],
+         "answer": 0,
+         "why": "Sami was a skilled carpenter (الكتاب ص 88)."
+        },
+        {
+         "t": "mcq",
+         "q": "Sami used ______ wood to build the house.",
+         "options": [
+          "weak",
+          "strong",
+          "new"
+         ],
+         "answer": 0,
+         "why": "استخدم خشب ضعيف (الكتاب ص 88)."
+        },
+        {
+         "t": "mcq",
+         "q": "Sami was ______ when he knew the house was for him.",
+         "options": [
+          "shocked",
+          "happy",
+          "bored"
+         ],
+         "answer": 0,
+         "why": "Sami was shocked (الكتاب ص 88)."
+        },
+        {
+         "t": "mcq",
+         "q": "The story teaches us to ______.",
+         "options": [
+          "do our best",
+          "stop when tired",
+          "build fast"
+         ],
+         "answer": 0,
+         "why": "الدرس: do our best (الكتاب ص 88)."
+        }
+       ],
+       "review": [
+        {
+         "t": "mcq",
+         "q": "الملخص: Sami was a skilled ______.",
+         "options": [
+          "carpenter",
+          "doctor",
+          "teacher"
+         ],
+         "answer": 0,
+         "why": "carpenter (الكتاب ص 88)."
+        },
+        {
+         "t": "mcq",
+         "q": "He felt tired after many years of hard ______.",
+         "options": [
+          "work",
+          "play",
+          "rain"
+         ],
+         "answer": 0,
+         "why": "hard work (الكتاب ص 88)."
+        },
+        {
+         "t": "mcq",
+         "q": "Why did Sami stop working?",
+         "options": [
+          "لأنه تعب بعد سنين شغل طويلة",
+          "لأنه مكنش بيحب الشغل",
+          "لأن الملك منعه"
+         ],
+         "answer": 0,
+         "why": "After a lifetime of hard work, Sami grew tired (الكتاب ص 86)."
+        }
+       ]
+      },
+      {
+       "id": "e29",
+       "title": "Pronunciation: Silent e",
+       "type": "Lesson 3 — نطق (Pronunciation)",
+       "pages": "ص 89",
+       "minutes": 14,
+       "objectives": [
+        "أعرف إن الـ e في آخر الكلمة بتمطّط الحرف المتحرك اللي قبلها.",
+        "أنطق كلمات زي cube و slide و stone صح.",
+        "أكمّل الجمل بكلمات فيها long vowel."
+       ],
+       "content": [
+        {
+         "t": "h",
+         "x": "اقرئي واتعلمي — Read and learn"
+        },
+        {
+         "t": "book",
+         "page": "ص 89",
+         "x": "When a silent \"-e\" comes at the end of a word after one consonant, it makes the vowel before it a long vowel. This is like \"rope\" and \"slide\"."
+        },
+        {
+         "t": "h",
+         "x": "اسمعي وشوفي ورقّمي — Listen, look, and number"
+        },
+        {
+         "t": "list",
+         "items": [
+          "cube · slide · stone · gate",
+          "face · rope · flute · nine"
+         ]
+        },
+        {
+         "t": "h",
+         "x": "اكتبي كلمة تانية بنفس الصوت — Write another word"
+        },
+        {
+         "t": "list",
+         "items": [
+          "face",
+          "cube",
+          "rope"
+         ]
+        },
+        {
+         "t": "h",
+         "x": "اسمعي وكمّلي — Listen and complete"
+        },
+        {
+         "t": "book",
+         "page": "ص 89",
+         "x": "1. I play on the ______ in the park.   2. My house has a very big ______.   3. My sister can play the ______."
+        },
+        {
+         "t": "h",
+         "x": "الإجابات — Answers"
+        },
+        {
+         "t": "list",
+         "items": [
+          "1) slide — بلعب على الزحليقة في الجنينة.",
+          "2) gate — بيتنا ليه بوابة كبيرة.",
+          "3) flute — أختي بتعرف تعزف على الفلوت."
+         ]
+        }
+       ],
+       "extra": [
+        "الـ e في آخر الكلمة مش بننطقها، بس بتخلي الحرف اللي قبلها يتنطق طويل: rope مش روب قصيرة، slide فيها آي طويل.",
+        "قارني: hop (قصيرة) و hope (طويلة) · kit و kite · mad و made.",
+        "كلمات تانية بنفس القاعدة: stone · gate · cube · nine · flute."
+       ],
+       "exercises": [
+        {
+         "t": "mcq",
+         "q": "أي كلمة فيها long vowel؟",
+         "options": [
+          "slide",
+          "sit",
+          "big"
+         ],
+         "answer": 0,
+         "why": "slide فيها i طويل بسبب الـ e في الآخر (الكتاب ص 89)."
+        },
+        {
+         "t": "mcq",
+         "q": "I play on the ______ in the park.",
+         "options": [
+          "slide",
+          "stone",
+          "gate"
+         ],
+         "answer": 0,
+         "why": "الإجابة slide (الكتاب ص 89)."
+        },
+        {
+         "t": "mcq",
+         "q": "My house has a very big ______.",
+         "options": [
+          "gate",
+          "flute",
+          "cube"
+         ],
+         "answer": 0,
+         "why": "الإجابة gate (الكتاب ص 89)."
+        },
+        {
+         "t": "mcq",
+         "q": "My sister can play the ______.",
+         "options": [
+          "flute",
+          "face",
+          "nine"
+         ],
+         "answer": 0,
+         "why": "الإجابة flute (الكتاب ص 89)."
+        },
+        {
+         "t": "mcq",
+         "q": "The silent e makes the vowel before it…",
+         "options": [
+          "long",
+          "short",
+          "silent"
+         ],
+         "answer": 0,
+         "why": "الـ e بتخلي الحرف اللي قبلها long vowel (الكتاب ص 89)."
+        },
+        {
+         "t": "mcq",
+         "q": "أي كلمة الـ e فيها مش بتتنطق؟",
+         "options": [
+          "rope",
+          "red",
+          "run"
+         ],
+         "answer": 0,
+         "why": "rope فيها silent e في الآخر (الكتاب ص 89)."
+        },
+        {
+         "t": "mcq",
+         "q": "nine فيها نفس صوت…",
+         "options": [
+          "slide",
+          "sit",
+          "six"
+         ],
+         "answer": 0,
+         "why": "nine و slide فيهم i طويل (الكتاب ص 89)."
+        },
+        {
+         "t": "mcq",
+         "q": "cube فيها نفس صوت…",
+         "options": [
+          "flute",
+          "cup",
+          "cat"
+         ],
+         "answer": 0,
+         "why": "cube و flute فيهم u طويل (الكتاب ص 89)."
+        }
+       ],
+       "review": [
+        {
+         "t": "mcq",
+         "q": "كلمة فيها silent e:",
+         "options": [
+          "stone",
+          "stop",
+          "sun"
+         ],
+         "answer": 0,
+         "why": "stone (الكتاب ص 89)."
+        },
+        {
+         "t": "mcq",
+         "q": "gate فيها…",
+         "options": [
+          "a طويل",
+          "a قصير",
+          "مفيش صوت"
+         ],
+         "answer": 0,
+         "why": "الـ e بتطوّل الـ a (الكتاب ص 89)."
+        },
+        {
+         "t": "mcq",
+         "q": "أي مجموعة كلها long vowel؟",
+         "options": [
+          "face · rope · cube",
+          "fat · rob · cub",
+          "sit · hop · cut"
+         ],
+         "answer": 0,
+         "why": "التلاتة فيهم silent e (الكتاب ص 89)."
+        }
+       ]
+      },
+      {
+       "id": "e30",
+       "title": "Heroes Who Fight Fires",
+       "type": "Lesson 4 — كتابة (Writing)",
+       "pages": "ص 90–91",
+       "minutes": 18,
+       "objectives": [
+        "أقرأ نص غير خيالي عن رجل مطافي.",
+        "أعرف صفات الكتابة الواقعية: معلومات حقيقية وتفاصيل وصفات.",
+        "أكتب نص قصير عن حد شغله حقيقي."
+       ],
+       "content": [
+        {
+         "t": "h",
+         "x": "اقرئي النص — Read this non-fiction story"
+        },
+        {
+         "t": "book",
+         "page": "ص 90",
+         "x": "What makes someone a hero?"
+        },
+        {
+         "t": "book",
+         "page": "ص 90",
+         "x": "Heroes Who Fight Fires"
+        },
+        {
+         "t": "book",
+         "page": "ص 90",
+         "x": "My neighbor, Omar, is a firefighter at our local fire station. He wears a thick protective uniform with bright yellow stripes and a heavy helmet to keep him safe."
+        },
+        {
+         "t": "book",
+         "page": "ص 90",
+         "x": "Every day at the station, he checks his equipment and keeps the big red fire truck ready. He also makes sure everything is clean and in the right place."
+        },
+        {
+         "t": "book",
+         "page": "ص 90",
+         "x": "When the alarm rings, he quickly puts on his equipment and rides the truck with his team to help people in danger. He uses special tools like water hoses, ladders, and oxygen tanks to fight fires and save people."
+        },
+        {
+         "t": "book",
+         "page": "ص 90",
+         "x": "Omar says the part he likes most about his job is saving lives and protecting our community. The work is dangerous, but he's proud to be a firefighter because he likes helping others and making a difference."
+        },
+        {
+         "t": "h",
+         "x": "لاقي واكتبي أمثلة — Find and write examples"
+        },
+        {
+         "t": "list",
+         "items": [
+          "Protective uniforms: …",
+          "Tools: …",
+          "Things he likes about his job: …"
+         ]
+        },
+        {
+         "t": "h",
+         "x": "نصيحة الكتابة — Tip!"
+        },
+        {
+         "t": "book",
+         "page": "ص 91",
+         "x": "When you write a non-fiction text, ask yourself: Is the information true? Did I make anything up?"
+        },
+        {
+         "t": "book",
+         "page": "ص 91",
+         "x": "Non-fiction writing should include: An introductory sentence, details that are all true, adjectives, and a closing sentence."
+        },
+        {
+         "t": "h",
+         "x": "شوفي الصورة وجاوبي — Look at the picture and answer"
+        },
+        {
+         "t": "list",
+         "items": [
+          "1) What things does she use at work?",
+          "2) Where does she work?",
+          "3) What does she do every day?",
+          "4) How does she help people?",
+          "5) Why is her job helpful?"
+         ]
+        },
+        {
+         "t": "h",
+         "x": "الإجابات — Answers"
+        },
+        {
+         "t": "list",
+         "items": [
+          "Protective uniforms: a thick uniform with bright yellow stripes and a heavy helmet.",
+          "Tools: water hoses, ladders, oxygen tanks.",
+          "Things he likes: saving lives and protecting the community.",
+          "الصورة: مدرّسة — بتستخدم السبورة والطباشير، بتشتغل في مدرسة، بتشرح كل يوم، وبتساعد التلامذة يتعلموا."
+         ]
+        }
+       ],
+       "extra": [
+        "النص غير الخيالي (non-fiction) لازم يكون كله حقيقي: مفيش حاجة من تأليفنا، والتفاصيل زي الألوان والمقاسات بتخلي الصورة واضحة.",
+        "الـ adjectives بتخلي الوصف أقوى: thick uniform · heavy helmet · big red fire truck · special tools.",
+        "أي نص واقعي بيبدأ بجملة تعريف وبينتهي بجملة ختام، زي ما عمل الكاتب مع Omar."
+       ],
+       "exercises": [
+        {
+         "t": "mcq",
+         "q": "What is Omar's job?",
+         "options": [
+          "firefighter",
+          "teacher",
+          "carpenter"
+         ],
+         "answer": 0,
+         "why": "Omar is a firefighter (الكتاب ص 90)."
+        },
+        {
+         "t": "mcq",
+         "q": "What does Omar wear to keep him safe?",
+         "options": [
+          "a thick protective uniform and a heavy helmet",
+          "a white coat",
+          "a blue cap"
+         ],
+         "answer": 0,
+         "why": "الزي الواقي والخوذة التقيلة (الكتاب ص 90)."
+        },
+        {
+         "t": "mcq",
+         "q": "What tools does he use?",
+         "options": [
+          "water hoses, ladders and oxygen tanks",
+          "pens and books",
+          "chairs and tables"
+         ],
+         "answer": 0,
+         "why": "الكتاب ص 90."
+        },
+        {
+         "t": "mcq",
+         "q": "What does Omar like most about his job?",
+         "options": [
+          "saving lives and protecting the community",
+          "driving fast",
+          "the uniform"
+         ],
+         "answer": 0,
+         "why": "الكتاب ص 90."
+        },
+        {
+         "t": "mcq",
+         "q": "Non-fiction writing must be…",
+         "options": [
+          "true",
+          "made up",
+          "funny"
+         ],
+         "answer": 0,
+         "why": "Is the information true? Did I make anything up? (الكتاب ص 91)."
+        },
+        {
+         "t": "mcq",
+         "q": "Which one is an adjective from the text?",
+         "options": [
+          "thick",
+          "truck",
+          "team"
+         ],
+         "answer": 0,
+         "why": "thick وصف للزي (الكتاب ص 90)."
+        },
+        {
+         "t": "tf",
+         "q": "Omar's work is dangerous.",
+         "answer": true,
+         "why": "The work is dangerous, but he's proud (الكتاب ص 90)."
+        },
+        {
+         "t": "mcq",
+         "q": "A non-fiction text should include…",
+         "options": [
+          "an introductory sentence, true details, adjectives and a closing sentence",
+          "only adjectives",
+          "a poem"
+         ],
+         "answer": 0,
+         "why": "الكتاب ص 91."
+        }
+       ],
+       "review": [
+        {
+         "t": "mcq",
+         "q": "مين بطل النص؟",
+         "options": [
+          "Omar رجل مطافي",
+          "Sami النجار",
+          "مدرّسة"
+         ],
+         "answer": 0,
+         "why": "Omar the firefighter (الكتاب ص 90)."
+        },
+        {
+         "t": "mcq",
+         "q": "أي جملة تصلح تبدأ بيها نص واقعي؟",
+         "options": [
+          "My neighbor, Omar, is a firefighter at our local fire station.",
+          "Once upon a time there was a dragon.",
+          "I made this story up."
+         ],
+         "answer": 0,
+         "why": "جملة تعريف حقيقية (الكتاب ص 91)."
+        },
+        {
+         "t": "mcq",
+         "q": "Why is Omar proud?",
+         "options": [
+          "لأنه بيساعد الناس ويحمي المجتمع",
+          "لأنه بيلبس يونيفورم",
+          "لأنه بيسوق عربية"
+         ],
+         "answer": 0,
+         "why": "saving lives and protecting the community (الكتاب ص 90)."
+        }
+       ]
+      },
+      {
+       "id": "e31",
+       "title": "Origami Art",
+       "type": "Lesson 5 — إبداع (Think and Create)",
+       "pages": "ص 92",
+       "minutes": 15,
+       "objectives": [
+        "أعرف إيه هو الـ origami.",
+        "أعرف الأدوات والخطوات اللي محتاجاها.",
+        "أقيّم شغل الـ origami بتاعي بثلاث نقط."
+       ],
+       "content": [
+        {
+         "t": "h",
+         "x": "فن الأوريجامي — Origami Art"
+        },
+        {
+         "t": "book",
+         "page": "ص 92",
+         "x": "Origami is an art form that is made by folding paper to make shapes, animals, or objects."
+        },
+        {
+         "t": "book",
+         "page": "ص 92",
+         "x": "Origami is the Japanese art of paper folding. We can create amazing things with just paper!"
+        },
+        {
+         "t": "h",
+         "x": "هتحتاجي إيه — To make origami art, you need"
+        },
+        {
+         "t": "list",
+         "items": [
+          "colored paper squares",
+          "scissors",
+          "markers",
+          "glue",
+          "a ruler"
+         ]
+        },
+        {
+         "t": "h",
+         "x": "خطوات الشغل — When you make origami art"
+        },
+        {
+         "t": "list",
+         "items": [
+          "choose a job (like a doctor, teacher, nurse).",
+          "pick colored paper that matches the uniform.",
+          "follow the folding instructions.",
+          "add details using markers (like glasses, a watch)."
+         ]
+        },
+        {
+         "t": "h",
+         "x": "قيّمي شغلك — The origami has"
+        },
+        {
+         "t": "list",
+         "items": [
+          "good folds.",
+          "correct uniform colors.",
+          "nice decoration."
+         ]
+        }
+       ],
+       "extra": [
+        "كلمة origami يابانية، ومعناها فن طي الورق، وبنعمل بيها أشكال من غير قص في الأغلب.",
+        "اختاري ورقة بنفس لون يونيفورم الوظيفة: أبيض للدكتور، أزرق للظابط، أصفر لرجل المطافي.",
+        "الطي المستقيم بيكون أحسن لما نستخدم مسطرة ونضغط على الطية بضفر الإيد."
+       ],
+       "exercises": [
+        {
+         "t": "mcq",
+         "q": "What is origami?",
+         "options": [
+          "the art of folding paper",
+          "the art of painting walls",
+          "the art of cooking"
+         ],
+         "answer": 0,
+         "why": "الكتاب ص 92."
+        },
+        {
+         "t": "mcq",
+         "q": "Origami comes from…",
+         "options": [
+          "Japan",
+          "Egypt",
+          "Brazil"
+         ],
+         "answer": 0,
+         "why": "Japanese art of paper folding (الكتاب ص 92)."
+        },
+        {
+         "t": "mcq",
+         "q": "Which one is NOT a tool for origami?",
+         "options": [
+          "a football",
+          "scissors",
+          "a ruler"
+         ],
+         "answer": 0,
+         "why": "الأدوات: ورق ملون، مقص، ألوان، صمغ، مسطرة (الكتاب ص 92)."
+        },
+        {
+         "t": "mcq",
+         "q": "Before folding, you should…",
+         "options": [
+          "choose a job and paper that matches its uniform",
+          "cut the paper into small pieces",
+          "glue everything"
+         ],
+         "answer": 0,
+         "why": "choose a job and pick colored paper (الكتاب ص 92)."
+        },
+        {
+         "t": "mcq",
+         "q": "You add details like glasses using…",
+         "options": [
+          "markers",
+          "water",
+          "sand"
+         ],
+         "answer": 0,
+         "why": "add details using markers (الكتاب ص 92)."
+        },
+        {
+         "t": "mcq",
+         "q": "A good origami has…",
+         "options": [
+          "good folds",
+          "torn paper",
+          "no colors"
+         ],
+         "answer": 0,
+         "why": "good folds (الكتاب ص 92)."
+        },
+        {
+         "t": "tf",
+         "q": "You can make a nurse's uniform with origami.",
+         "answer": true,
+         "why": "الدرس بيقول اعمل يونيفورم ممرضة (الكتاب ص 92)."
+        },
+        {
+         "t": "mcq",
+         "q": "What do we need to glue the paper?",
+         "options": [
+          "glue",
+          "scissors",
+          "a marker"
+         ],
+         "answer": 0,
+         "why": "الأدوات فيها glue (الكتاب ص 92)."
+        }
+       ],
+       "review": [
+        {
+         "t": "mcq",
+         "q": "الأوريجامي بيعتمد على…",
+         "options": [
+          "طي الورق",
+          "رسم على الورق",
+          "قص الورق بس"
+         ],
+         "answer": 0,
+         "why": "folding paper (الكتاب ص 92)."
+        },
+        {
+         "t": "mcq",
+         "q": "لو عايزة أعمل يونيفورم دكتور، أختار ورق…",
+         "options": [
+          "أبيض",
+          "أسود",
+          "بني"
+         ],
+         "answer": 0,
+         "why": "اللون يطابق اليونيفورم (الكتاب ص 92)."
+        },
+        {
+         "t": "mcq",
+         "q": "Which is part of the checklist?",
+         "options": [
+          "correct uniform colors",
+          "loud music",
+          "fast folding"
+         ],
+         "answer": 0,
+         "why": "الكتاب ص 92."
+        }
+       ]
+      },
+      {
+       "id": "e32",
+       "title": "Quick Review — Unit 5",
+       "type": "مراجعة الوحدة 5",
+       "pages": "ص 93",
+       "minutes": 16,
+       "objectives": [
+        "أراجع أسماء الوظائف والزي بتاعها.",
+        "أراجع صيغة التفضيل superlative.",
+        "أجاوب على أسئلة المراجعة السريعة."
+       ],
+       "content": [
+        {
+         "t": "h",
+         "x": "اقرئي وشوفي ورقّمي — Read, look, and number"
+        },
+        {
+         "t": "list",
+         "items": [
+          "1) nurse",
+          "2) firefighter",
+          "3) doctor",
+          "4) teacher",
+          "5) police officer",
+          "6) engineer"
+         ]
+        },
+        {
+         "t": "h",
+         "x": "أعيدي كتابة الجمل بالتفضيل — Rewrite with the correct superlative"
+        },
+        {
+         "t": "book",
+         "page": "ص 93",
+         "x": "1. I think the teacher's job is the (nice) job.   2. This is the (big) box in the room.   3. A firefighter carries the (heavy) tools.   4. Sami built the (weak) house."
+        },
+        {
+         "t": "h",
+         "x": "فكّري وجاوبي — Think and answer"
+        },
+        {
+         "t": "book",
+         "page": "ص 93",
+         "x": "If you can make an origami of a teacher's job, what will it look like?"
+        },
+        {
+         "t": "h",
+         "x": "الإجابات — Answers"
+        },
+        {
+         "t": "list",
+         "items": [
+          "1) the nicest job — بنضيف -st لأن الكلمة آخرها e.",
+          "2) the biggest box — بنكرر الحرف الأخير.",
+          "3) the heaviest tools — y بقت i.",
+          "4) the weakest house — بنضيف -est.",
+          "سؤال الأوريجامي: هيكون شكلها مدرّسة واقفة قصاد سبورة، بلون يونيفورم هادي، وفي إيدها قلم."
+         ]
+        }
+       ],
+       "extra": [
+        "المراجعة السريعة بتجمع الوحدة كلها: الوظائف، والزي، والتفضيل، والشغل اليدوي.",
+        "قبل ما تسلّمي أي تمرين، راجعي: هل الكلمة فيها the؟ وهل آخر الصفة متظبط (est / st / iest)?"
+       ],
+       "exercises": [
+        {
+         "t": "mcq",
+         "q": "Who wears a white coat?",
+         "options": [
+          "doctor",
+          "teacher",
+          "engineer"
+         ],
+         "answer": 0,
+         "why": "الدكتور بيلبس بالطو أبيض (الكتاب ص 93)."
+        },
+        {
+         "t": "mcq",
+         "q": "Who carries heavy tools and fights fires?",
+         "options": [
+          "firefighter",
+          "nurse",
+          "police officer"
+         ],
+         "answer": 0,
+         "why": "رجل المطافي (الكتاب ص 93)."
+        },
+        {
+         "t": "mcq",
+         "q": "the (nice) job →",
+         "options": [
+          "the nicest job",
+          "the nicest jobest",
+          "the most nice job"
+         ],
+         "answer": 0,
+         "why": "الصفة آخرها e فبنضيف -st (الكتاب ص 93)."
+        },
+        {
+         "t": "mcq",
+         "q": "the (big) box →",
+         "options": [
+          "the biggest box",
+          "the bigest box",
+          "the most big box"
+         ],
+         "answer": 0,
+         "why": "بنكرر الحرف الأخير (الكتاب ص 93)."
+        },
+        {
+         "t": "mcq",
+         "q": "the (heavy) tools →",
+         "options": [
+          "the heaviest tools",
+          "the heavyest tools",
+          "the most heavy tools"
+         ],
+         "answer": 0,
+         "why": "y بقت i (الكتاب ص 93)."
+        },
+        {
+         "t": "mcq",
+         "q": "the (weak) house →",
+         "options": [
+          "the weakest house",
+          "the weakst house",
+          "the most weak house"
+         ],
+         "answer": 0,
+         "why": "بنضيف -est (الكتاب ص 93)."
+        },
+        {
+         "t": "tf",
+         "q": "A nurse wears a uniform and a cap.",
+         "answer": true,
+         "why": "من زي التمريض في الوحدة (الكتاب ص 93)."
+        },
+        {
+         "t": "mcq",
+         "q": "If you make origami of a teacher, you need…",
+         "options": [
+          "paper, scissors and markers",
+          "water and soap",
+          "a football"
+         ],
+         "answer": 0,
+         "why": "أدوات الأوريجامي (الكتاب ص 92–93)."
+        }
+       ],
+       "review": [
+        {
+         "t": "mcq",
+         "q": "أي وظيفة بتساعد الناس في المستشفى؟",
+         "options": [
+          "nurse",
+          "engineer",
+          "carpenter"
+         ],
+         "answer": 0,
+         "why": "الممرضة (الكتاب ص 93)."
+        },
+        {
+         "t": "mcq",
+         "q": "الصيغة الصح لـ happy في التفضيل:",
+         "options": [
+          "the happiest",
+          "the happyest",
+          "the most happy"
+         ],
+         "answer": 0,
+         "why": "y ← i + est (الكتاب ص 85)."
+        },
+        {
+         "t": "mcq",
+         "q": "إيه أحسن حاجة في شغل رجل المطافي من رأي Omar؟",
+         "options": [
+          "إنقاذ حياة الناس وحماية المجتمع",
+          "العربية الحمرا",
+          "اليونيفورم"
+         ],
+         "answer": 0,
+         "why": "saving lives and protecting the community (الكتاب ص 90)."
+        }
+       ]
       }
      ]
     }
