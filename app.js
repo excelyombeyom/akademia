@@ -509,7 +509,7 @@ async function viewLesson(params) {
   const blocks = (lesson.content || []).map(renderBlock).join('');
   const extra = (lesson.extra || []).length
     ? `<div class="block-ours"><div class="block-head">شرح إضافي مبسط — من أكاديمية</div>
-        ${lesson.extra.map((x) => `<p>${esc(x)}</p>`).join('')}</div>`
+        ${lesson.extra.map((x) => `<p>${glossy(x)}</p>`).join('')}</div>`
     : '';
   const ex = (lesson.exercises || []).map((q, i) => renderExercise(q, lesson.id, 'ex', i)).join('');
   const rev = (lesson.review || []).map((q, i) => renderExercise(q, lesson.id, 'rev', i)).join('');
@@ -558,15 +558,31 @@ function isLatin(s) {
 function dirAttr(s) { return isLatin(s) ? ' dir="ltr" class="ltr"' : ''; }
 function dirOnly(s) { return isLatin(s) ? ' dir="ltr"' : ''; }
 
+
+const GLOSS_RE = /([A-Za-z][A-Za-z0-9 .'’\/&\-]{0,28}?)\s*=\s*([^\u00b7=<>\n]*[\u0600-\u06FF][^\u00b7=<>]*)/g;
+function glossy(s) {
+  const t = String(s == null ? '' : s);
+  if (t.indexOf('=') < 0 || !/[\u0600-\u06FF]/.test(t)) return esc(t);
+  let out = '', last = 0, m;
+  GLOSS_RE.lastIndex = 0;
+  while ((m = GLOSS_RE.exec(t))) {
+    out += esc(t.slice(last, m.index));
+    out += '<span class="gloss">' + esc(m[1].trim()) + ' = ' + esc(m[2].trim()) + '</span>';
+    last = m.index + m[0].length;
+  }
+  out += esc(t.slice(last));
+  return out;
+}
+
 function renderBlock(b) {
-  if (typeof b === 'string') return `<p>${esc(b)}</p>`;
+  if (typeof b === 'string') return `<p>${glossy(b)}</p>`;
   const t = b.t || 'p';
   if (t === 'h') return `<h3>${esc(b.x)}</h3>`;
-  if (t === 'list') return `<ul>${(b.items || []).map((i) => `<li${dirAttr(i)}>${esc(i)}</li>`).join('')}</ul>`;
+  if (t === 'list') return `<ul>${(b.items || []).map((i) => `<li${dirAttr(i)}>${glossy(i)}</li>`).join('')}</ul>`;
   if (t === 'tip') return `<div class="block-tip"><div class="block-head">فكرة تساعدك</div><div${dirAttr(b.x)}>${esc(b.x)}</div></div>`;
   if (t === 'book') return `<div class="block-book"><div class="block-head">من الكتاب${b.page ? ' · ' + esc(b.page) : ''}</div><div class="quote"${dirAttr(b.x)}>${esc(b.x)}</div></div>`;
   if (t === 'poem') return `<div class="block-book"><div class="block-head">من الكتاب${b.page ? ' · ' + esc(b.page) : ''}</div><div class="poem">${(b.lines || []).map((l) => esc(l)).join('<br>')}</div></div>`;
-  return `<p>${esc(b.x || '')}</p>`;
+  return `<p>${glossy(b.x || '')}</p>`;
 }
 
 let attemptKey = null, attemptAnswered = 0, attemptCorrect = 0;

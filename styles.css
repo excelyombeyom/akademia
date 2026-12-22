@@ -459,3 +459,4 @@ textarea {
 .qn { display: inline-block; direction: ltr; unicode-bidi: isolate; font-weight: 700; color: #a8618f; margin-inline-end: 4px; }
 
 .ltr{direction:ltr;text-align:left;unicode-bidi:isolate}
+.gloss{white-space:nowrap}
