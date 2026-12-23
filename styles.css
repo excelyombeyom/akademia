@@ -302,6 +302,25 @@ button { font-family: inherit; }
 .answer { background: #f7f1fb; border-radius: 13px; padding: 11px 13px; margin-top: 8px; font-size: 14px; display: none; }
 .answer.show { display: block; }
 
+/* ---------- exams & reviews ---------- */
+.opt.sel { background: #f4e8fb; border-color: #d9bde8; color: #5c3a6b; font-weight: 700; }
+.ex.res.ok { background: #f7fcf9; border-color: #d7ecdf; }
+.ex.res.bad { background: #fffafb; border-color: #f3dde3; }
+.ex.res .chip-row { margin-top: 6px; }
+a.chip { text-decoration: none; }
+.rev { border-bottom: 1px solid #f6edf7; padding: 11px 2px; }
+.rev:last-child { border-bottom: 0; }
+.rev summary { display: flex; align-items: center; gap: 8px; cursor: pointer; list-style: none; }
+.rev summary::-webkit-details-marker { display: none; }
+.rev summary::after { content: '‹'; margin-inline-start: auto; color: #c8b6cc; font-size: 17px; transform: rotate(90deg); }
+.rev[open] summary::after { transform: rotate(-90deg); }
+.rev-t { flex: 1; font-weight: 700; font-size: 14.5px; color: #4c3350; }
+.rev-p { font-size: 12.5px; color: var(--muted); }
+.rev-body { padding: 6px 2px 4px; }
+.rev-h { font-weight: 700; font-size: 14px; color: #6b4a70; margin: 9px 0 4px; }
+.rev-ul { margin: 0 0 6px; padding-inline-start: 18px; }
+.rev-ul li { font-size: 14px; line-height: 1.9; color: #5b4560; }
+
 /* ---------- quran ---------- */
 .ayah-card {
   background: #fff; border: 0; border-radius: 22px;

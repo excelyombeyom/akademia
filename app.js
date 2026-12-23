@@ -20,7 +20,7 @@ const RECITERS = [
 
 /* ============ state ============ */
 function defaults() {
-  return { v: 1, name: '', lessons: {}, ayahs: {}, surahs: {}, scores: {}, notes: [], log: [], lastBackup: null, reciter: RECITERS[0].id };
+  return { v: 1, name: '', lessons: {}, ayahs: {}, surahs: {}, scores: {}, exams: {}, notes: [], log: [], lastBackup: null, reciter: RECITERS[0].id };
 }
 let S = (() => {
   try {
@@ -55,6 +55,8 @@ async function getData(name) {
 }
 const curriculum = () => getData('curriculum');
 const quran = () => getData('quran');
+const examsData = () => getData('exams');
+const reviewsData = () => getData('reviews');
 
 /* ============ progress helpers ============ */
 function allLessons(cur) {
@@ -248,7 +250,10 @@ const routes = {
   book: viewBook,
   notes: viewNotes,
   parent: viewParent,
-  settings: viewSettings
+  settings: viewSettings,
+  exams: viewExams,
+  exam: viewExam,
+  review: viewReview
 };
 
 function currentRoute() {
@@ -259,6 +264,7 @@ function currentRoute() {
 
 async function render() {
   const { name, params } = currentRoute();
+  if (name !== 'exam' && EX) { if (EX.timer) clearInterval(EX.timer); EX = null; }
   const fn = routes[name] || viewHome;
   app.innerHTML = `<div class="empty"><div class="big">…</div><div class="small">لحظة</div></div>`;
   try {
@@ -268,7 +274,7 @@ async function render() {
       <button class="btn ghost" data-act="reload">حاول تاني</button></div>`;
   }
   document.querySelectorAll('#nav a').forEach((a) => {
-    a.classList.toggle('active', a.dataset.route === name || (name === 'subject' || name === 'lesson') && a.dataset.route === 'curriculum' || (name === 'surah') && a.dataset.route === 'quran' || (name === 'book') && a.dataset.route === 'books');
+    a.classList.toggle('active', a.dataset.route === name || (name === 'subject' || name === 'lesson') && a.dataset.route === 'curriculum' || (name === 'surah') && a.dataset.route === 'quran' || (name === 'book') && a.dataset.route === 'books' || (name === 'exam' || name === 'review') && a.dataset.route === 'exams');
   });
   if (name === 'book' && pendingBook) initViewer(pendingBook);
   window.scrollTo(0, 0);
@@ -391,6 +397,14 @@ async function viewHome() {
     </div>
   </div>
 
+  <div class="card tight" style="margin-top:14px">
+    <div class="row-item" style="border:0;padding:0">
+      <div class="avatar gold">✎</div>
+      <div class="txt"><div class="t">امتحانات ومراجعات</div><div class="s">امتحان لكل مادة بنموذجين ومراجعة قبل الامتحان</div></div>
+      <button class="btn sm" data-act="go" data-to="#/exams">افتحي</button>
+    </div>
+  </div>
+
   <div class="btn-row" style="margin-top:14px">
     <button class="btn soft sm" data-act="go" data-to="#/notes">دفتر المذكرات</button>
     <button class="btn ghost sm" data-act="go" data-to="#/parent">لوحة ولي الأمر</button>
@@ -448,6 +462,10 @@ async function viewCurriculum() {
       <div class="pct">${ar(doneRead)}/${ar(ls.length)}</div></div>
     <div class="muted small" style="margin-top:8px">${ar(doneRead)} درس خلصتيه من ${ar(ls.length)} — كل درس فيه صفحته في الكتاب الرسمي.</div>
   </div>
+  <div class="btn-row" style="margin-bottom:14px">
+    <button class="btn soft sm" data-act="go" data-to="#/exams">امتحانات ومراجعات</button>
+    <button class="btn ghost sm" data-act="go" data-to="#/books">كتب الوزارة</button>
+  </div>
   ${cur.meta?.note ? `<div class="banner"><div class="grow">${iso(cur.meta.note)}</div></div>` : ''}
   <div class="section-head"><div class="eyebrow">عالم من المعرفة</div><h2>كل المواد</h2>
     <div class="hint">اختاري مادة وابدئي من أول درس.</div></div>
@@ -490,6 +508,10 @@ async function viewSubject(params) {
 
   return `
   ${topbar(sub.name, `خلصتي ${ar(st.read)} من ${ar(st.total)} درس`, true)}
+  <div class="btn-row" style="margin-bottom:12px">
+    <button class="btn soft sm" data-act="go" data-to="#/exam/ex-${sub.id}-a">امتحان المادة</button>
+    <button class="btn ghost sm" data-act="go" data-to="#/review/${sub.id}">مراجعة المادة</button>
+  </div>
   ${sub.source ? `<div class="card tight"><div class="muted small">المصدر: ${esc(sub.source)}</div></div>` : ''}
   ${units || '<div class="empty">مفيش دروس في المادة دي لسه</div>'}
   `;
@@ -884,6 +906,17 @@ async function viewProgress() {
     </div>`;
   }).join('');
 
+  const exd = await examsData();
+  const examRows = (exd.exams || []).filter((e) => (S.exams || {})[e.id]).map((e) => {
+    const st = S.exams[e.id];
+    return `<a class="row-item" href="#/exam/${e.id}" style="color:inherit">
+      <div class="avatar ${st.best >= 50 ? '' : 'gold'}">${ar(st.best)}٪</div>
+      <div class="txt"><div class="t">${esc(e.title)}</div>
+        <div class="s">آخر نتيجة ${ar(st.last)}٪ · أفضل ${ar(st.best)}٪ · ${ar(st.attempts)} محاولة</div></div>
+      <div class="chev">›</div>
+    </a>`;
+  }).join('');
+
   return `
   ${topbar('تقدّمي')}
   <div class="stats">
@@ -911,6 +944,11 @@ async function viewProgress() {
   <div class="card">
     <h2>المنهج بالمادة</h2>
     ${perSubject || '<div class="muted small">مفيش مواد</div>'}
+  </div>
+
+  <div class="card">
+    <h2>الامتحانات</h2>
+    ${examRows || '<div class="muted small">لسه مفيش امتحان متسجل. <a class="link" href="#/exams">افتحي الامتحانات ‹</a></div>'}
   </div>
 
   <div class="card">
@@ -1203,6 +1241,212 @@ async function viewSettings() {
   `;
 }
 
+/* ============ exams & reviews ============ */
+let EX = null; // {exam, i, picks, left, submitted, result, timer}
+
+const exAnswerIndex = (q) => (q.t === 'tf' ? (q.answer ? 1 : 0) : q.answer);
+function exClock(sec) {
+  const s = Math.max(0, sec | 0);
+  return '<span dir="ltr">' + String(Math.floor(s / 60)).padStart(2, '0') + ':' + String(s % 60).padStart(2, '0') + '</span>';
+}
+function exFresh(exam) {
+  return { exam, i: 0, picks: new Array(exam.qs.length).fill(-1), left: exam.minutes * 60, submitted: false, result: null, timer: null };
+}
+function exTick() {
+  if (!EX || EX.timer) return;
+  EX.timer = setInterval(() => {
+    if (!EX || EX.submitted) { clearInterval(EX.timer); return; }
+    EX.left -= 1;
+    const t = document.querySelector('#ex-time');
+    if (t) t.innerHTML = exClock(EX.left);
+    if (EX.left <= 0) { clearInterval(EX.timer); EX.timer = null; exFinish(); }
+  }, 1000);
+}
+function exFinish() {
+  if (!EX || EX.submitted) return;
+  if (EX.timer) { clearInterval(EX.timer); EX.timer = null; }
+  const qs = EX.exam.qs;
+  let right = 0;
+  const rows = qs.map((q, i) => {
+    const pick = EX.picks[i];
+    const ok = pick === exAnswerIndex(q);
+    if (ok) right++;
+    return { q, i, pick, ok };
+  });
+  const pct = Math.round((right / qs.length) * 100);
+  EX.submitted = true;
+  EX.result = { right, total: qs.length, pct, rows };
+  const prev = S.exams[EX.exam.id] || { best: 0, attempts: 0, last: 0 };
+  prev.attempts = (prev.attempts || 0) + 1;
+  prev.last = pct;
+  prev.best = Math.max(prev.best || 0, pct);
+  prev.updated = nowISO();
+  S.exams[EX.exam.id] = prev;
+  save();
+  log('exam', `امتحان: ${EX.exam.title} — ${pct}%`, EX.exam.id);
+  render();
+}
+
+async function viewExams() {
+  const d = await examsData();
+  const ex = d.exams || [];
+  const groups = [];
+  ex.forEach((e) => {
+    if (!e.subject) return;
+    let g = groups.find((x) => x.id === e.subject);
+    if (!g) { g = { id: e.subject, name: e.subjectName, items: [] }; groups.push(g); }
+    g.items.push(e);
+  });
+  const all = ex.find((e) => !e.subject);
+  const taken = Object.keys(S.exams || {}).length;
+  const bests = Object.values(S.exams || {}).map((x) => x.best || 0);
+  const avg = bests.length ? Math.round(bests.reduce((a, b) => a + b, 0) / bests.length) : null;
+
+  const examRow = (e) => {
+    const st = (S.exams || {})[e.id];
+    return `<a class="row-item" href="#/exam/${e.id}" style="color:inherit">
+      <div class="avatar ${st ? '' : 'gold'}">${st ? '✓' : '؟'}</div>
+      <div class="txt">
+        <div class="t">${esc(e.title)}</div>
+        <div class="s">${ar(e.qs.length)} سؤال · ${ar(e.minutes)} دقيقة${st ? ' · أفضل ' + ar(st.best) + '٪' : ''}</div>
+      </div>
+      <div class="chev">›</div>
+    </a>`;
+  };
+
+  const cards = groups.map((g) => `<div class="card">
+    <h2>${esc(g.name)}</h2>
+    ${g.items.map(examRow).join('')}
+    <div class="btn-row" style="margin-top:10px">
+      <button class="btn ghost sm" data-act="go" data-to="#/review/${g.id}">مراجعة المادة قبل الامتحان</button>
+    </div>
+  </div>`).join('');
+
+  return `
+  ${topbar('امتحانات ومراجعات', `${ar(ex.length)} امتحان · ${ar(ex.reduce((a, e) => a + e.qs.length, 0))} سؤال من الكتاب`)}
+  <div class="card tight">
+    <div class="muted small">كل سؤال في الامتحانات دي مأخوذ من تدريبات ومراجعات الدروس نفسها، وكل سؤال في التصحيح جنبه صفحته في كتاب الوزارة.</div>
+    <div class="spacer"></div>
+    <div class="stats" style="margin:0">
+      <div class="stat t-lav"><div class="n">${ar(taken)}</div><div class="l">امتحان خدتيه</div></div>
+      <div class="stat t-gold"><div class="n">${avg === null ? '—' : ar(avg) + '٪'}</div><div class="l">متوسط أفضل نتيجة</div></div>
+    </div>
+  </div>
+  ${all ? `<div class="card">
+    <h2>${esc(all.title)}</h2>
+    <div class="muted small" style="margin-bottom:6px">أسئلة من كل المواد — ${ar(all.qs.length)} سؤال · ${ar(all.minutes)} دقيقة</div>
+    ${examRow(all)}
+  </div>` : ''}
+  ${cards || '<div class="empty">مفيش امتحانات لسه</div>'}
+  <div class="muted small center" style="margin-top:14px">الامتحان محدد بوقت، والنتيجة بتتحفظ في تقدّمي.</div>`;
+}
+
+async function viewExam(params) {
+  const d = await examsData();
+  const exam = (d.exams || []).find((e) => e.id === params[0]);
+  if (!exam) return `${topbar('مش موجود', '', true)}<div class="empty">الامتحان مش موجود</div>`;
+  if (!EX || EX.exam.id !== exam.id) {
+    EX = exFresh(exam);
+    exTick();
+  }
+  if (EX.submitted) return exResultView();
+
+  const q = exam.qs[EX.i];
+  const pick = EX.picks[EX.i];
+  const opts = q.t === 'mcq'
+    ? (q.options || []).map((o, oi) => `<button class="opt${pick === oi ? ' sel' : ''}" data-act="ex-opt" data-i="${oi}"${dirOnly(o)}>${iso(o)}</button>`).join('')
+    : `<button class="opt${pick === 1 ? ' sel' : ''}" data-act="ex-opt" data-i="1">صح</button><button class="opt${pick === 0 ? ' sel' : ''}" data-act="ex-opt" data-i="0">غلط</button>`;
+  const last = EX.i === exam.qs.length - 1;
+
+  return `
+  ${topbar(exam.title, `سؤال ${ar(EX.i + 1)} من ${ar(exam.qs.length)}`, true)}
+  <div class="card tight">
+    <div class="bar-row">
+      <div class="chip gold" id="ex-time">${exClock(EX.left)}</div>
+      <div class="pct">${ar(EX.i + 1)}/${ar(exam.qs.length)}</div>
+    </div>
+    <div style="margin-top:9px">${bar(((EX.i + 1) / exam.qs.length) * 100)}</div>
+  </div>
+  <div class="card">
+    ${qLine(q, EX.i)}
+    ${q.ours ? '<span class="chip ours" style="margin:2px 0 8px">من أكاديمية</span>' : ''}
+    <div class="opts">${opts}</div>
+    ${q.pages ? `<div class="muted small" style="margin-top:10px">السؤال من درس: ${ltrTitle(q.lesTitle)} · الكتاب ${pageRef(q.pages)}</div>` : ''}
+  </div>
+  <div class="sticky-spacer" aria-hidden="true"></div>
+  <div class="sticky-actions">
+    <button class="btn" data-act="ex-next" ${pick < 0 ? 'disabled' : ''}>${last ? 'سلّمي الامتحان' : 'السؤال اللي بعده'}</button>
+    <button class="btn ghost" data-act="ex-quit">خروج</button>
+  </div>`;
+}
+
+function exResultView() {
+  const r = EX.result, exam = EX.exam;
+  const st = (S.exams || {})[exam.id] || {};
+  const good = r.pct >= 50;
+  const rows = r.rows.map(({ q, i, pick, ok }) => {
+    const mine = pick < 0 ? 'ماسبتيش إجابة'
+      : q.t === 'tf' ? (pick === 1 ? 'صح' : 'غلط')
+      : iso((q.options || [])[pick] || '');
+    const right = q.t === 'tf' ? (q.answer ? 'صح' : 'غلط') : iso((q.options || [])[exAnswerIndex(q)] || '');
+    return `<div class="ex res ${ok ? 'ok' : 'bad'}">
+      ${qLine(q, i)}
+      ${ok
+        ? '<span class="chip ok">إجابة صح ✓</span>'
+        : `<div class="chip-row"><span class="chip">إجابتك: ${mine}</span><span class="chip ok">الصح: ${right}</span></div>`}
+      ${q.why ? `<div class="why show">${glossy(q.why)}</div>` : ''}
+      <div class="chip-row" style="margin-top:8px">
+        ${q.pages ? `<span class="chip book">الكتاب ${pageRef(q.pages)}</span>` : ''}
+        ${exam.subject ? `<a class="chip" href="#/lesson/${exam.subject}/${q.les}">الدرس: ${ltrTitle(q.lesTitle)}</a>` : `<span class="chip">${ltrTitle(q.lesTitle)}</span>`}
+      </div>
+    </div>`;
+  }).join('');
+
+  return `
+  ${topbar('نتيجة الامتحان', exam.title, true)}
+  <div class="card hero">
+    <div class="greet"><span class="spark">✦</span> ${good ? 'ما شاء الله عليك' : 'محاولة كويسة، شوفي التصحيح'}</div>
+    <h2>${ar(r.pct)}٪</h2>
+    <p class="lede">${ar(r.right)} صح من ${ar(r.total)} · أفضل نتيجة ${ar(st.best || 0)}٪ · عدد المحاولات ${ar(st.attempts || 0)}</p>
+    <div class="spacer"></div>
+    ${bar(r.pct, true)}
+  </div>
+  <div class="btn-row" style="margin-bottom:12px">
+    <button class="btn" data-act="ex-retry">حاولي تاني</button>
+    <button class="btn ghost" data-act="go" data-to="#/exams">امتحانات تانية</button>
+  </div>
+  <div class="card"><h2>تصحيح الأسئلة</h2>${rows}</div>`;
+}
+
+async function viewReview(params) {
+  const d = await reviewsData();
+  const sub = (d.subjects || []).find((s) => s.id === params[0]);
+  if (!sub) return `${topbar('مش موجود', '', true)}<div class="empty">المراجعة مش موجودة</div>`;
+
+  const units = (sub.units || []).map((u) => {
+    const rows = (u.lessons || []).map((l) => {
+      const gs = (l.groups || []).map((g) => `${g.h ? `<div class="rev-h">${iso(g.h)}</div>` : ''}${(g.items || []).length ? `<ul class="rev-ul">${g.items.map((x) => `<li${dirAttr(x)}>${glossy(x)}</li>`).join('')}</ul>` : ''}`).join('');
+      return `<details class="rev">
+        <summary><span class="rev-t">${ltrTitle(l.title)}</span><span class="rev-p">${l.pages ? pageRef(l.pages) : ''}</span></summary>
+        <div class="rev-body">
+          ${gs || '<div class="muted small">مفيش نقاط ملخصة للدرس ده — افتحي الدرس من المنهج.</div>'}
+          <a class="btn ghost sm" href="#/lesson/${sub.id}/${l.id}">افتحي الدرس كامل</a>
+        </div>
+      </details>`;
+    }).join('');
+    return `<div class="card"><h2>${esc(u.name)}</h2>${rows}</div>`;
+  }).join('');
+
+  return `
+  ${topbar('مراجعة ' + sub.name, 'نقاط الدرس من الكتاب', true)}
+  <div class="card tight"><div class="muted small">دي نقاط ملخّصة من كتاب الوزارة لكل درس، وصفحات الدرس مكتوبة جنب كل عنوان. للشرح الكامل والأسئلة افتحي الدرس نفسه.</div></div>
+  ${units}
+  <div class="btn-row" style="margin-top:6px">
+    <button class="btn" data-act="go" data-to="#/exams">امتحان المادة</button>
+    <button class="btn ghost" data-act="go" data-to="#/curriculum">المنهج</button>
+  </div>`;
+}
+
 /* ============ actions ============ */
 document.addEventListener('click', async (e) => {
   const el = e.target.closest('[data-act]');
@@ -1277,6 +1521,37 @@ document.addEventListener('click', async (e) => {
     const a = el.dataset.a;
     const t = document.querySelector(`.ayah-text[data-text="${a}"]`);
     if (t) t.classList.toggle('blurred');
+    return;
+  }
+
+  if (act === 'ex-opt') {
+    if (!EX || EX.submitted) return;
+    const i = +el.dataset.i;
+    EX.picks[EX.i] = i;
+    const box = el.closest('.opts');
+    if (box) box.querySelectorAll('.opt').forEach((b) => b.classList.toggle('sel', b === el));
+    const nx = document.querySelector('[data-act="ex-next"]');
+    if (nx) nx.disabled = false;
+    return;
+  }
+  if (act === 'ex-next') {
+    if (!EX || EX.submitted) return;
+    if (EX.picks[EX.i] < 0) { toast('اختاري إجابة الأول'); return; }
+    if (EX.i < EX.exam.qs.length - 1) { EX.i += 1; render(); } else { exFinish(); }
+    return;
+  }
+  if (act === 'ex-quit') {
+    if (EX && EX.timer) clearInterval(EX.timer);
+    EX = null;
+    if (location.hash === '#/exams') render(); else location.hash = '#/exams';
+    return;
+  }
+  if (act === 'ex-retry') {
+    if (!EX) return;
+    const exam = EX.exam;
+    EX = exFresh(exam);
+    exTick();
+    render();
     return;
   }
 
@@ -1441,6 +1716,7 @@ async function shareReport() {
     `مراجعات: ${rev}\n` +
     `آيات محفوظة: ${qs.ayahsMem} من ${q.ayahCount}\n` +
     `سور كاملة: ${qs.surahsDone}\n` +
+    `امتحانات خدتها: ${Object.keys(S.exams || {}).length}\n` +
     `أنشطة الأسبوع: ${weekCount}\n` +
     `أيام متتالية: ${streak()}`;
   if (navigator.share) {

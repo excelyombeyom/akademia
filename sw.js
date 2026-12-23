@@ -1,5 +1,5 @@
 /* أكاديمية — service worker: offline first */
-const CACHE = 'academy-v65';
+const CACHE = 'academy-v66';
 const BOOKS_CACHE = 'academy-books';
 const CORE = [
   './',
@@ -14,7 +14,10 @@ const CORE = [
   'assets/icon-512.png',
   'assets/icon-maskable-512.png',
   'data/curriculum.json',
-  'data/quran.json'
+  'data/quran.json',
+  'data/books.json',
+  'data/exams.json',
+  'data/reviews.json'
 ];
 
 self.addEventListener('install', (e) => {
