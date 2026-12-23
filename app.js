@@ -1762,20 +1762,37 @@ document.addEventListener('click', async (e) => {
     const c = MM.cards[i];
     if (!c || c.done || MM.open.indexOf(i) >= 0 || MM.open.length >= 2) return;
     MM.open.push(i);
+    el.classList.add('open');
+    const sp = el.querySelector('span');
+    if (sp) { sp.textContent = c.text; sp.className = c.kind === 'en' ? 'ltr' : ''; }
     if (MM.open.length === 2) {
       MM.moves += 1;
       const [a, b] = MM.open;
+      const sub = document.querySelector('.topbar .sub');
+      const elA = document.querySelector(`.mem-card[data-i="${a}"]`);
+      const elB = document.querySelector(`.mem-card[data-i="${b}"]`);
       if (MM.cards[a].k === MM.cards[b].k) {
         MM.cards[a].done = true; MM.cards[b].done = true;
         MM.open = [];
-        render();
+        if (elA) elA.classList.add('done');
+        if (elB) elB.classList.add('done');
+        const nowDone = MM.cards.filter((x) => x.done).length;
+        if (sub) sub.textContent = `${ar(MM.moves)} حركة · ${ar(nowDone / 2)} من ٦ أزواج`;
+        if (nowDone === MM.cards.length) setTimeout(() => render(), 500);
         return;
       }
-      render();
-      setTimeout(() => { if (MM) { MM.open = []; render(); } }, 800);
+      if (sub) sub.textContent = `${ar(MM.moves)} حركة · ${ar(MM.cards.filter((x) => x.done).length / 2)} من ٦ أزواج`;
+      setTimeout(() => {
+        [elA, elB].forEach((node) => {
+          if (!node) return;
+          node.classList.remove('open');
+          const sp2 = node.querySelector('span');
+          if (sp2) { sp2.textContent = '؟'; sp2.className = 'hidden'; }
+        });
+        if (MM) MM.open = [];
+      }, 800);
       return;
     }
-    render();
     return;
   }
   if (act === 'mm-quit') { MM = null; location.hash = '#/fun'; return; }
