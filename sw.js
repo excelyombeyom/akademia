@@ -1,5 +1,5 @@
 /* أكاديمية — service worker: offline first */
-const CACHE = 'academy-v75';
+const CACHE = 'academy-v76';
 const BOOKS_CACHE = 'academy-books';
 const CORE = [
   './',
@@ -17,7 +17,8 @@ const CORE = [
   'data/quran.json',
   'data/books.json',
   'data/exams.json',
-  'data/reviews.json'
+  'data/reviews.json',
+  'data/games.json'
 ];
 
 self.addEventListener('install', (e) => {

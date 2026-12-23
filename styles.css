@@ -302,6 +302,20 @@ button { font-family: inherit; }
 .answer { background: #f7f1fb; border-radius: 13px; padding: 11px 13px; margin-top: 8px; font-size: 14px; display: none; }
 .answer.show { display: block; }
 
+/* ---------- fun ---------- */
+.badge-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.badge { background: #fff; border-radius: 18px; padding: 12px 8px; text-align: center; box-shadow: var(--shadow); opacity: .6; }
+.badge.on { opacity: 1; background: linear-gradient(160deg,#fff 0%, #fdf4e4 100%); }
+.badge .bi { font-size: 22px; color: #bfaec6; }
+.badge.on .bi { color: #c79a2e; }
+.badge .bn { font-size: 12.5px; font-weight: 700; color: #4c3350; margin-top: 4px; }
+.badge .bh { font-size: 10.5px; color: var(--muted); margin-top: 2px; line-height: 1.5; }
+.mem-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.mem-card { aspect-ratio: 1 / 1; border: 0; border-radius: 18px; background: linear-gradient(160deg,#fff 0%, #f7ecfa 100%); box-shadow: var(--shadow); font-family: inherit; font-size: 14px; font-weight: 700; color: #4c3350; padding: 6px; display: grid; place-items: center; text-align: center; }
+.mem-card.open { background: #fff; }
+.mem-card.done { background: #eefaf2; color: #3c7358; }
+.mem-card span.hidden { color: #cbb8d2; font-size: 20px; }
+
 /* ---------- exams & reviews ---------- */
 .opt.sel { background: #f4e8fb; border-color: #d9bde8; color: #5c3a6b; font-weight: 700; }
 .ex.res.ok { background: #f7fcf9; border-color: #d7ecdf; }

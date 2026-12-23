@@ -20,7 +20,7 @@ const RECITERS = [
 
 /* ============ state ============ */
 function defaults() {
-  return { v: 1, name: '', lessons: {}, ayahs: {}, surahs: {}, scores: {}, exams: {}, notes: [], log: [], lastBackup: null, reciter: RECITERS[0].id };
+  return { v: 1, name: '', lessons: {}, ayahs: {}, surahs: {}, scores: {}, exams: {}, games: {}, notes: [], log: [], lastBackup: null, reciter: RECITERS[0].id };
 }
 let S = (() => {
   try {
@@ -57,6 +57,7 @@ const curriculum = () => getData('curriculum');
 const quran = () => getData('quran');
 const examsData = () => getData('exams');
 const reviewsData = () => getData('reviews');
+const gamesData = () => getData('games');
 
 /* ============ progress helpers ============ */
 function allLessons(cur) {
@@ -253,7 +254,10 @@ const routes = {
   settings: viewSettings,
   exams: viewExams,
   exam: viewExam,
-  review: viewReview
+  review: viewReview,
+  fun: viewFun,
+  funquick: viewQuick,
+  funmem: viewMemory
 };
 
 function currentRoute() {
@@ -274,7 +278,7 @@ async function render() {
       <button class="btn ghost" data-act="reload">حاول تاني</button></div>`;
   }
   document.querySelectorAll('#nav a').forEach((a) => {
-    a.classList.toggle('active', a.dataset.route === name || (name === 'subject' || name === 'lesson') && a.dataset.route === 'curriculum' || (name === 'surah') && a.dataset.route === 'quran' || (name === 'book') && a.dataset.route === 'books' || (name === 'exam' || name === 'review') && a.dataset.route === 'exams');
+    a.classList.toggle('active', a.dataset.route === name || (name === 'subject' || name === 'lesson') && a.dataset.route === 'curriculum' || (name === 'surah') && a.dataset.route === 'quran' || (name === 'book') && a.dataset.route === 'books' || (name === 'exam' || name === 'review') && a.dataset.route === 'exams' || (name === 'fun' || name === 'funquick' || name === 'funmem') && a.dataset.route === 'home');
   });
   if (name === 'book' && pendingBook) initViewer(pendingBook);
   window.scrollTo(0, 0);
@@ -403,6 +407,11 @@ async function viewHome() {
       <div class="txt"><div class="t">امتحانات ومراجعات</div><div class="s">امتحان لكل مادة بنموذجين ومراجعة قبل الامتحان</div></div>
       <button class="btn sm" data-act="go" data-to="#/exams">افتحي</button>
     </div>
+    <div class="row-item" style="border:0;padding:10px 0 0">
+      <div class="avatar">⚡</div>
+      <div class="txt"><div class="t">ترفيه</div><div class="s">ألعاب سريعة وشارات من المنهج</div></div>
+      <button class="btn ghost sm" data-act="go" data-to="#/fun">العب</button>
+    </div>
   </div>
 
   <div class="btn-row" style="margin-top:14px">
@@ -465,6 +474,7 @@ async function viewCurriculum() {
   <div class="btn-row" style="margin-bottom:14px">
     <button class="btn soft sm" data-act="go" data-to="#/exams">امتحانات ومراجعات</button>
     <button class="btn ghost sm" data-act="go" data-to="#/books">كتب الوزارة</button>
+    <button class="btn ghost sm" data-act="go" data-to="#/fun">ترفيه</button>
   </div>
   ${cur.meta?.note ? `<div class="banner"><div class="grow">${iso(cur.meta.note)}</div></div>` : ''}
   <div class="section-head"><div class="eyebrow">عالم من المعرفة</div><h2>كل المواد</h2>
@@ -1447,6 +1457,184 @@ async function viewReview(params) {
   </div>`;
 }
 
+/* ============ fun ============ */
+let QK = null; // quick game: {qs, i, score, left, done, timer}
+let MM = null; // memory game: {cards, open, moves, done}
+
+const shuffleArr = (a) => {
+  const x = a.slice();
+  for (let i = x.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [x[i], x[j]] = [x[j], x[i]]; }
+  return x;
+};
+
+function badges() {
+  const cur = (window.__cur || null);
+  const ls = cur ? allLessons(cur) : [];
+  const read = ls.filter((x) => lstate(x.sub.id, x.lesson.id).read).length;
+  const examsTaken = Object.keys(S.exams || {}).length;
+  const examBest = Math.max(0, ...Object.values(S.exams || {}).map((x) => x.best || 0));
+  const ayahs = Object.keys(S.ayahs || {}).length;
+  const surahs = Object.keys(S.surahs || {}).filter((k) => (S.surahs[k] || {}).done).length;
+  const g = S.games || {};
+  return [
+    { id: 'l1', name: 'أول درس', icon: '★', ok: read >= 1, hint: 'خلصي أول درس شرح' },
+    { id: 'l10', name: '١٠ دروس', icon: '✎', ok: read >= 10, hint: '١٠ دروس شرح' },
+    { id: 'l50', name: '٥٠ درس', icon: '✚', ok: read >= 50, hint: '٥٠ درس شرح' },
+    { id: 'l100', name: '١٠٠ درس', icon: '◆', ok: read >= 100, hint: '١٠٠ درس شرح' },
+    { id: 'e1', name: 'أول امتحان', icon: '✓', ok: examsTaken >= 1, hint: 'امتحان واحد على الأقل' },
+    { id: 'e90', name: '٩٠٪ في امتحان', icon: '✧', ok: examBest >= 90, hint: 'نتيجة ٩٠٪ أو أكتر' },
+    { id: 'q8', name: 'تحدي ٨/١٠', icon: '⚡', ok: (g.quickBest || 0) >= 8, hint: '٨ صح في تحدي السريع' },
+    { id: 'm1', name: 'ذاكرة قوية', icon: '◈', ok: (g.memoryBest || 99) <= 12, hint: 'خلصي لعبة الذاكرة في ١٢ حركة' },
+    { id: 'a10', name: '١٠ آيات', icon: '☾', ok: ayahs >= 10, hint: '١٠ آيات محفوظة' },
+    { id: 's1', name: 'سورة كاملة', icon: '❁', ok: surahs >= 1, hint: 'سورة كاملة' },
+    { id: 'st3', name: '٣ أيام متتالية', icon: '▲', ok: streak() >= 3, hint: '٣ أيام متتالية' },
+    { id: 'st7', name: 'أسبوع كامل', icon: '♛', ok: streak() >= 7, hint: '٧ أيام متتالية' },
+  ];
+}
+
+async function viewFun() {
+  const cur = await curriculum();
+  window.__cur = cur;
+  const g = S.games || {};
+  const bs = badges();
+  const unlocked = bs.filter((b) => b.ok).length;
+  const cards = `
+  <a class="subject-card" href="#/fun/quick">
+    <div class="ico t0" style="font-size:22px">⚡</div>
+    <div class="txt"><div class="t">تحدي السريع</div><div class="d">١٠ أسئلة صح وغلط في ٦٠ ثانية${g.quickBest ? ' · أفضل ' + ar(g.quickBest) + '/١٠' : ''}</div></div>
+    <div class="chev">‹</div>
+  </a>
+  <a class="subject-card" href="#/fun/memory">
+    <div class="ico t1" style="font-size:22px">◈</div>
+    <div class="txt"><div class="t">لعبة الذاكرة</div><div class="d">اقلب الكروت ووصل الكلمة بمعناها${g.memoryBest ? ' · أفضل ' + ar(g.memoryBest) + ' حركة' : ''}</div></div>
+    <div class="chev">‹</div>
+  </a>`;
+
+  const badgeGrid = bs.map((b) => `<div class="badge ${b.ok ? 'on' : ''}">
+      <div class="bi">${b.icon}</div>
+      <div class="bn">${esc(b.name)}</div>
+      <div class="bh">${b.ok ? 'مفتوحة' : esc(b.hint)}</div>
+    </div>`).join('');
+
+  return `
+  ${topbar('ترفيه', `${ar(unlocked)} من ${ar(bs.length)} شارة مفتوحة`)}
+  <div class="card tight"><div class="muted small">ألعاب سريعة من المنهج نفسه — من غير نت، ومن غير أي حاجة برّه الكتاب.</div></div>
+  ${cards}
+  <div class="section-head"><div class="eyebrow">حاجات كسبتيها</div><h2>شاراتك</h2></div>
+  <div class="badge-grid">${badgeGrid}</div>`;
+}
+
+async function viewQuick() {
+  const d = await gamesData();
+  if (!QK) { QK = { qs: shuffleArr(d.quick).slice(0, 10), i: 0, score: 0, left: 60, done: false, timer: null }; qkTick(); }
+  if (QK.done) {
+    const best = (S.games || {}).quickBest || 0;
+    const pct = QK.score * 10;
+    return `
+    ${topbar('تحدي السريع', 'خلصت التحدي', true)}
+    <div class="card hero">
+      <div class="greet"><span class="spark">✦</span> ${QK.score >= 8 ? 'سرعة بديهة!' : 'محاولة حلوة'}</div>
+      <h2>${ar(QK.score)} / ١٠</h2>
+      <p class="lede">أفضل نتيجة ${ar(best)} من ١٠</p>
+      <div class="spacer"></div>
+      ${bar(pct, true)}
+    </div>
+    <div class="btn-row">
+      <button class="btn" data-act="qk-again">العب تاني</button>
+      <button class="btn ghost" data-act="go" data-to="#/fun">رجوع للترفيه</button>
+    </div>`;
+  }
+  const q = QK.qs[QK.i];
+  return `
+  ${topbar('تحدي السريع', `سؤال ${ar(QK.i + 1)} من ١٠`, true)}
+  <div class="card tight">
+    <div class="bar-row">
+      <div class="chip gold" id="qk-time">${exClock(QK.left)}</div>
+      <div class="pct">${ar(QK.score)} صح</div>
+    </div>
+    <div style="margin-top:9px">${bar(((QK.i + 1) / 10) * 100)}</div>
+  </div>
+  <div class="card">
+    ${qLine({ q: q.q }, QK.i)}
+    <div class="chip-row" style="margin:2px 0 8px"><span class="chip">${esc(q.sub)}</span></div>
+    <div class="opts" style="grid-template-columns:1fr 1fr">
+      <button class="btn gold" data-act="qk-ans" data-a="1">صح</button>
+      <button class="btn soft" data-act="qk-ans" data-a="0">غلط</button>
+    </div>
+  </div>
+  <div class="sticky-spacer" aria-hidden="true"></div>
+  <div class="sticky-actions"><button class="btn ghost" data-act="qk-quit">خروج</button></div>`;
+}
+
+function qkTick() {
+  if (!QK || QK.timer) return;
+  QK.timer = setInterval(() => {
+    if (!QK || QK.done) { clearInterval(QK.timer); return; }
+    QK.left -= 1;
+    const el = document.querySelector('#qk-time');
+    if (el) el.innerHTML = exClock(QK.left);
+    if (QK.left <= 0) { clearInterval(QK.timer); QK.timer = null; qkEnd(); }
+  }, 1000);
+}
+
+function qkEnd() {
+  if (!QK || QK.done) return;
+  if (QK.timer) { clearInterval(QK.timer); QK.timer = null; }
+  QK.done = true;
+  S.games = S.games || {};
+  S.games.quickBest = Math.max(S.games.quickBest || 0, QK.score);
+  S.games.plays = (S.games.plays || 0) + 1;
+  save();
+  log('game', `تحدي السريع: ${QK.score} من 10`, 'quick');
+  render();
+}
+
+async function viewMemory() {
+  const d = await gamesData();
+  if (!MM) {
+    const picked = shuffleArr(d.pairs).slice(0, 6);
+    const cards = [];
+    picked.forEach((p, i) => {
+      cards.push({ k: i, text: p.en, kind: 'en' });
+      cards.push({ k: i, text: p.ar, kind: 'ar' });
+    });
+    MM = { cards: shuffleArr(cards), open: [], moves: 0, done: false };
+  }
+  const doneCount = MM.cards.filter((c) => c.done).length;
+  if (doneCount === MM.cards.length) {
+    const best = (S.games || {}).memoryBest || 0;
+    S.games = S.games || {};
+    S.games.memoryBest = Math.min(best || 999, MM.moves);
+    save();
+    log('game', `لعبة الذاكرة: ${MM.moves} حركة`, 'memory');
+    const shown = S.games.memoryBest;
+    MM = null;
+    return `
+    ${topbar('لعبة الذاكرة', 'خلصت اللعبة', true)}
+    <div class="card hero">
+      <div class="greet"><span class="spark">✦</span> ذاكرة حديدية</div>
+      <h2>${ar(shown)} حركة</h2>
+      <p class="lede">أقل عدد حركات وصلت له</p>
+    </div>
+    <div class="btn-row">
+      <button class="btn" data-act="mm-again">العب تاني</button>
+      <button class="btn ghost" data-act="go" data-to="#/fun">رجوع للترفيه</button>
+    </div>`;
+  }
+  const grid = MM.cards.map((c, i) => {
+    const open = c.done || MM.open.indexOf(i) >= 0;
+    return `<button class="mem-card${open ? ' open' : ''}${c.done ? ' done' : ''}" data-act="mm-flip" data-i="${i}">
+      <span class="${open ? (c.kind === 'en' ? 'ltr' : '') : 'hidden'}">${open ? esc(c.text) : '؟'}</span>
+    </button>`;
+  }).join('');
+  return `
+  ${topbar('لعبة الذاكرة', `${ar(MM.moves)} حركة · ${ar(doneCount / 2)} من ٦ أزواج`, true)}
+  <div class="card tight"><div class="muted small">اقلب كرتين: لو الكلمة الإنجليزية ومعناها العربي يبقوا زوج، بيفضلوا مفتوحين.</div></div>
+  <div class="mem-grid">${grid}</div>
+  <div class="sticky-spacer" aria-hidden="true"></div>
+  <div class="sticky-actions"><button class="btn ghost" data-act="mm-quit">خروج</button></div>`;
+}
+
 /* ============ actions ============ */
 document.addEventListener('click', async (e) => {
   const el = e.target.closest('[data-act]');
@@ -1554,6 +1742,42 @@ document.addEventListener('click', async (e) => {
     render();
     return;
   }
+
+  if (act === 'qk-ans') {
+    if (!QK || QK.done) return;
+    const pick = +el.dataset.a;
+    if (pick === QK.qs[QK.i].a) QK.score += 1;
+    QK.i += 1;
+    if (QK.i >= QK.qs.length) { qkEnd(); return; }
+    render();
+    return;
+  }
+  if (act === 'qk-quit') { if (QK && QK.timer) clearInterval(QK.timer); QK = null; location.hash = '#/fun'; return; }
+  if (act === 'qk-again') { QK = null; render(); return; }
+  if (act === 'mm-flip') {
+    if (!MM) return;
+    const i = +el.dataset.i;
+    const c = MM.cards[i];
+    if (!c || c.done || MM.open.indexOf(i) >= 0 || MM.open.length >= 2) return;
+    MM.open.push(i);
+    if (MM.open.length === 2) {
+      MM.moves += 1;
+      const [a, b] = MM.open;
+      if (MM.cards[a].k === MM.cards[b].k) {
+        MM.cards[a].done = true; MM.cards[b].done = true;
+        MM.open = [];
+        render();
+        return;
+      }
+      render();
+      setTimeout(() => { if (MM) { MM.open = []; render(); } }, 800);
+      return;
+    }
+    render();
+    return;
+  }
+  if (act === 'mm-quit') { MM = null; location.hash = '#/fun'; return; }
+  if (act === 'mm-again') { MM = null; render(); return; }
 
   if (act === 'opt') {
     const id = el.dataset.id, i = +el.dataset.i, ans = +el.dataset.ans;
