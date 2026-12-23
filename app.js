@@ -1302,12 +1302,12 @@ async function viewExams() {
   const bests = Object.values(S.exams || {}).map((x) => x.best || 0);
   const avg = bests.length ? Math.round(bests.reduce((a, b) => a + b, 0) / bests.length) : null;
 
-  const examRow = (e) => {
+  const examRow = (e, label) => {
     const st = (S.exams || {})[e.id];
     return `<a class="row-item" href="#/exam/${e.id}" style="color:inherit">
-      <div class="avatar ${st ? '' : 'gold'}">${st ? '✓' : '؟'}</div>
+      <div class="avatar ${st ? '' : 'gold'}">${st ? '✓' : '✎'}</div>
       <div class="txt">
-        <div class="t">${esc(e.title)}</div>
+        <div class="t">${esc(label || e.title)}</div>
         <div class="s">${ar(e.qs.length)} سؤال · ${ar(e.minutes)} دقيقة${st ? ' · أفضل ' + ar(st.best) + '٪' : ''}</div>
       </div>
       <div class="chev">›</div>
@@ -1316,7 +1316,7 @@ async function viewExams() {
 
   const cards = groups.map((g) => `<div class="card">
     <h2>${esc(g.name)}</h2>
-    ${g.items.map(examRow).join('')}
+    ${g.items.map((e) => examRow(e, 'نموذج ' + e.model)).join('')}
     <div class="btn-row" style="margin-top:10px">
       <button class="btn ghost sm" data-act="go" data-to="#/review/${g.id}">مراجعة المادة قبل الامتحان</button>
     </div>
@@ -1327,15 +1327,15 @@ async function viewExams() {
   <div class="card tight">
     <div class="muted small">كل سؤال في الامتحانات دي مأخوذ من تدريبات ومراجعات الدروس نفسها، وكل سؤال في التصحيح جنبه صفحته في كتاب الوزارة.</div>
     <div class="spacer"></div>
-    <div class="stats" style="margin:0">
-      <div class="stat t-lav"><div class="n">${ar(taken)}</div><div class="l">امتحان خدتيه</div></div>
-      <div class="stat t-gold"><div class="n">${avg === null ? '—' : ar(avg) + '٪'}</div><div class="l">متوسط أفضل نتيجة</div></div>
+    <div class="bar-row">
+      <div class="small" style="flex:1">خدتيه: <b>${ar(taken)}</b> امتحان${avg === null ? '' : ' · متوسط أفضل نتيجة <b>' + ar(avg) + '٪</b>'}</div>
+      <a class="link" href="#/progress">تقدّمي ‹</a>
     </div>
   </div>
   ${all ? `<div class="card">
-    <h2>${esc(all.title)}</h2>
-    <div class="muted small" style="margin-bottom:6px">أسئلة من كل المواد — ${ar(all.qs.length)} سؤال · ${ar(all.minutes)} دقيقة</div>
-    ${examRow(all)}
+    <h2>امتحان شامل</h2>
+    <div class="muted small" style="margin-bottom:6px">أسئلة من كل المواد</div>
+    ${examRow(all, 'كل المواد')}
   </div>` : ''}
   ${cards || '<div class="empty">مفيش امتحانات لسه</div>'}
   <div class="muted small center" style="margin-top:14px">الامتحان محدد بوقت، والنتيجة بتتحفظ في تقدّمي.</div>`;
