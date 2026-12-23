@@ -269,7 +269,9 @@ function currentRoute() {
 async function render() {
   const { name, params } = currentRoute();
   if (name !== 'exam' && EX) { if (EX.timer) clearInterval(EX.timer); EX = null; }
-  const fn = routes[name] || viewHome;
+  const fn = name === 'fun' && params[0] === 'quick' ? viewQuick
+    : name === 'fun' && params[0] === 'memory' ? viewMemory
+    : routes[name] || viewHome;
   app.innerHTML = `<div class="empty"><div class="big">…</div><div class="small">لحظة</div></div>`;
   try {
     app.innerHTML = await fn(params);
