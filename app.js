@@ -513,7 +513,14 @@ async function viewLesson(params) {
     ? `<div class="block-ours"><div class="block-head">شرح إضافي مبسط — من أكاديمية</div>
         ${lesson.extra.map((x) => `<p>${glossy(x)}</p>`).join('')}</div>`
     : '';
-  const hasOurs = (lesson.exercises || []).some((q) => q.ours);
+  const exAll = lesson.exercises || [];
+  const hasOurs = exAll.some((q) => q.ours);
+  const allOurs = exAll.length > 0 && exAll.every((q) => q.ours);
+  const exNote = allOurs
+    ? 'أسئلة على الدرس: كلها إضافة من أكاديمية على شرح الدرس، وكل سؤال جنبه صفحته في الكتاب ترجع لها.'
+    : hasOurs
+      ? 'أسئلة على الدرس: أغلبها من تدريبات الكتاب، واللي جنبه «من أكاديمية» إضافة مننا.'
+      : 'أسئلة من تدريبات الكتاب.';
   const ex = (lesson.exercises || []).map((q, i) => renderExercise(q, lesson.id, 'ex', i)).join('');
   const rev = (lesson.review || []).map((q, i) => renderExercise(q, lesson.id, 'rev', i)).join('');
 
@@ -537,7 +544,7 @@ async function viewLesson(params) {
     ${extra}
   </div>
 
-  ${ex ? `<div class="card"><h2>تمرين</h2><div class="muted small" style="margin-bottom:10px">${hasOurs ? 'أسئلة على الدرس: أغلبها من تدريبات الكتاب، واللي جنبه «من أكاديمية» إضافة مننا.' : 'أسئلة من تدريبات الكتاب.'}</div>${ex}</div>` : ''}
+  ${ex ? `<div class="card"><h2>تمرين</h2><div class="muted small" style="margin-bottom:10px">${exNote}</div>${ex}</div>` : ''}
   ${rev ? `<div class="card"><h2>مراجعة</h2><div class="muted small" style="margin-bottom:10px"><span class="chip ours">إضافة من أكاديمية</span> أسئلة مراجعة على نفس الدرس.</div>${rev}</div>` : ''}
 
   <div class="sticky-spacer" aria-hidden="true"></div>
