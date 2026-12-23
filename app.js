@@ -513,6 +513,7 @@ async function viewLesson(params) {
     ? `<div class="block-ours"><div class="block-head">شرح إضافي مبسط — من أكاديمية</div>
         ${lesson.extra.map((x) => `<p>${glossy(x)}</p>`).join('')}</div>`
     : '';
+  const hasOurs = (lesson.exercises || []).some((q) => q.ours);
   const ex = (lesson.exercises || []).map((q, i) => renderExercise(q, lesson.id, 'ex', i)).join('');
   const rev = (lesson.review || []).map((q, i) => renderExercise(q, lesson.id, 'rev', i)).join('');
 
@@ -536,7 +537,7 @@ async function viewLesson(params) {
     ${extra}
   </div>
 
-  ${ex ? `<div class="card"><h2>تمرين</h2><div class="muted small" style="margin-bottom:10px">أسئلة من تدريبات الكتاب.</div>${ex}</div>` : ''}
+  ${ex ? `<div class="card"><h2>تمرين</h2><div class="muted small" style="margin-bottom:10px">${hasOurs ? 'أسئلة على الدرس: أغلبها من تدريبات الكتاب، واللي جنبه «من أكاديمية» إضافة مننا.' : 'أسئلة من تدريبات الكتاب.'}</div>${ex}</div>` : ''}
   ${rev ? `<div class="card"><h2>مراجعة</h2><div class="muted small" style="margin-bottom:10px"><span class="chip ours">إضافة من أكاديمية</span> أسئلة مراجعة على نفس الدرس.</div>${rev}</div>` : ''}
 
   <div class="sticky-spacer" aria-hidden="true"></div>
@@ -687,6 +688,7 @@ function renderExercise(q, lid, group, i) {
       `<button class="opt" data-act="opt" data-id="${id}" data-i="${oi}" data-ans="${q.answer}" data-why="${esc(q.why || '')}"${dirOnly(o)}>${iso(o)}</button>`).join('');
     return `<div class="ex" data-ex="${id}">
       ${qLine(q, i)}
+      ${q.ours ? '<span class="chip ours" style="margin:2px 0 8px">من أكاديمية</span>' : ''}
       <div class="opts">${opts}</div>
       <div class="why" data-why-for="${id}">${glossy(q.why || '')}</div>
     </div>`;
@@ -694,6 +696,7 @@ function renderExercise(q, lid, group, i) {
   if (q.t === 'tf') {
     return `<div class="ex" data-ex="${id}">
       ${qLine(q, i)}
+      ${q.ours ? '<span class="chip ours" style="margin:2px 0 8px">من أكاديمية</span>' : ''}
       <div class="opts" style="grid-template-columns:1fr 1fr">
         <button class="opt" data-act="opt" data-id="${id}" data-i="1" data-ans="${q.answer ? 1 : 0}" data-why="${esc(q.why || '')}">صح</button>
         <button class="opt" data-act="opt" data-id="${id}" data-i="0" data-ans="${q.answer ? 1 : 0}" data-why="${esc(q.why || '')}">غلط</button>
