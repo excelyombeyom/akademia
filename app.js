@@ -307,7 +307,7 @@ const TYPE_SVG = {
   'تحدث': '<path d="M20.5 12.5c0 4-3.8 7-8.5 7-1 0-2-.15-2.9-.4L4.5 21l1.2-3.6A6.7 6.7 0 0 1 3.5 12.5c0-4 3.8-7 8.5-7s8.5 3 8.5 7z"/>'
 };
 function typeIcon(l) {
-  const p = TYPE_SVG[l.type] || '<circle cx="12" cy="12" r="4"/>';
+  const p = TYPE_SVG[l.type] || '<path d="M4 5.5h6a2 2 0 0 1 2 2V19a2 2 0 0 0-2-2H4z"/><path d="M20 5.5h-4a2 2 0 0 0-2 2V19a2 2 0 0 1 2-2h4z"/>';
   return `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${p}</svg>`;
 }
 
